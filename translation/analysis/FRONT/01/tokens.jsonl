@@ -1,0 +1,4 @@
+{"id": "FRONT-01-010-T01", "segment": "FRONT-01-010", "surface": "欲", "source": "B 4.03", "span": [14, 15], "korean": "-려 했다", "role": "의욕과 뒤 동작", "status": "분절 후보 · 사전 항목 미확인"}
+{"id": "FRONT-01-010-T02", "segment": "FRONT-01-010", "surface": "偏", "source": "B 4.03", "span": [15, 16], "korean": "온", "role": "전자본문 徧과 문맥 廣布에 의한 독법", "status": "분절 후보 · 사전 항목 미확인"}
+{"id": "FRONT-01-010-T03", "segment": "FRONT-01-010", "surface": "界", "source": "B 4.03", "span": [16, 17], "korean": "세상에", "role": "偏과 합역", "status": "분절 후보 · 사전 항목 미확인"}
+{"id": "FRONT-01-010-T04", "segment": "FRONT-01-010", "surface": "流通", "source": "B 4.03", "span": [17, 19], "korean": "널리 펴다", "role": "불서 보급을 가리키는 동사", "status": "분절 후보 · 사전 항목 미확인"}

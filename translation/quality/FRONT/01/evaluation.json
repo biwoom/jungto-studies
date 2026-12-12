@@ -1,0 +1,9 @@
+{
+  "edition":"FRONT-01-v0.1",
+  "scope":"인광 서문 16단위 · 기준선",
+  "evaluated_domains":[],
+  "evaluated_tokens":0,
+  "human_coverage":"0/16 · 0/16",
+  "confirmed_errors":[],
+  "limitations":"전문가 평가·출전 전수 확인·평가자 일치도·시간·비용은 미측정이다. 오류 미검출 또는 무오류 판정으로 해석하지 않는다."
+}

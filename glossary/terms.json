@@ -1,0 +1,90 @@
+[
+  {
+    "lemma": "依報",
+    "segment": "W010-N04",
+    "korean": "의보",
+    "basis": "제1수 3–6구를 풀이하는 협주에서 국토를 가리킨다.",
+    "status": "내부 채택",
+    "reviewed_sha256": "e2c49cc652ddf03f6993a7c7bf4340c639c67d30ad6547df79a86765dedc729c"
+  },
+  {
+    "lemma": "依報",
+    "segment": "W011-01-006",
+    "korean": "의보",
+    "basis": "열 법계의 국토를 五陰과 짝지어 설명한다.",
+    "status": "내부 채택",
+    "reviewed_sha256": "5ae9161e72d1b4de1194cbafa4c8c78074df0563029421a7f7398052a8014024"
+  },
+  {
+    "lemma": "正報",
+    "segment": "W010-N03",
+    "korean": "정보",
+    "basis": "제1수 1–2구의 부처님과 권속을 포함한다.",
+    "status": "내부 채택",
+    "reviewed_sha256": "d348425c30674863c68c908fbc9a0ac9881f66cfb15129f2415830fd43394dbe"
+  },
+  {
+    "lemma": "正報",
+    "segment": "W011-01-006",
+    "korean": "정보",
+    "basis": "과보로 받은 몸과 마음이며 五陰을 예로 든다.",
+    "status": "내부 채택",
+    "reviewed_sha256": "5ae9161e72d1b4de1194cbafa4c8c78074df0563029421a7f7398052a8014024"
+  },
+  {
+    "lemma": "性體",
+    "segment": "W011-01-004",
+    "korean": "성체",
+    "basis": "성량·성구와 함께 쓰며 저본의 물음에서 정의로 넘어간다.",
+    "status": "내부 채택",
+    "reviewed_sha256": "7dd2f47125beaeed88f4b719a221d956a2b895cf5ca475e61e04b86209ceaacf"
+  },
+  {
+    "lemma": "不求",
+    "segment": "W009-17-I01",
+    "korean": "구하지 않는다",
+    "basis": "부정은 구하는 행위에 걸린다. 첫 항의 목적어는 無病이다.",
+    "status": "내부 채택",
+    "reviewed_sha256": "f4f03ad6d8a811ab2975ffb0306e38ddf1ea8e05370cb38f2dd282fb796fc6b9"
+  },
+  {
+    "lemma": "世界悉檀",
+    "segment": "W010-N06",
+    "korean": "세계실단",
+    "basis": "第一義와의 관계는 이 협주의 어순을 보존했다. 교학적 독법은 인간 감수 안건이다.",
+    "status": "재검토",
+    "reviewed_sha256": "8695c4fed8356841555e6b80cac0e381c5f511e1db902f477f086bba0116cadf"
+  },
+  {
+    "lemma": "橫超",
+    "segment": "FRONT-01-008",
+    "korean": "가로질러 벗어나다",
+    "basis": "六道三乘이 三界에서 벗어나는 대목의 방향 비유를 보존했다.",
+    "status": "내부 채택",
+    "reviewed_sha256": "01a80f7799ae210f919d7443fd044f8cc4f0260461a5818c3601828ec67a5a9b"
+  },
+  {
+    "lemma": "偏界",
+    "segment": "FRONT-01-010",
+    "korean": "온 세상에",
+    "basis": "합본의 偏을 보존하고 타이중연사 徧과 뒤의 廣布에 따라 옮겼다.",
+    "status": "전문가 확인 대기",
+    "reviewed_sha256": "d17a2f59ec6a0aa8f0da7e88495feecbe8897c5772164b1f5b9ce2834054acea"
+  },
+  {
+    "lemma": "序述評點",
+    "segment": "FRONT-01-013",
+    "korean": "서문과 술문, 평점",
+    "basis": "재간본에 그대로 싣는 성시의 글과 평점을 열거하는 대목이다.",
+    "status": "전문가 확인 대기",
+    "reviewed_sha256": "b2e1a5004a8bc93391102089b5c3157dd17055c8f84d4590c9ee40430c609fa4"
+  },
+  {
+    "lemma": "附本",
+    "segment": "FRONT-01-014",
+    "korean": "별책",
+    "basis": "往生論註·蓮華世界詩를 한 책에 묶어 본편 네 책에 더한다.",
+    "status": "내부 채택",
+    "reviewed_sha256": "7df69d63979a1f781ec32b53766fd6627e9a013e3cec60dd5dc223dfc1d3850a"
+  }
+]
