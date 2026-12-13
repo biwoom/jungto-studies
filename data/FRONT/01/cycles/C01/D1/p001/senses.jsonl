@@ -1,0 +1,5 @@
+{"id": "FRONT-01-010-T01", "korean": "-려 했다", "level": 2, "reason": "의욕과 뒤 동작", "segment": "FRONT-01-010", "status": "전문가 어의 확인 대기", "surface": "欲", "tokens": ["FRONT-01-010-S001-007"]}
+{"id": "FRONT-01-010-T02", "korean": "온", "level": 2, "reason": "전자본문 徧과 문맥 廣布에 의한 독법", "segment": "FRONT-01-010", "status": "전문가 어의 확인 대기", "surface": "偏", "tokens": ["FRONT-01-010-S001-008"]}
+{"id": "FRONT-01-010-T03", "korean": "세상에", "level": 2, "reason": "偏과 합역", "segment": "FRONT-01-010", "status": "전문가 어의 확인 대기", "surface": "界", "tokens": ["FRONT-01-010-S001-009"]}
+{"id": "FRONT-01-010-T04", "korean": "널리 펴다", "level": 2, "reason": "불서 보급을 가리키는 동사", "segment": "FRONT-01-010", "status": "전문가 어의 확인 대기", "surface": "流通", "tokens": ["FRONT-01-010-S001-010"]}
+{"alternatives": ["偏 + 界", "偏界", "徧界 (대조문)"], "id": "FRONT-01-010-ALT01", "korean": "온 세상에", "level": 3, "reason": "합본 자형과 대조문 독법을 분리. 廣布와 함께 검토", "segment": "FRONT-01-010", "status": "미결", "surface": "偏界", "tokens": ["FRONT-01-010-S001-008", "FRONT-01-010-S001-009"]}

@@ -1,0 +1,12 @@
+{
+  "rows": 104,
+  "notes": 44,
+  "vocabulary": "B-001/S001 · C01/D2 용례",
+  "scope": "기록된 구조와 연결 검사. 어의·번역 품질 점수 없음",
+  "missing": {
+    "runs.jsonl": "미생성 또는 해당 없음",
+    "changes.jsonl": "미생성 또는 해당 없음",
+    "reviews.jsonl": "미생성 또는 해당 없음",
+    "decisions.jsonl": "미생성 또는 해당 없음"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "unit": "03",
+  "title": "정토십요 항주 중각서",
+  "author": "연서학인 옥봉 고곤(古崑)",
+  "genre": "front-series",
+  "source": {
+    "title": "原本淨土十要 전5책 합본",
+    "rights": "Commons-PD",
+    "catalog": "https://commons.wikimedia.org/wiki/File:NLC416-07jh007012-96333_%E5%8E%9F%E6%9C%AC%E6%B7%A8%E5%9C%9F%E5%8D%81%E8%A6%81.pdf",
+    "sha256": "849fa86759bef8c3a2209e7e138eb5b8ca2af7b0917c595d9965dab6137bcfa4"
+  },
+  "restriction": "영인·외부 대조본·선행역·사전 원파일 제외. 원 소장처의 이용 조건 확인",
+  "sigla": {
+    "B": "민국기 합본",
+    "A": "성시본",
+    "C": "타이중연사 전자본문"
+  }
+}

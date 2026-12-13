@@ -1,0 +1,9 @@
+{"ko_spans": [[36, 38]], "mode": "직접 대응 후보", "reason": "008–009의 견밀 인용이 성시의 051–052·055와 연결된다.", "segment": "FRONT-03-002", "stage": "D2", "tokens": ["FRONT-03-002-S001-011"]}
+{"ko_spans": [[87, 89]], "mode": "직접 대응 후보", "reason": "믿음과 서원으로 명호를 지니는 실천이다. 영봉 인용과 T1762를 대조했다.", "segment": "FRONT-03-005", "stage": "D2", "tokens": ["FRONT-03-005-S001-016"]}
+{"ko_spans": [[17, 33]], "mode": "직접 대응 후보", "reason": "임종의 염불 횟수이며 016의 계수법과 다르다.", "segment": "FRONT-03-006", "stage": "D2", "tokens": ["FRONT-03-006-S001-005", "FRONT-03-006-S001-006"]}
+{"ko_spans": [[21, 28]], "mode": "직접 대응 후보", "reason": "성시의 첫째 요점 인용이다. B 11.08은 洪, 10.05는 弘이다.", "segment": "FRONT-03-008", "stage": "D2", "tokens": ["FRONT-03-008-S001-003", "FRONT-03-008-S001-004"]}
+{"ko_spans": [[40, 61]], "mode": "직접 대응 후보", "reason": "성시 051의 인용이다. 016에서는 고곤 자신의 동기를 밝힌다.", "segment": "FRONT-03-008", "stage": "D2", "tokens": ["FRONT-03-008-S001-008"]}
+{"ko_spans": [[110, 120]], "mode": "직접 대응 후보", "reason": "성시 051의 인용이다. 016에서는 고곤 자신의 동기를 밝힌다.", "segment": "FRONT-03-008", "stage": "D2", "tokens": ["FRONT-03-008-S001-019"]}
+{"ko_spans": [[84, 93]], "mode": "직접 대응 후보", "reason": "고곤 본인의 과거 참구를 돌아보는 말이다. 偏遊의 偏과 뜻이 다르다.", "segment": "FRONT-03-012", "stage": "D2", "tokens": ["FRONT-03-012-S001-016"]}
+{"ko_spans": [[87, 106]], "mode": "직접 대응 후보", "reason": "한 묶음으로 읽었으나 十念과 記數 두 가지를 나열했는지 확인이 필요하다.", "segment": "FRONT-03-016", "stage": "D2", "tokens": ["FRONT-03-016-S001-015", "FRONT-03-016-S001-016"]}
+{"ko_spans": [[57, 73]], "mode": "직접 대응 후보", "reason": "성시 046의 此一門이 이 인용에서는 淨土一門으로 구체화된다.", "segment": "FRONT-03-018", "stage": "D2", "tokens": ["FRONT-03-018-S001-011", "FRONT-03-018-S001-012"]}

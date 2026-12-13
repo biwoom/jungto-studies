@@ -1,0 +1,39 @@
+{
+  "schema": "v1",
+  "unit": "01",
+  "stage": "D1",
+  "label": "AI 초역",
+  "cycle": "C01",
+  "source": "B-001",
+  "number": "p001",
+  "stamp": "9b7abb45a5f69482dd5b80221ef8ac1eb476dccf8e3fa6858c21b7e6c23f2622",
+  "parent": "FRONT-01-v0.1/D0",
+  "date": "2026-12-13",
+  "closed": "구판 일시 미확인",
+  "mode": "candidate",
+  "assets": {
+    "source": "FRONT/01/source/B-001/p001/segments.jsonl",
+    "metadata": "FRONT/01/metadata/M001/metadata.json",
+    "glossary": "glossary/G001/glossary.json"
+  },
+  "rights": "비움 자체 제작분 CC0 1.0 · 제3자 자료와 그 권리는 적용 대상에서 제외 · 저장소 RIGHTS.md 참조",
+  "warning": "문헌별 감수 단계와 판을 확인하여 인용하세요. D1·D2는 전문가 전편 감수 이전의 자료입니다.",
+  "correction": "",
+  "citation": "FRONT/01/cycles/C01/D1/p001",
+  "rule": "0.5",
+  "files": {
+    "README.md": "cabe748d5829458e78559104ef97451a6f37a712f01f9ca91158435af56f9c12",
+    "alignments.jsonl": "d098464faf839e18c50a68e241661dad8a4b9209b50c300d69cdf876cacf2dfa",
+    "changes.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "checks.json": "ad560d785c7982fc632d3bc3b2b313a84a60baf56919739c1ef4013538c9e536",
+    "decisions.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "notes.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "reviews.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "runs.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "senses.jsonl": "d98398e442c1a8ba022ecea2a1e43d8b8c8ff31af13ca6acc95934a8f4c9d616",
+    "tokens.jsonl": "3bd4aa94a6d46261120489a6202ac0a6b40010da759fe0b1a7d53ddec75107e2",
+    "translation.jsonl": "a80a6bba4329d2dc288ea4565a3c6525ef6433c434be5b2c307b492f4df9a8b7",
+    "uses.jsonl": "b3e257f032e815b428a3588c663114b3daaab4cb2b2a7c591697b60f6a01e3a3",
+    "variants.jsonl": "937bd9c5768103818a79befa8b17a6306d0995bf4b0cf2022ec655863c92d1c1"
+  }
+}

@@ -1,0 +1,7 @@
+{"ko_spans": [[0, 14]], "mode": "직접 대응 후보", "reason": "此書 곁의 소자다. 주어는 드러나지 않는다.", "segment": "FRONT-04-P01", "stage": "D2", "tokens": ["FRONT-04-P01-S001-001", "FRONT-04-P01-S001-002"]}
+{"ko_spans": [[50, 77]], "mode": "직접 대응 후보", "reason": "004의 作謗會와 같은 구문으로 읽었다. 法會로 끊는 독법도 검토한다.", "segment": "FRONT-04-006", "stage": "D2", "tokens": ["FRONT-04-006-S001-013", "FRONT-04-006-S001-014", "FRONT-04-006-S001-015", "FRONT-04-006-S001-016", "FRONT-04-006-S001-017", "FRONT-04-006-S001-018"]}
+{"ko_spans": [[50, 55]], "mode": "직접 대응 후보", "reason": "同倫五十二菩薩에 관한 설명이다. T19n0945 0128a21과 0128b03–06을 대조했다.", "segment": "FRONT-04-008", "stage": "D2", "tokens": ["FRONT-04-008-S001-008"]}
+{"ko_spans": [[65, 71]], "mode": "직접 대응 후보", "reason": "근기에 맞는 법 가운데서도 가장 잘 맞는다는 거듭된 강조다.", "segment": "FRONT-04-010", "stage": "D2", "tokens": ["FRONT-04-010-S001-012"]}
+{"ko_spans": [[80, 87]], "mode": "직접 대응 후보", "reason": "근기에 맞는 법 가운데서도 가장 잘 맞는다는 거듭된 강조다.", "segment": "FRONT-04-010", "stage": "D2", "tokens": ["FRONT-04-010-S001-014"]}
+{"ko_spans": [[63, 69]], "mode": "직접 대응 후보", "reason": "앞의 博覽과 C의 徧遊를 따른다. 인광 010의 偏界와 별도로 판단한다.", "segment": "FRONT-04-014", "stage": "D2", "tokens": ["FRONT-04-014-S001-011", "FRONT-04-014-S001-012"]}
+{"ko_spans": [[85, 88]], "mode": "직접 대응 후보", "reason": "백 고을에서 가르침을 얻는 대상을 가리킨다. 정보의 뜻으로 읽지 않는다.", "segment": "FRONT-04-014", "stage": "D2", "tokens": ["FRONT-04-014-S001-017"]}

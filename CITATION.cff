@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "구절 ID, 전사판, 번역판, 저장소 커밋을 함께 밝혀 주십시오."
+type: dataset
+title: "비움 정토십요 학술역경 연구자료 — 권두 5편 D1·D2"
+authors:
+  - name: "비움 (BIWOOM)"
+version: "FRONT-C01-p001"
+date-released: 2026-12-13
+url: "https://github.com/biwoom/jungto-studies"

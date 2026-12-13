@@ -1,0 +1,4 @@
+{"id": "FRONT-05-002-T01", "korean": "장", "level": 2, "reason": "표지를 제외한 3–164면과 합계 81장을 대조했다. 여기의 한 장은 합본 두 면이다.", "segment": "FRONT-05-002", "status": "전문가 어의 확인 대기", "surface": "頁", "tokens": ["FRONT-05-002-S001-005"]}
+{"id": "FRONT-05-005-T01", "korean": "아미타경요해", "level": 2, "reason": "W001의 총목 약제다. 성시본과 독립 T1762의 佛說을 넣지 않는다.", "segment": "FRONT-05-005", "status": "전문가 어의 확인 대기", "surface": "阿彌陀經要解", "tokens": ["FRONT-05-005-S001-001", "FRONT-05-005-S001-002"]}
+{"id": "FRONT-05-027-T01", "korean": "두 편", "level": 2, "reason": "우익의 문답과 염불법문을 묶어 센다. 장수와 구별한다.", "segment": "FRONT-05-027", "status": "전문가 어의 확인 대기", "surface": "二則", "tokens": ["FRONT-05-027-S001-005", "FRONT-05-027-S001-006"]}
+{"id": "FRONT-05-042-T01", "korean": "별책", "level": 2, "reason": "인광 014에서 밝힌 『왕생론주』와 『연화세계시』를 묶은 제5책이다.", "segment": "FRONT-05-042", "status": "전문가 어의 확인 대기", "surface": "附本", "tokens": ["FRONT-05-042-S001-002"]}

@@ -1,0 +1,18 @@
+{
+  "files": {
+    "translation.jsonl": "id ko sha256",
+    "notes.jsonl": "id kind segment body source author points lemma responsibility basis status",
+    "alignments.jsonl": "source target relation reason",
+    "variants.jsonl": "segment witness cells",
+    "tokens.jsonl": "id segment span physical text surface headword source_sha256 dictionary match characters status layer",
+    "senses.jsonl": "id level segment tokens surface korean reason status alternatives",
+    "changes.jsonl": "id before after reason",
+    "reviews.jsonl": "id target issue basis alternative uncertainty reference",
+    "decisions.jsonl": "id target decision reason verification accepted excluded impact reopen",
+    "runs.jsonl": "stage family model version time prompt_version",
+    "uses.jsonl": "segment tokens ko_spans mode stage reason"
+  },
+  "source": "id title original layer address parent offset anchor",
+  "offsets": "Unicode 0-based half-open",
+  "version": "0.5"
+}

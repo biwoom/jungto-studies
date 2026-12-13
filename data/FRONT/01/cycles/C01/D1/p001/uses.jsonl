@@ -1,0 +1,7 @@
+{"ko_spans": [], "mode": "미확인", "reason": "의욕과 뒤 동작", "segment": "FRONT-01-010", "stage": "D2", "tokens": ["FRONT-01-010-S001-007"]}
+{"ko_spans": [[26, 27]], "mode": "직접 대응 후보", "reason": "전자본문 徧과 문맥 廣布에 의한 독법", "segment": "FRONT-01-010", "stage": "D2", "tokens": ["FRONT-01-010-S001-008"]}
+{"ko_spans": [[28, 31]], "mode": "직접 대응 후보", "reason": "偏과 합역", "segment": "FRONT-01-010", "stage": "D2", "tokens": ["FRONT-01-010-S001-009"]}
+{"ko_spans": [], "mode": "미확인", "reason": "불서 보급을 가리키는 동사", "segment": "FRONT-01-010", "stage": "D2", "tokens": ["FRONT-01-010-S001-010"]}
+{"ko_spans": [[26, 31]], "mode": "합역", "reason": "B 4.03 欲偏界流通 · 어순 이동과 徧 이문을 포함한 검토 후보", "segment": "FRONT-01-010", "stage": "D2", "tokens": ["FRONT-01-010-S001-008", "FRONT-01-010-S001-009"]}
+{"ko_spans": [[36, 40]], "mode": "문법 기능", "reason": "B 4.03 欲偏界流通 · 어순 이동과 徧 이문을 포함한 검토 후보", "segment": "FRONT-01-010", "stage": "D2", "tokens": ["FRONT-01-010-S001-007"]}
+{"ko_spans": [[32, 36]], "mode": "분역 검토", "reason": "B 4.03 欲偏界流通 · 어순 이동과 徧 이문을 포함한 검토 후보", "segment": "FRONT-01-010", "stage": "D2", "tokens": ["FRONT-01-010-S001-010"]}

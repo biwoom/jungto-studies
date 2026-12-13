@@ -1,0 +1,39 @@
+{
+  "schema": "v1",
+  "unit": "05",
+  "stage": "D2",
+  "label": "동일 계열 AI 학술감수본",
+  "cycle": "C01",
+  "source": "B-001",
+  "number": "p001",
+  "stamp": "a9285de529bd362f64dd636bca72663ee5b1694de8e266b268d522bca57357d9",
+  "parent": "d5910f2d24658b7bbf0737f5c4bff8db9721495cf7fd5b1ba7907954ad7c142e",
+  "date": "2026-12-13",
+  "closed": "구판 일시 미확인",
+  "mode": "candidate",
+  "assets": {
+    "source": "FRONT/05/source/B-001/p001/segments.jsonl",
+    "metadata": "FRONT/05/metadata/M001/metadata.json",
+    "glossary": "glossary/G001/glossary.json"
+  },
+  "rights": "비움 자체 제작분 CC0 1.0 · 제3자 자료와 그 권리는 적용 대상에서 제외 · 저장소 RIGHTS.md 참조",
+  "warning": "문헌별 감수 단계와 판을 확인하여 인용하세요. D1·D2는 전문가 전편 감수 이전의 자료입니다.",
+  "correction": "",
+  "citation": "FRONT/05/cycles/C01/D2/p001",
+  "rule": "0.5",
+  "files": {
+    "README.md": "83293707b717b7556dda50b9cdad53c2d8e0e0d4393a8a9109a233c3c88e7528",
+    "alignments.jsonl": "d9b94c13d5718d58b3c06f5efffda84a1d080316636dbab0afc73b5134cc7c39",
+    "changes.jsonl": "4b85a91a29c0604f99c1298f4bdc6203bcdbaac1c7c1f1a2c15f46aae6a7e0db",
+    "checks.json": "f3422a0b7c234760786938f3bbba83e96fbb87714ec9f9a23c5d481f05fdd102",
+    "decisions.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "notes.jsonl": "8ac46ca1e060bfe46138fd85c4ea84fde227e1c0fb6da3f7e3455411e7b9c388",
+    "reviews.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "runs.jsonl": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "senses.jsonl": "94dfda3c6fd360d62ac65deb8c35f044cbe59130278f8f8ca4e3e1b827949bcc",
+    "tokens.jsonl": "c61e285ab47d77ef660de24aa8bdf77270e144af9bc5c87506496c9d1f2ed722",
+    "translation.jsonl": "f530f502c5416e68df5c00cfbc6754d50cfd08dc9aadbe0fdb0f71c86f2bbc04",
+    "uses.jsonl": "48d8eebcb7866ce10fa5a4f74124f29e343469c70e111aedb9897d7824107205",
+    "variants.jsonl": "32abd4803ae7c9295cddccf923cc7500999d146ab36008106150ff3dc5286d8e"
+  }
+}

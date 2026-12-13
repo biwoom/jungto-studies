@@ -1,18 +1,23 @@
-# 비움 『정토십요』 학술역경 연구
+# 비움 『정토십요』 학술역경 연구자료
 
-민국기 『원본정토십요』 5책 합본을 중심으로 한문 원전에서 한국어로 옮기며, 판본별 출처·번역의 근거·감수 범위를 기록하는 연구 프로젝트다. 현재 인광의 〈정토십요원문발간서〉가 전문가 1차감수 대기 단계에 있다.
+민국기 『원본정토십요』 합본 제1책 3–14면을 옮긴 권두 네 서문과 총목이다. 원문·역문·주석을 구절 ID로 연결했다.
 
-[학술역경·연구자료 공개 기획안 v0.4](docs/학술역경_기획안_v0.4.md)
+**기본판 D2는 동일 계열 AI 학술감수본이다.** D1은 원문에 충실하게 옮긴 AI 초역이다. 두 판 모두 전문가 전편 감수 전의 연구자료다. 인용할 때에는 저본과 판을 확인하고 [편별 미결 사항](docs/sources.md)을 함께 살펴보기 바란다.
 
-## 공개한 자료
+|편|저본 면|한문|AI 초역|AI 학술감수|
+|---|---|---|---|---|
+|01 인광 발간서|3–4|[전사](data/FRONT/01/source/B-001/p001/segments.jsonl)|[D1](data/FRONT/01/cycles/C01/D1/p001/translation.jsonl)|[D2](data/FRONT/01/cycles/C01/D2/p001/translation.jsonl)|
+|02 성시 중각서|5–11|[전사](data/FRONT/02/source/B-001/p001/segments.jsonl)|[D1](data/FRONT/02/cycles/C01/D1/p001/translation.jsonl)|[D2](data/FRONT/02/cycles/C01/D2/p001/translation.jsonl)|
+|03 고곤의 항주 중각서|11–12|[전사](data/FRONT/03/source/B-001/p001/segments.jsonl)|[D1](data/FRONT/03/cycles/C01/D1/p001/translation.jsonl)|[D2](data/FRONT/03/cycles/C01/D2/p001/translation.jsonl)|
+|04 관여의 양주 중각서|12–13|[전사](data/FRONT/04/source/B-001/p001/segments.jsonl)|[D1](data/FRONT/04/cycles/C01/D1/p001/translation.jsonl)|[D2](data/FRONT/04/cycles/C01/D2/p001/translation.jsonl)|
+|05 총목|14|[전사](data/FRONT/05/source/B-001/p001/segments.jsonl)|[D1](data/FRONT/05/cycles/C01/D1/p001/translation.jsonl)|[D2](data/FRONT/05/cycles/C01/D2/p001/translation.jsonl)|
 
-- [용어 용례 11건](glossary/terms.json)과 [읽기용 용어집](glossary/용어집.md). 구절 ID와 해시는 내부 기준판의 특정 번역에 연결된다.
-- [인광 서문의 용어주 초안](translation/annotations/FRONT/01/각주모음.md)과 [각주 데이터](translation/annotations/FRONT/01/notes.jsonl). 연구용 AI 초안이며 전문가 검토 대기 상태다.
-- [출현어 분석 예시](translation/analysis/FRONT/01/README.md)와 [4개 출현 데이터](translation/analysis/FRONT/01/tokens.jsonl).
-- [평가 전 기준선](translation/quality/FRONT/01/품질보고서.md). 공개 데이터와 Python 표준 라이브러리만으로 다시 집계할 수 있다.
+[전체 목록](data/catalog.json) · [용어 용례](data/glossary/G001/glossary.json) · [발행 확인서](releases/FRONT-C01-p001.json) · [자료 구조와 인용법](docs/guide.md) · [이용 조건](RIGHTS.md) · [발행 이력](CHANGELOG.md)
+
+저장소를 내려받은 뒤 루트에서 Python 3으로 실행하면 인광의 偏界 대목을 두 판으로 읽을 수 있다.
 
 ~~~sh
-python3 translation/quality/report.py translation/quality/FRONT/01/evaluation.json
+python3 -IB tools/reader.py data 01 --id FRONT-01-010 --compare C01/D1/p001
 ~~~
 
-번역은 D0 원자료, D1 AI 초역, D2 동일 계열 AI 학술감수, D3 전문가 1차감수, D4 타 계열 모델 검토 및 인간·주모델 협의, D5 전문가 2차감수를 거쳐 ‘R 역경완료-1차본’으로 고정한다. 실제 전문가 감수는 아직 진행 전이다. 자체 제작 연구자료의 초기 공개이며 원천 파일·비공개 검토 기록·완성 번역판은 이 배포에 포함되지 않는다. 인용 시 저장소 커밋과 구절 ID 및 감수 상태를 함께 명시한다.
+기존 [v0.4 기획안](docs/학술역경_기획안_v0.4.md), 루트의 glossary와 translation은 초기 연구 표본이다. 이번 발행 자료는 data에서 읽는다.
