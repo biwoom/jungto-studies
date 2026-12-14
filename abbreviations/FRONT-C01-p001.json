@@ -1,7 +1,7 @@
 {
   "schema": "biwoom.abbreviations/v1",
   "language": "ko",
-  "revision": 2,
+  "revision": 3,
   "updated": "2026-12-15",
   "target": {
     "project": "biwoom/jungto-studies",
@@ -382,7 +382,7 @@
           "id": "draft",
           "code": "D1",
           "label": "AI 초역",
-          "description": "주모델이 저본의 문맥과 표현을 따라 한국어로 옮긴 첫 번역이다.",
+          "description": "AI가 저본의 문맥과 표현을 따라 한국어로 옮긴 첫 번역이다. 인간 감수자가 한 편 전체를 검토하기 전의 판이다.",
           "example": "D1 AI 초역",
           "source": "docs/guide.md",
           "units": [
@@ -397,7 +397,7 @@
           "id": "scholarly",
           "code": "D2",
           "label": "동일 계열 AI 학술감수본",
-          "description": "초역을 맡은 모델과 같은 계열의 AI가 원문과 초역을 대조해 고친 판이다. 번역자가 한 편 전체를 감수하기 전이다.",
+          "description": "초역을 맡은 모델과 같은 계열의 AI가 원문과 초역을 대조해 고친 판이다. 인간 감수자의 전편 감수는 D3에서 시작한다.",
           "example": "D2 동일 계열 AI 학술감수",
           "source": "docs/guide.md",
           "units": [
@@ -411,8 +411,8 @@
         {
           "id": "first-review",
           "code": "D3",
-          "label": "1차 전편 감수",
-          "description": "인간 번역자가 한 편의 원문과 역문, 주석을 처음부터 끝까지 대조하고 고친다. 판단의 근거와 미결 사항을 남긴다.",
+          "label": "인간 1차 전편 감수",
+          "description": "인간 감수자가 한 편의 원문과 역문, 주석을 처음부터 끝까지 대조하고 고친다. 판단의 근거와 미결 사항을 남긴다.",
           "example": "D3",
           "source": "docs/guide.md",
           "units": [
@@ -427,7 +427,7 @@
           "id": "joint-review",
           "code": "D4",
           "label": "AI 협업감수",
-          "description": "다른 계열의 AI가 독립 대조와 근거 재검토를 수행한다. 인간 번역자가 주모델과 협의해 제안별로 결정하고 그 결과를 역문에 반영한다.",
+          "description": "다른 계열의 AI가 독립 대조와 근거 재검토를 수행한다. 인간 감수자가 주모델과 협의해 제안별로 결정하고 그 결과를 역문에 반영한다.",
           "example": "D4",
           "source": "docs/guide.md",
           "units": [
@@ -441,8 +441,8 @@
         {
           "id": "second-review",
           "code": "D5",
-          "label": "2차 전편 감수",
-          "description": "인간 번역자가 협의 결과를 반영한 원고 전체를 원문과 다시 대조한다. 변경하지 않은 대목과 주석도 살핀다.",
+          "label": "인간 2차 전편 감수",
+          "description": "인간 감수자가 협의 결과를 반영한 원고 전체를 원문과 다시 대조한다. 변경하지 않은 대목과 주석도 살핀다.",
           "example": "D5",
           "source": "docs/guide.md",
           "units": [
