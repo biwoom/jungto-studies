@@ -1,0 +1,23 @@
+{
+  "plan": "0.6",
+  "rule": "0.6",
+  "effective": "2026-12-14",
+  "previous": "0.5",
+  "form": "0.5",
+  "fields": "0.5",
+  "prompt": "0.5",
+  "release_contract": "1.0.0",
+  "candidate_contract": "1.2.0-rc.1",
+  "previous_commit": "8a8f6c471fa19ac7919834c655306d819a2f0559",
+  "catalog_sha256": "f16832203d31a93a59b681a5e9e535f361a034c7e0796fb068f2aab7723055a0",
+  "files": {
+    "docs/번역_운영규칙_v0.6.md": "ce29f91ed10f29da218e574624291a96c16847911d708d295e92c66470d02d49",
+    "docs/역경시스템_버전관리.md": "522bc02a91e948f3957cb6836e8a5a861991bff350e003643f54f6c450ef3365",
+    "docs/학술역경_기획안_v0.5.md": "89406a222e42817cc58d0e68823d0716732c35cf41598a57457517ad774300cc",
+    "docs/학술역경_기획안_v0.6.md": "67f55293bd84af2555a307d6ed5a3390ebb3bbbf254b9cdb4bc0e4ce937ad90b",
+    "schema/v1.1/bundle.schema.json": "24775ca7f5f8869b090811f06cf60a683920da4dd7de2e78589a8c34df2439ed",
+    "schema/v1.2/bundle.schema.json": "bde9d60b5b4cf4d6783cd13f2db580c8100a6269d9bb00773a919264fc95de52",
+    "schema/v1.2/reader.mjs": "b7953308672aa76fe03c1ca6b874fa0748b7657f846ac46b2abcee9f78cf6b18",
+    "schema/v1/bundle.schema.json": "f9ab699db3554f80da10bc602aad8d0f3ecaa9e9d67f33c43f2cfd2963ddfde9"
+  }
+}

@@ -1,6 +1,14 @@
 # 『정토십요』 공개판과 약어표 이용 안내
 
-2026년 12월 14일 · [학술역경 기획안 v0.5](https://github.com/biwoom/jungto-studies/blob/main/docs/학술역경_기획안_v0.5.md) · [권두 자료 읽기와 인용](https://github.com/biwoom/jungto-studies/blob/680f3a8f2e37daefb58dfdf65ae6c953fdb4a197/docs/guide.md) · [저본과 대조 범위](https://github.com/biwoom/jungto-studies/blob/680f3a8f2e37daefb58dfdf65ae6c953fdb4a197/docs/sources.md)
+2026년 12월 14일 · [학술역경 기획안 v0.6](https://github.com/biwoom/jungto-studies/blob/main/docs/학술역경_기획안_v0.6.md) · [권두 자료 읽기와 인용](https://github.com/biwoom/jungto-studies/blob/680f3a8f2e37daefb58dfdf65ae6c953fdb4a197/docs/guide.md) · [저본과 대조 범위](https://github.com/biwoom/jungto-studies/blob/680f3a8f2e37daefb58dfdf65ae6c953fdb4a197/docs/sources.md)
+
+[운영 규칙의 버전 관리](역경시스템_버전관리.md) · [v0.5 최종본](https://github.com/biwoom/jungto-studies/blob/8a8f6c471fa19ac7919834c655306d819a2f0559/docs/학술역경_기획안_v0.5.md) · [판별 규칙 호환 시안 1.2](https://github.com/biwoom/jungto-studies/blob/main/schema/v1.2/README.md)
+
+**2026년 12월 14일**　기획안과 운영 규칙을 v0.6으로 개정했다. 권두 C01 D1·D2의 `rule`은 0.5를 유지한다. 새 규칙은 이후 마감하는 판부터 적용한다. 현재 발행판은 그대로다. v0.6 기획안 §2.3에서 권두 열 판의 모델명과 연구책임자 확인 경위를 볼 수 있다.
+
+[번역 파이프라인 운영 규칙 v0.6](번역_운영규칙_v0.6.md) · [판별 검증 정보](versions.json) · [공개 자료 검사 도구](https://github.com/biwoom/jungto-studies/blob/main/tools/check_versions.py)
+
+GitHub에서 받은 저장소 루트에서 `python3 -B tools/check_versions.py`로 기획안·운영 규칙·스키마와 권두 최초 발행 10판의 해시를 확인할 수 있다. 적용 시점과 원자료를 추적하는 검사다. 전편 감수와 번역의 적합성은 이 명령으로 판정하지 않는다.
 
 ## 어느 판이 처음 열리는가
 
