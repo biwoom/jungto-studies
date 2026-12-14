@@ -1,6 +1,6 @@
 # 『정토십요』 약어와 기호
 
-2026-12-14 · FRONT-C01-p001 · 약어표 제1판 · [JSON](FRONT-C01-p001.json) · [제작 규칙](README.md) · [근거 자료](https://github.com/biwoom/jungto-studies/blob/680f3a8f2e37daefb58dfdf65ae6c953fdb4a197/docs/sources.md)
+2026-12-15 · FRONT-C01-p001 · 약어표 제2판 · [JSON](FRONT-C01-p001.json) · [제작 규칙](README.md) · [근거 자료](https://github.com/biwoom/jungto-studies/blob/680f3a8f2e37daefb58dfdf65ae6c953fdb4a197/docs/sources.md)
 
 적용 편은 해당 풀이를 보여 줄 범위다. 각 편에 모든 대조본의 대응문이 있다는 뜻으로 읽지 않는다.
 
@@ -68,10 +68,10 @@
 |---|---|---|---|---|
 | D0 | 원자료 | 영인과 대조본, 서지와 출전을 확보하고 원문을 전사하는 단계다. | [D0 원자료](https://github.com/biwoom/jungto-studies/blob/680f3a8f2e37daefb58dfdf65ae6c953fdb4a197/docs/guide.md) | 01 · 02 · 03 · 04 · 05 |
 | D1 | AI 초역 | 주모델이 저본의 문맥과 표현을 따라 한국어로 옮긴 첫 번역이다. | [D1 AI 초역](https://github.com/biwoom/jungto-studies/blob/680f3a8f2e37daefb58dfdf65ae6c953fdb4a197/docs/guide.md) | 01 · 02 · 03 · 04 · 05 |
-| D2 | 동일 계열 AI 학술감수본 | 초역을 맡은 모델과 같은 계열의 AI가 원문과 초역을 대조해 고친 판이다. 전문가의 전편 감수 전이다. | [D2 동일 계열 AI 학술감수](https://github.com/biwoom/jungto-studies/blob/680f3a8f2e37daefb58dfdf65ae6c953fdb4a197/docs/guide.md) | 01 · 02 · 03 · 04 · 05 |
-| D3 | 전문가 1차감수 | 전문가가 원문과 역문, 주석을 전편 대조해 확인하는 단계다. | [D3 전문가 1차 전편 감수](https://github.com/biwoom/jungto-studies/blob/680f3a8f2e37daefb58dfdf65ae6c953fdb4a197/docs/guide.md) | 01 · 02 · 03 · 04 · 05 |
-| D4 | AI 협업감수 | 다른 계열 모델의 검토 의견을 주모델과 인간 감수자가 항목별로 검토한다. 협의 결과를 반영해 역문을 고정한다. | [D4 타 계열 모델 검토](https://github.com/biwoom/jungto-studies/blob/680f3a8f2e37daefb58dfdf65ae6c953fdb4a197/docs/guide.md) | 01 · 02 · 03 · 04 · 05 |
-| D5 | 전문가 2차감수 | 전문가가 협의 반영본을 원문과 다시 대조하고 주석을 포함해 전편을 읽는 단계다. | [D5 전문가 2차 전편 감수](https://github.com/biwoom/jungto-studies/blob/680f3a8f2e37daefb58dfdf65ae6c953fdb4a197/docs/guide.md) | 01 · 02 · 03 · 04 · 05 |
+| D2 | 동일 계열 AI 학술감수본 | 초역을 맡은 모델과 같은 계열의 AI가 원문과 초역을 대조해 고친 판이다. 번역자가 한 편 전체를 감수하기 전이다. | [D2 동일 계열 AI 학술감수](https://github.com/biwoom/jungto-studies/blob/680f3a8f2e37daefb58dfdf65ae6c953fdb4a197/docs/guide.md) | 01 · 02 · 03 · 04 · 05 |
+| D3 | 1차 전편 감수 | 인간 번역자가 한 편의 원문과 역문, 주석을 처음부터 끝까지 대조하고 고친다. 판단의 근거와 미결 사항을 남긴다. | [D3](https://github.com/biwoom/jungto-studies/blob/680f3a8f2e37daefb58dfdf65ae6c953fdb4a197/docs/guide.md) | 01 · 02 · 03 · 04 · 05 |
+| D4 | AI 협업감수 | 다른 계열의 AI가 독립 대조와 근거 재검토를 수행한다. 인간 번역자가 주모델과 협의해 제안별로 결정하고 그 결과를 역문에 반영한다. | [D4](https://github.com/biwoom/jungto-studies/blob/680f3a8f2e37daefb58dfdf65ae6c953fdb4a197/docs/guide.md) | 01 · 02 · 03 · 04 · 05 |
+| D5 | 2차 전편 감수 | 인간 번역자가 협의 결과를 반영한 원고 전체를 원문과 다시 대조한다. 변경하지 않은 대목과 주석도 살핀다. | [D5](https://github.com/biwoom/jungto-studies/blob/680f3a8f2e37daefb58dfdf65ae6c953fdb4a197/docs/guide.md) | 01 · 02 · 03 · 04 · 05 |
 | R | 역경완료본 | 해당 주기의 역경과 감수를 마친 판이다. R1은 1차본, R2는 다음 개정 주기를 마친 2차본이다. 완료와 공개 승인은 별도로 기록한다. | [R1 역경완료-1차본](https://github.com/biwoom/jungto-studies/blob/680f3a8f2e37daefb58dfdf65ae6c953fdb4a197/docs/guide.md) | 01 · 02 · 03 · 04 · 05 |
 
 ## 어휘 분석과 사전 위치
@@ -84,4 +84,4 @@
 | CC# | CC-CEDICT | 이 판에서 참조한 사전 파일의 행 번호다. 주석 행을 포함해 1부터 센다. 사전 파일이 달라지면 행 번호도 달라질 수 있다. | [CC#38393](https://github.com/biwoom/jungto-studies/blob/680f3a8f2e37daefb58dfdf65ae6c953fdb4a197/data/FRONT/01/cycles/C01/D2/p001/tokens.jsonl) | 01 · 02 · 03 · 04 · 05 |
 | U+ | 유니코드 코드 포인트 | 뒤의 16진수로 글자를 식별한다. U+5E8F는 序다. 이 자료에서는 Unihan의 낱자 대조에 사용한다. | [U+5E8F](https://github.com/biwoom/jungto-studies/blob/680f3a8f2e37daefb58dfdf65ae6c953fdb4a197/data/FRONT/01/cycles/C01/D2/p001/tokens.jsonl) | 01 · 02 · 03 · 04 · 05 |
 
-약어 JSON의 SHA-256은 `6076488506479c951267de5d3adbe5aeac05b9c392d3569a044d1aa0384d7561`이다.
+약어 JSON의 SHA-256은 `dfee343fe08971eed4a3b2445dd6c60b05d8ad8a2f1e459450abc77403bef222`이다.

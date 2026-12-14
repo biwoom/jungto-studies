@@ -1,8 +1,8 @@
 {
   "schema": "biwoom.abbreviations/v1",
   "language": "ko",
-  "revision": 1,
-  "updated": "2026-12-14",
+  "revision": 2,
+  "updated": "2026-12-15",
   "target": {
     "project": "biwoom/jungto-studies",
     "release": "FRONT-C01-p001",
@@ -397,7 +397,7 @@
           "id": "scholarly",
           "code": "D2",
           "label": "동일 계열 AI 학술감수본",
-          "description": "초역을 맡은 모델과 같은 계열의 AI가 원문과 초역을 대조해 고친 판이다. 전문가의 전편 감수 전이다.",
+          "description": "초역을 맡은 모델과 같은 계열의 AI가 원문과 초역을 대조해 고친 판이다. 번역자가 한 편 전체를 감수하기 전이다.",
           "example": "D2 동일 계열 AI 학술감수",
           "source": "docs/guide.md",
           "units": [
@@ -411,9 +411,9 @@
         {
           "id": "first-review",
           "code": "D3",
-          "label": "전문가 1차감수",
-          "description": "전문가가 원문과 역문, 주석을 전편 대조해 확인하는 단계다.",
-          "example": "D3 전문가 1차 전편 감수",
+          "label": "1차 전편 감수",
+          "description": "인간 번역자가 한 편의 원문과 역문, 주석을 처음부터 끝까지 대조하고 고친다. 판단의 근거와 미결 사항을 남긴다.",
+          "example": "D3",
           "source": "docs/guide.md",
           "units": [
             "01",
@@ -427,8 +427,8 @@
           "id": "joint-review",
           "code": "D4",
           "label": "AI 협업감수",
-          "description": "다른 계열 모델의 검토 의견을 주모델과 인간 감수자가 항목별로 검토한다. 협의 결과를 반영해 역문을 고정한다.",
-          "example": "D4 타 계열 모델 검토",
+          "description": "다른 계열의 AI가 독립 대조와 근거 재검토를 수행한다. 인간 번역자가 주모델과 협의해 제안별로 결정하고 그 결과를 역문에 반영한다.",
+          "example": "D4",
           "source": "docs/guide.md",
           "units": [
             "01",
@@ -441,9 +441,9 @@
         {
           "id": "second-review",
           "code": "D5",
-          "label": "전문가 2차감수",
-          "description": "전문가가 협의 반영본을 원문과 다시 대조하고 주석을 포함해 전편을 읽는 단계다.",
-          "example": "D5 전문가 2차 전편 감수",
+          "label": "2차 전편 감수",
+          "description": "인간 번역자가 협의 결과를 반영한 원고 전체를 원문과 다시 대조한다. 변경하지 않은 대목과 주석도 살핀다.",
+          "example": "D5",
           "source": "docs/guide.md",
           "units": [
             "01",
