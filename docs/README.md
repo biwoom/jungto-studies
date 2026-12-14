@@ -19,6 +19,12 @@
 
 [권두 약어표 제1판](https://github.com/biwoom/jungto-studies/blob/592c294427eb2312faa6eaf096f5b38f1e49eef6/abbreviations/FRONT-C01-p001.md)은 7분류 35항목에 한국어 명칭과 풀이, 실제 용례, 출처와 적용 편을 담았다. 예를 들어 판본 기호 **C**와 역경 주기 **C01**의 쓰임을 구별한다. 약어표에 D3·D4·D5·R 설명이 있어도 실제 발행 여부는 [발행 확인서](https://github.com/biwoom/jungto-studies/blob/680f3a8f2e37daefb58dfdf65ae6c953fdb4a197/releases/FRONT-C01-p001.json)와 편별 목록에서 확인한다.
 
+## 판마다 달라지는 소제목
+
+한국어 편집 소제목은 원전의 표제와 구별한다. D3와 D5에서 편집자가 소제목을 다듬거나 문단 앞에 추가하면 그 번역판의 목차도 함께 바뀐다. 이전 판의 제목과 원문 구절 ID는 그대로 유지한다.
+
+[소제목 연동 규격 1.1.0 시안과 판독 예제](https://github.com/biwoom/jungto-studies/blob/main/schema/v1.1/README.md)를 공개했다. 현재 발행된 권두 다섯 편은 계속 1.0.0 규격을 사용한다.
+
 ## 리더기 연동 기준
 
 1. 발행 확인서와 대조한 `catalog.units[편].versions`에서 주기 번호, 단계(D1 < D2 < D3 < D4 < D5 < R), 같은 단계의 공개 번호 순으로 가장 높은 판을 구한다. 번호는 정수로 비교한다. 예를 들어 D3/p001은 D2/p002보다 우선한다. 목록의 `default`와 확인서의 공통 또는 편별 기본판이 계산 결과와 다르면 새 배포를 중단한다.
