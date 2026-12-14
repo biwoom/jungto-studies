@@ -20,8 +20,10 @@ def check(ok, item):
 
 def main():
     reg = obj('docs/versions.json')
-    check(reg['plan'] == reg['rule'] == '0.6' and reg['previous'] == '0.5', '기획 및 운영 규칙')
+    check(reg['plan'] == '0.6.1' and reg['previous_plan'] == reg['rule'] == '0.6' and reg['previous'] == '0.5', '기획 및 운영 규칙')
     expected = {'docs/학술역경_기획안_v0.5.md', 'docs/학술역경_기획안_v0.6.md',
+                'docs/학술역경_기획안_v0.6.1.md', 'docs/번역_운영규칙_v0.6.1.md',
+                'docs/역경시스템_버전관리_v0.6.1.md',
                 'docs/역경시스템_버전관리.md', 'docs/번역_운영규칙_v0.6.md',
                 'schema/v1/bundle.schema.json', 'schema/v1.1/bundle.schema.json',
                 'schema/v1.2/bundle.schema.json', 'schema/v1.2/reader.mjs'}
@@ -40,7 +42,7 @@ def main():
         for key, folder in unit['versions'].items():
             m = obj('data/'+folder+'/manifest.json')
             check(m['unit'] == n and m['stage'] == key.split('/')[1] and m['rule'] == '0.5', folder)
-    print('기획·운영 0.6, 직전 0.5, 규격 3종, 최초 발행 확인서와 권두 10판 일치')
+    print('기획안 0.6.1, 운영 0.6, 직전 운영 0.5, 규격 3종, 최초 발행 확인서와 권두 10판 일치')
 
 if __name__ == '__main__':
     main()

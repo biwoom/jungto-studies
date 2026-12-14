@@ -1,5 +1,5 @@
 {
-  "plan": "0.6",
+  "plan": "0.6.1",
   "rule": "0.6",
   "effective": "2026-12-14",
   "previous": "0.5",
@@ -18,6 +18,13 @@
     "schema/v1.1/bundle.schema.json": "24775ca7f5f8869b090811f06cf60a683920da4dd7de2e78589a8c34df2439ed",
     "schema/v1.2/bundle.schema.json": "bde9d60b5b4cf4d6783cd13f2db580c8100a6269d9bb00773a919264fc95de52",
     "schema/v1.2/reader.mjs": "b7953308672aa76fe03c1ca6b874fa0748b7657f846ac46b2abcee9f78cf6b18",
-    "schema/v1/bundle.schema.json": "f9ab699db3554f80da10bc602aad8d0f3ecaa9e9d67f33c43f2cfd2963ddfde9"
-  }
+    "schema/v1/bundle.schema.json": "f9ab699db3554f80da10bc602aad8d0f3ecaa9e9d67f33c43f2cfd2963ddfde9",
+    "docs/역경시스템_버전관리_v0.6.1.md": "f813aa46478dc9c68d06bfa28561604897de0e9a194bc87e145478c7fd94f6ba",
+    "docs/번역_운영규칙_v0.6.1.md": "a79ca8f20f7a230d6853dd0c3b947d81ef91d6a15d498a9b63a0850ae2e15324",
+    "docs/학술역경_기획안_v0.6.1.md": "cb053a87b7d35bddd8bf04d54b653444254af1d0603e282f6e90454d4af4e00c"
+  },
+  "previous_plan": "0.6",
+  "previous_plan_commit": "a118fd79e29f7eda30b81291f978dfe05abec46f",
+  "text_effective": "2026-12-15",
+  "guide_sha256": "205f7adb2edc4aec66508b1798b0ef2110a7032fddecf4067752f2ff594b9a67"
 }
