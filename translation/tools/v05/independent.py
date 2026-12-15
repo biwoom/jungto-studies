@@ -135,7 +135,10 @@ def prepare(d1,source,out):
     start=dict(d1=d1,source=source)
     check_start(start)
     check_result(d1,plain(d1))
-    models.linked(models.scope(work_of(d1),d1['cycle'],'D1'),d1)
+    first=models.linked(models.scope(work_of(d1),d1['cycle'],'D1'),d1)
+    original=load(models.folder(first['scope'])/'0001.json')['evidence']
+    if 'plan_sha256' in proof or 'plan_sha256' in (original or {}):
+        need(proof==first['evidence']==original,'격리된 초역과 같은 과정에서 선독해야 합니다')
     # 이 파일만 분리된 독해 환경에 전달한다. 보관 폴더 자체를 열어 주지 않는다.
     need(out.parent.is_dir() and not out.exists() and not out.is_symlink()
          and not out.resolve().is_relative_to(ROOT.resolve())
@@ -173,14 +176,26 @@ def check_reading(d1,sent,reply):
 
 def freeze(run,reply):
     d1,sent,prev=opening(run)
-    need(permission(d1,True)==load(directory(run)/'01/착수.json'),'다른 프로세스')
+    proof=permission(d1,True)
+    need(proof==load(directory(run)/'01/착수.json'),'다른 프로세스')
     check_reading(d1,sent,reply)
-    return store(run,'02',{'독법.json':reply},prev)
+    return store(run,'02',reading_files(proof,run,d1,sent,reply),prev)
+
+def reading_files(proof,run,d1,sent,reply):
+    files={'독법.json':reply}
+    if 'plan_sha256' in proof:
+        from v10.isolation import verify_read
+        files['isolation.json']={'receipt':verify_read(proof['process'],d1,run,sent,reply)}
+    return files
 
 def frozen(run):
     d1,sent,prev=opening(run)
-    (reply,),head=replay(run,'02',prev,['독법.json'])
+    proof=load(directory(run)/'01/착수.json')
+    names=['독법.json']+(['isolation.json'] if 'plan_sha256' in proof else [])
+    items,head=replay(run,'02',prev,names)
+    reply=items[0]
     check_reading(d1,sent,reply)
+    need(dict(zip(names,items))==reading_files(proof,run,d1,sent,reply),'격리 실행 증빙 변경')
     return d1,reply,head
 
 def compare(run):

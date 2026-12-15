@@ -58,7 +58,7 @@ def main(argv):
             from v05.independent_checks import run
             with TemporaryDirectory() as folder:
                 run(Path(folder))
-    suite=unittest.defaultTestLoader.loadTestsFromNames(['test_v10_flow','test_v10_public'])
+    suite=unittest.defaultTestLoader.loadTestsFromNames(['test_v10_flow','test_v10_public','test_isolation','test_sequence'])
     results=unittest.TextTestRunner(verbosity=2).run(suite)
     need(results.wasSuccessful() and results.testsRun and not results.skipped, '격리 시험 실패 또는 누락')
     print('v0.10 검증 완료 · 실제 외부 요청·인간 서명·연구본 발행 없음')

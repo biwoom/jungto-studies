@@ -1,0 +1,7 @@
+# 실행과 인계 자료는 내부 작업실에만 둔다.
+/translation/runs/
+/translation/independent/
+/translation/memory/
+/translation/review10/
+__pycache__/
+*.pyc

@@ -3,6 +3,9 @@ import sys
 from v05 import policy
 
 def main(argv):
+    if argv and argv[0] == 'isolate':
+        from v10.isolation import main as isolate
+        return isolate(argv[1:])
     if argv and argv[0] == 'review10':
         from v10.cli import main as review
         return review(argv[1:])
@@ -23,7 +26,7 @@ def main(argv):
                     'terms': term_guard, 'learning': after_d2}
         if argv and argv[0] in commands:
             return commands[argv[0]].main(argv[1:])
-        message = 'project.py versions | binding | task | model | terms | d2 | learning | review10 | publish10 | verify10'
+        message = 'project.py versions | binding | task | model | terms | d2 | isolate | learning | review10 | publish10 | verify10'
         if argv in ([], ['--help'], ['-h']):
             print(message)
             return

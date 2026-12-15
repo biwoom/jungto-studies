@@ -145,6 +145,12 @@ def target(key,rec):
 
 def linked(key,rec):
     row=current(key)
+    if key['stage']=='D1':
+        first=load(folder(key)/'0001.json')
+        if 'plan_sha256' in (first.get('evidence') or {}):
+            from v10.isolation import verify_first
+            need(verify_first(first['evidence']['process'],rec)==first.get('isolation_sha256'),
+                 'D1 격리 증빙 불일치')
     if key['stage'] in ('D4-A','D4-B'):
         from .external import verify
         verify(row['evidence'],rec)
@@ -216,6 +222,9 @@ def write_record(key,rec,work_date,values,sources,*,reason=None,request=None,con
         receipt=fingerprint(checked(rec))
         need(not prior or prior['term_receipt']==receipt,'모델 정정으로 어휘 조사 영수증을 변경할 수 없습니다')
         row['term_receipt']=prior['term_receipt'] if prior else receipt
+    if key['stage']=='D1' and not prior and 'plan_sha256' in (evidence or {}):
+        from v10.isolation import verify_first
+        row['isolation_sha256']=verify_first(evidence['process'],rec)
     row['checksum']=fingerprint(row)
     put(folder(key)/f'{rev:04}.json',row)
     return current(key)

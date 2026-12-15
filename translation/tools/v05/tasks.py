@@ -18,11 +18,16 @@ def job(work,cycle,stage):
 def question(req):
     scopes=', '.join(' '.join(x[k] for k in ('work','cycle','stage')) for x in req['jobs'])
     observed=' · '.join(m.FIELDS[k]+' '+v for k,v in req['observed'].items() if k in m.FIELDS)
-    return (scopes+' / '+req['purpose']+' / '+req['scope']+' / '+req['environment']+
+    extra=''
+    if 'plan' in req:
+        from v10.sequence import verify_plan
+        verify_plan(req['jobs'],req['plan'])
+        extra=' / 격리된 Codex CLI에서 각 편의 D1·D2 선독을 승인 원문만으로 각각 1회 실행 · CLI model_id 및 소문자 추론 설정 필요 · 순서와 전사판 목록 '+fingerprint(req['plan'])
+    return (scopes+' / '+req['purpose']+' / '+req['scope']+' / '+req['environment']+extra+
             (' · 실행 표시값 '+observed if observed else '')+
             '\n연구책임자께서는 이번 프로세스에 사용할 제공사·계열, 모델 표시명, 버전, 추론 강도를 입력하거나 제시한 값 전체를 확인해 주세요. 최초 확인 전에는 작업을 시작하지 않습니다.')
 
-def request(jobs,purpose,scope,environment='Codex',observed=None,targets=None):
+def request(jobs,purpose,scope,environment='Codex',observed=None,targets=None,plan=None):
     need(jobs and len({fingerprint(job(**k)) for k in jobs})==len(jobs),'빈 작업 또는 중복 범위')
     need(all(m.text_ok(v) for v in (purpose,scope,environment)),'목적·범위·환경을 명시하세요')
     external=environment!='Codex'
@@ -36,6 +41,9 @@ def request(jobs,purpose,scope,environment='Codex',observed=None,targets=None):
         need(all(x['stage'] not in (*m.STAGES,*REVIEW10,'D2-read') for x in jobs),'단계 등록은 전편만 가능')
     req=dict(process=secrets.token_hex(16),created_at=now(),jobs=jobs,purpose=purpose,scope=scope,targets=targets,
              environment=environment,observed=values)
+    if plan is not None:
+        need(not external and targets is None, '주모델 전편 실행 범위 확인')
+        req['plan']=plan
     req['question']=question(req)
     put(home(req['process'])/'request.json',req)
     return req
@@ -60,6 +68,9 @@ def resolve(req,reply):
     if req['environment']=='Codex':
         need(values['family']=='OpenAI' and values['model'].lower().startswith(('gpt-','o1','o3','o4','codex-')),
              '기본 모델 제공사·계열 불일치')
+        if 'plan' in req:
+            from v10.worker import arguments
+            arguments(values)
     else:
         need(values['family']=='Anthropic' and 'claude' in values['model'].lower(),'외부 검토 계열 불일치')
     for key in req['jobs']:
@@ -96,7 +107,8 @@ def check(pid,key=None,observed=None,*,archive=False):
     need(key is None or key in req['jobs'],'프로세스 승인 범위 밖')
     need(all(values.get(k)==v for k,v in m.metadata(observed or {}).items()),'모델·설정 충돌, 재확인 필요')
     return dict(process=pid,approval_id=fingerprint(app),request_sha256=fingerprint(req),values=values,
-                confirmed_at=app['recorded_at'],scope=req['scope'],environment=req['environment'])
+                confirmed_at=app['recorded_at'],scope=req['scope'],environment=req['environment'],
+                **({'plan_sha256':fingerprint(req['plan'])} if 'plan' in req else {}))
 
 def begin(pid,key,context,inputs,targets):
     proof=check(pid,key)
