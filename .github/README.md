@@ -6,6 +6,8 @@
 
 D1부터 R까지 모두 연구본입니다. 신규 편과 새 주기는 D3 인간 1차 전편 감수를 마치고 세 판을 함께 승인한 뒤 D1·D2·D3를 동시에 공개합니다. 2026년 12월 13일 기공개한 권두 C01 열 판은 보존합니다.
 
+[권두 5편의 전편 검토 결과와 검사 도구](https://github.com/biwoom/jungto-studies/blob/main/docs/edition-review.md)를 공개했습니다. 이번에 검토한 개정 D2는 인간 감수 전의 내부 연구본입니다. 아래 링크는 인용할 수 있도록 보존한 첫 발행 자료입니다.
+
 [연구본과 최신연구본](https://github.com/biwoom/jungto-studies/blob/main/docs/README.md) · [학술역경 기획안 v0.9](https://github.com/biwoom/jungto-studies/blob/main/docs/학술역경_기획안_v0.9.md) · [운영 규칙](https://github.com/biwoom/jungto-studies/blob/main/docs/번역_운영규칙_v0.9.md) · [판독 시안 1.4](https://github.com/biwoom/jungto-studies/blob/main/schema/v1.4/README.md)
 
 |편|저본 면|한문|AI 초역|동일 계열 AI 재검토본|
