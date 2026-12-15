@@ -2,7 +2,7 @@
 from __future__ import annotations
 
 import argparse
-from datetime import date
+from datetime import date, datetime
 import json
 import os
 from pathlib import Path
@@ -13,6 +13,7 @@ from tempfile import TemporaryDirectory
 from v05 import (ROOT, NS, bundle, digest, fingerprint, index, jl, lines, load,
                  need, plain, put, sha, stamp)
 from v05.handoff import subset, safe_notes
+from v05.independent import filled
 from v05.public import SRC, FIELDS, fileset, latest_key
 from v05.policy import public_install, ORIGINAL_RECEIPT_SHA256
 
@@ -24,8 +25,30 @@ SPEC = (ROOT/'schema' if PUBLIC else ARCHIVE/'contract')/'v1.5'
 BASE = ARCHIVE/'data'
 PROJECT = 'biwoom/jungto-studies'
 STEPS = [f'D{i}-{part}' for i in (3, 4, 5) for part in 'ABC']
+PARTIAL = ('accepted', 'excluded', 'unresolved')
 HISTORY = set('id segment stage summary basis before after note heading_index decision reason '
-              'alternative reference proposer reopen accepted excluded applied'.split())
+              'alternative reference proposer reopen applied'.split()).union(PARTIAL)
+
+
+def _day(value, label):
+    need(isinstance(value, str) and date.fromisoformat(value).isoformat() == value, label+' 확인')
+    return value
+
+
+def _closed(record):
+    # Preserve the calendar date of the actual sign-off, without exporting its precise time.
+    value = record.get('closed')
+    need(isinstance(value, str) and value[:10] == datetime.fromisoformat(value).date().isoformat(),
+         '고정판 마감일 확인')
+    return value[:10]
+
+
+def _approval_day(approval, published, manifests):
+    day = _day(approval.get('approved_on'), '공개 승인일')
+    need(day <= _day(published, '발행일') and
+         all(m['closed'] <= day for m in manifests if m['rule'] == '0.10'),
+         '마감일·공개 승인일·발행일 순서 확인')
+    return day
 
 
 def node_root():
@@ -112,6 +135,8 @@ def public_history(disclosure, verified):
         need(set(item) <= (HISTORY | ({'public_id'} if 'decision' in item else set()))
              and all(isinstance(v, str) and v.strip()
              for k,v in item.items() if k != 'heading_index'), '공개 이력 허용 필드 확인')
+        if item.get('decision') != '부분수용':
+            need(all(k not in item for k in PARTIAL), '부분수용에만 수용·기각·미결 범위를 공개합니다')
         if 'decision' in item:
             # An internal proposal may point to "/headings". Its private key
             # is never a public ID. Accept the separate public_id mapping.
@@ -119,6 +144,12 @@ def public_history(disclosure, verified):
             if 'public_id' in item:
                 item['id'] = item.pop('public_id')
             need(row and row['verdict'] == item['decision'], '인간 판정과 공개 기록 불일치')
+            if item['decision'] == '부분수용':
+                # Never fill in omitted disclosure fields from the private decision.
+                need(all(filled(item.get(k)) and item[k] == row.get(k) for k in PARTIAL),
+                     '부분수용의 수용·기각·미결 범위와 인간 판정 대조 필요')
+                scopes = [''.join(item[k].split()) for k in PARTIAL]
+                need(len(set(scopes)) == 3 and '없음' not in scopes[:2], '부분수용의 서로 다른 범위 필요')
             target = row['target'].split('/')[0]
             segment = notes.get(target, {}).get('segment', target)
             need(segment == item['segment'], '판정 구절 연결 오류')
@@ -162,11 +193,16 @@ def _append(folder: Path, catalog: dict, verified: dict, disclosure: dict, *, si
     need([x['stage'] for x in steps] == STEPS[:end] and
          {s['stage'][:2]: s['sha256'] for s in steps if s['stage'].endswith('-C')} == verified['evidence'],
          '인계 증빙의 순서·협의 확인')
-    if stage != 'D4':
+    closed = _closed(rec)
+    day = _day(disclosure['date'], '발행일')
+    last = _day(steps[-1]['date'], '협의 완료일')
+    need(last <= closed <= day, '협의 완료일·마감일·발행일 순서 확인')
+    if stage == 'D4':
+        need(last == closed, 'D4-C 협의 완료일과 마감일 불일치')
+    else:
         need(verified['d5']['stage'] in ('D5','D5-C') and plain(verified['d5']) == plain(rec),
              'D5-C와 R의 전사·역문·각주·소제목 불일치')
-    day = disclosure['date']
-    need(date.fromisoformat(day).isoformat() == day, '발행일 확인')
+        need(last == _closed(verified['d5']), 'D5-C 협의 완료일과 인계판 불일치')
     item = catalog['units'].setdefault(unit, dict(versions={}, default=None))
     versions = item['versions']
     group = cycle+'/'+stage+'/'
@@ -216,7 +252,7 @@ def _append(folder: Path, catalog: dict, verified: dict, disclosure: dict, *, si
                  content=hashes(verified.get('d5',rec) if stage!='D4' else rec))
     manifest = dict(schema='v1', unit=unit, stage=stage, label=title, cycle=cycle, source=rec['source'],
                     number=number, stamp=stamp(rec), parent=prior['stamp'] if prior else None,
-                    date=day, closed=steps[-1]['date'], mode='simulation' if simulation else 'candidate',
+                    date=day, closed=closed, mode='simulation' if simulation else 'candidate',
                     assets=assets, rights=catalog['rights'], warning=warning, correction=correction,
                     citation=rel, rule='0.10', review=proof)
     bundle(folder/rel, out, manifest)
@@ -282,6 +318,8 @@ def receipt(desk,stage,public,folder,approval,output,base=BASE):
              '마감판·후보·공개 승인 대상 불일치')
     cat=load(folder/'catalog.json')
     files=package_files(folder)
+    approved_on = _approval_day(approval, public['date'],
+        (load(folder/path/'manifest.json') for u in cat['units'].values() for path in u['versions'].values()))
     release=approval['release']
     need(re.fullmatch('[a-zA-Z0-9][a-zA-Z0-9._-]*',release) and '..' not in release and
          release!='FRONT-C01-p001' and not (ARCHIVE/'releases'/(release+'.json')).exists(),
@@ -295,7 +333,7 @@ def receipt(desk,stage,public,folder,approval,output,base=BASE):
     reg=policy.verify()
     need(reg['current_rule_contract']==CONTRACT and reg['current_rule_release_approved'] is True,
          '양측 수신 규격 정식 채택 전에는 공개 확인서를 만들 수 없습니다')
-    result=dict(project=PROJECT, release=release, date=public['date'], status='approved',
+    result=dict(project=PROJECT, release=release, date=public['date'], approved_on=approved_on, status='approved',
                 contract=CONTRACT,catalog='data/catalog.json',catalog_sha256=approval['catalog_sha256'],
                 package_sha256=fingerprint(files),files=files,terms=cat['rights'],
                 units=sorted(cat['units']),versions=sorted({key for u in cat['units'].values() for key in u['versions']}),

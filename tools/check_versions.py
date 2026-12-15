@@ -46,7 +46,7 @@ def main():
               'schema/v1.5/bundle.schema.json','schema/v1.5/reader.mjs',
               'schema/v1.5/verify.mjs','schema/v1.5/README.md'}
     check(set(reg['files']) == expected, '근거 파일 목록')
-    check(sha256(read('docs/versions.json')).hexdigest()=='e7c3de4fc4329bbaa910d714647d0ac0c69d9a630305a890afc2d728e303e9af',
+    check(sha256(read('docs/versions.json')).hexdigest()=='2ee15179ae8826149df186dcf0f50df86a6c553ce97bb829eb7da95111017c2f',
           '현행 버전 대장')
     for name, digest in reg['files'].items():
         check(sha256(read(name)).hexdigest() == digest, name)

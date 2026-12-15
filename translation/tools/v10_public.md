@@ -37,7 +37,11 @@ python3 -B translation/tools/project.py publish10 verify candidate-data
 | `correction` | 최초 판에는 빈 문자열. 같은 단계의 학술 내용이 동일한 정정판에는 정정 사유. |
 | `middle_publication`, `skip_reason` | 해당 주기에 D4를 발행하면 true와 빈 문자열, R만 발행하면 false와 내부 생략 사유. |
 
-감수이력 한 항목에는 고유 id, segment, stage, summary, basis를 적는다. D4·D5의 decision은 내부 결정의 단계·ID·대상·처분과 대조한다. 내부 ID에 소제목용 빗금이 있으면 공개용 영숫자 ID를 public_id로 따로 써서 원래 ID를 대체한다. 판정과 함께 reason을 기록하고 부분수용은 accepted와 excluded, 판단보류는 reopen, 제3안 채택은 applied를 추가한다. 사람이 확인한 이설은 해당 note, alternative, reference를 함께 싣는다. 자유 문안의 실제 출전과 개인정보는 사람이 따로 점검한다.
+감수이력 한 항목에는 고유 id, segment, stage, summary, basis를 적는다. D4·D5의 decision은 내부 결정의 단계·ID·대상·처분과 대조한다. 내부 ID에 소제목용 빗금이 있으면 공개용 영숫자 ID를 public_id로 따로 써서 원래 ID를 대체한다. 판정과 함께 reason을 기록하고 판단보류는 reopen, 제3안 채택은 applied를 추가한다. 이설을 공개할 때는 인간 판정과 이유, 관련 역주·교감주 ID인 note, 이설인 alternative, 전거인 reference를 함께 싣는다. 자유 문안의 실제 출전과 개인정보는 사람이 따로 점검한다.
+
+부분수용을 공개할 때만 수용(`accepted`)·기각(`excluded`)·미결(`unresolved`) 범위를 모두 적는다. 미결이 없으면 ‘없음’이라고 쓴다. 세 문구는 해당 인간 판정과 각각 일치해야 한다. 공개를 승인받지 못한 범위가 있으면 그 판정의 공개를 보류한다. 도구가 비공개 판정에서 빠진 문구를 가져와 채우지 않는다.
+
+판별 명세의 마감일(`closed`)은 고정판에서 가져온다. D4는 D4-C 완료일과 같고, R은 D5-C 완료일과 같거나 그 뒤인 실제 R 마감일이다. 발행일(`date`)은 선별표에서 지정한다. 표시 정정 시에도 원래 마감일을 유지한다.
 
 ## 발행 확인서
 
@@ -47,6 +51,8 @@ python3 -B translation/tools/project.py publish10 verify candidate-data
 python3 -B translation/tools/project.py publish10 receipt DESK R1 disclosure.json candidate-data approval.json releases/RELEASE_ID.json
 ~~~
 
-내부 승인표에는 새 release ID, responsible, catalog_sha256, base_catalog_sha256, reader_sha256, terms를 둔다. rights에는 실제로 권리가 확인된 파일별 공개 상대 경로와 SHA-256을 기록한다. 검토 범위는 목록 자체와 목록에 든 모든 파일, 1.5 공개 JSON 스키마다. approved, reader_checked, privacy_checked, disclosure_checked, baseline_checked는 발행·리더기·개인정보·선별 내용·기준판을 각각 확인한 결과다.
+내부 승인표에는 새 release ID, responsible, approved_on, catalog_sha256, base_catalog_sha256, reader_sha256, terms를 둔다. rights에는 실제로 권리가 확인된 파일별 공개 상대 경로와 SHA-256을 기록한다. 검토 범위는 목록 자체와 목록에 든 모든 파일, 1.5 공개 JSON 스키마다. approved, reader_checked, privacy_checked, disclosure_checked, baseline_checked는 발행·리더기·개인정보·선별 내용·기준판을 각각 확인한 결과다.
+
+승인표의 `approved_on`에는 묶음 전체의 실제 공개 승인일을 YYYY-MM-DD로 적는다. 1.5.0 확인서는 이 날짜와 묶음 발행일 `date`를 구분해 공개한다. 포함된 모든 0.10 판의 마감일 ≤ 공개 승인일 ≤ 묶음 발행일을 확인한다. 예를 들어 모의 07편의 D5-C 완료일은 1월 1일, R 마감일은 1월 2일, 발행일은 1월 4일이다. 이 경우 1월 2~4일 사이의 승인일만 날짜 검사를 통과한다.
 
 이 명령들은 Git 전송이나 사이트 배포를 수행하지 않는다. 실제 발행에는 공개 확인서와 대조한 자료·고정 커밋을 사용한다. 검토 중인 원고, 승인표, 서명, 비용 자료, 요청과 응답 원본은 전달하지 않는다.

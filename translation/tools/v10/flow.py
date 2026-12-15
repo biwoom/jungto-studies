@@ -5,7 +5,7 @@ from v05 import (T, ROOT, models, policy, need, data, now, index, load, fingerpr
                  bundle, validate, plain, changes, stamp, sha, js, jl)
 from v05.independent import work_of, verify_d2, source_record, filled, exact
 from v05.external import clock, money
-from . import cross, edit
+from . import cross, edit, desk as workspace, evidence
 
 PREP = 'D2'
 ROOT_FILES = ('D1.json', 'D2.json', '검토근거.json', '전편검사.json')
@@ -43,7 +43,7 @@ def prepare(d1, final, review, report, desk=None, *, trial=False):
         need(prior['root'] == root, 'D2·검토 근거 충돌. 편집분 보존 후 별도 이관 필요')
         return desk
     files = dict(zip(ROOT_FILES, (d1, final, review, report)))
-    bundle(history/'000001', files, dict(stage=PREP, trial=trial, at=now(), seed=fingerprint(root)))
+    bundle(history/'000001', files, dict(stage=PREP, trial=trial, at=now(), seed=fingerprint(root), layout=2))
     return desk
 
 
@@ -83,6 +83,7 @@ def _move(s, step, record, folder, when, archive):
         else:
             files['접수.json'] = result
             entry['report'] = result
+            entry['basis'] = start['request'].get('evidence', [])
             s['next'] = {'D3-read':'D3-A', 'D3-A':'D3-B', 'D3-B':'D3-C'}[step]
     elif nxt == 'D3-C':
         _model(s, record, when, archive)
@@ -106,7 +107,7 @@ def _move(s, step, record, folder, when, archive):
         entry['record'] = close = dict(plain(d5), schema=d5['schema'], rule=d5['rule'],
             rule_sha256=d5['rule_sha256'], stage=name, parent=stamp(d5), closed=when)
         need(plain(close) == plain(d5), 'D5-C 본문·각주·소제목·전사판 변경')
-        files.update(_fixed(close))
+        files.update(_fixed(close,s['old_layout']))
         s['next'] = '완료'
     else:
         stage, part = nxt.split('-')
@@ -118,7 +119,7 @@ def _move(s, step, record, folder, when, archive):
             files['메모.json'] = edit.read(raw, parent, stage)['memos']
             rec.update(rule='0.10', rule_sha256=s['root']['d2']['rule_sha256'], closed=when)
             entry['record'] = rec
-            files['변경표.md'] = changes(parent, rec)
+            files['변경표.md'] = (changes if s['old_layout'] else workspace.changes)(parent, rec)
             files['인계.json'] = rec
         if part == 'A':
             s['next'] = stage+'-B'
@@ -156,9 +157,9 @@ def _move(s, step, record, folder, when, archive):
                 else:
                     if s.get('reopen'):
                         need(filled(record['reopened_basis']), 'D4 재심 결과·후속 재대조 필요')
-                    rows = edit.decisions(_choices(s, stage, rec), record['decisions'], rec, stage)
+                    rows = edit.decisions(_choices(s, stage, rec), record['decisions'], rec, stage, legacy=archive and s['old_layout'])
                     s['decisions'].extend(rows)
-                    files.update(_fixed(rec))
+                    files.update(_fixed(rec,s['old_layout']))
                     s['next'] = 'D5-A' if stage == 'D4' else 'R'
                     if stage == 'D5':
                         s.pop('reopen', None)
@@ -175,9 +176,9 @@ def _move(s, step, record, folder, when, archive):
     return files, dict(meta, head=s['head'])
 
 
-def _fixed(rec):
+def _fixed(rec,old):
     return {'인계.json': rec, 'translation.jsonl': jl(rec['rows']), 'notes.jsonl': jl(rec['notes']),
-            **edit.extracts(rec)}
+            **edit.extracts(rec,old=old)}
 
 
 def _model(s, record, when, archive):
@@ -220,7 +221,7 @@ def _remaining(s):
     source = {'D1/'+k:v for k,v in s['root']['d1'].get('materials', {}).get('pending', {}).items()}
     source.update({'D2/'+k:v for k,v in s['root']['d2'].get('pending', {}).items()})
     source.update({v['stage']+'/'+str(i)+'/'+v['id']:v for i,v in enumerate(s['decisions'])
-                   if v['verdict'] == '판단보류'})
+                   if not v['resolved']})
     return {k:dict(origin=v, decision='', basis='', reference='', impact='', notice_id='', reopen='')
             for k,v in source.items()}
 
@@ -258,7 +259,7 @@ def replay(desk):
          'D2 근거와 인계 해시 불일치')
     check_seed(root)
     s = dict(root=root, desk=desk, number=1, next='D3-read', head=fingerprint(meta), at=meta['at'],
-             completed={}, steps={}, decisions=[])
+             completed={}, steps={}, decisions=[], old_layout='layout' not in meta)
     for folder in paths[1:]:
         saved = validate(folder)
         data_files = {normalize('NFC', f.name):f.read_bytes() for f in folder.iterdir()
@@ -274,7 +275,10 @@ def replay(desk):
 def workpath(s):
     step = s['next']
     need(step[:2] in edit.NAMES, '현재 인간 편집 단계가 아닙니다')
-    return s['desk']/'work'/(f"{s['edit_number']:06d}-"+step[:2])/'원고.md'
+    root=s['desk']/'work'
+    folder=root/(f"{s['edit_number']:06d}-"+step[:2])
+    need(not root.is_symlink() and not folder.is_symlink(), '작업대 링크 경로 확인')
+    return folder/'원고.md'
 
 
 def manuscript(s):
@@ -287,13 +291,26 @@ def open_edit(desk):
     from v05 import put
     s = replay(desk)
     path = workpath(s)
-    if path.exists():
-        need(not path.is_symlink(), '편집 경로 확인')
-        return path
-    need(s['next'].endswith('-A'), '기존 원고 복구 필요. 작업 중 재생성 금지')
-    put(path.parent/'근거.md', edit.evidence_text(s, s['next'][:2]))
-    put(path, edit.render(s['parent'], s['next'][:2]))
+    stage,part=s['next'].split('-')
+    need(not path.is_symlink(), '편집 경로 확인')
+    fresh = not path.exists()
+    need((fresh and part=='A') or path.is_file(), '기존 원고 복구 필요. 작업 중 재생성 금지')
+    if fresh or not s['old_layout']:
+        files = {'근거.md':evidence.evidence(s), '00-감수안내.md':workspace.cover(s)}
+        if stage=='D5':
+            files['D4-C-한국어.md']=workspace.reading(s['parent'])
+        workspace.save(path.parent,files)
+    if fresh:
+        put(path, edit.render(s['parent'], stage))
+    if part=='C':
+        workspace.save(path.parent, {'협의.md':evidence.consultation(s)})
     return path
+
+
+def preview(desk):
+    s = replay(desk)
+    path = workpath(s)
+    return workspace.preview(path,s['parent'],s['next'][:2],manuscript(s))
 
 
 def form(desk, *, process=None, basis=None, response=None):

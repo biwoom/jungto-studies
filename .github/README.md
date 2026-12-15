@@ -20,12 +20,16 @@
 
 [전체 목록](https://github.com/biwoom/jungto-studies/blob/main/data/catalog.json) · [용어 용례](https://github.com/biwoom/jungto-studies/blob/main/data/glossary/G001/glossary.json) · [발행 확인서](https://github.com/biwoom/jungto-studies/blob/main/releases/FRONT-C01-p001.json) · [자료 구조와 인용법](https://github.com/biwoom/jungto-studies/blob/main/docs/guide-v0.10.md) · [이용 조건](https://github.com/biwoom/jungto-studies/blob/main/RIGHTS.md) · [발행 이력](https://github.com/biwoom/jungto-studies/blob/main/docs/versions.json)
 
+[권두 감수이력과 13개 구절의 검토 메모](https://github.com/biwoom/jungto-studies/blob/main/docs/front-review-guide.md)에서 변경 이유와 다음 감수에서 확인할 쟁점을 볼 수 있다.
+
 저장소를 내려받은 뒤 루트에서 Python 3으로 실행하면 인광의 偏界 대목을 두 판으로 읽을 수 있다.
 
 ~~~sh
-python3 -IB tools/reader.py data 01 --id FRONT-01-010 --compare C01/D1/p001
+python3 -IB tools/read-pilot.py data 01 --id FRONT-01-010
 ~~~
+
+최초 발행에 포함된 `tools/reader.py`는 D2를 당시 명칭인 ‘동일 계열 AI 학술감수본’으로 출력한다. 현재 표시명은 ‘동일 계열 AI 재검토본’이며 두 판 모두 인간 전편 감수 전이다.
 
 [감수·발행 도구와 재현 시험](https://github.com/biwoom/jungto-studies/blob/main/translation/tools/PUBLIC.md) · [기명 확인과 이설 보존](https://github.com/biwoom/jungto-studies/blob/main/docs/학술역경_기획안_v0.10.md#review)
 
-기존 [v0.4 기획안](https://github.com/biwoom/jungto-studies/blob/main/docs/학술역경_기획안_v0.4.md), 루트의 glossary와 translation은 초기 연구 표본이다. 이번 발행 자료는 data에서 읽는다.
+기존 [v0.4 기획안](https://github.com/biwoom/jungto-studies/blob/main/docs/학술역경_기획안_v0.4.md), 루트의 `glossary`와 `translation` 아래의 `analysis`, `annotations`, `quality`는 초기 연구 표본이다. 발행 자료는 `data`에서 읽고, 현행 감수 도구와 시험 절차는 `translation/tools/PUBLIC.md`에서 확인한다.

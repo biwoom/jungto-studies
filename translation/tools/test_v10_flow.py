@@ -120,7 +120,7 @@ class FlowTest(unittest.TestCase):
                     reopened_basis='영향 검토')
         record = edit.read(flow.manuscript(state), state['parent'], state['next'][:2])
         for x in form['decisions'].values():
-            x.update(verdict='부분수용', reason='문맥', evidence='원전', final=edit.contents(record)[x['target']],
+            x.update(verdict='부분수용', accepted='독법', excluded='문체', unresolved='없음', reason='문맥', evidence='원전', final=edit.contents(record)[x['target']],
                      severity='일반', resolved=True, impact='문맥', dissent=False)
             if x['id'] == 'A-1':
                 x.update(dissent=True, dissent_id=NOTE, dissent_basis='용례')
@@ -229,6 +229,77 @@ class FlowTest(unittest.TestCase):
         self.assertRaises(ValueError, flow.submit, self.desk, form)
         del form['decisions']['A-1']
         self.assertRaises(ValueError, flow.submit, self.desk, form)
+
+    def test_obsidian_roundtrip(self):
+        self.crosscheck()
+        p = flow.open_edit(self.desk)
+        docs=p.parent
+        self.assertIn('잠정 독법', (docs/'00-감수안내.md').read_text())
+        self.assertIn('추가 근거 확인',(docs/'근거.md').read_text())
+        self.assertIn('반론',(docs/'근거.md').read_text())
+        self.assertNotIn('모의 응답',(docs/'근거.md').read_text())
+        self.assertIn('](근거.md#'+RID+')',p.read_text())
+        p.write_text(p.read_text().replace('## 염불','## 수행과 염불').replace('생각함','생각한다'))
+        raw = p.read_bytes()
+        self.assertEqual(flow.open_edit(self.desk).read_bytes(),raw)
+        first=flow.preview(self.desk)
+        self.assertIn('수행과 염불',first.read_text())
+        self.assertIn('생각한다',(first.parent/'읽기본.md').read_text())
+        self.assertIn('念佛',(first.parent/'대역본.md').read_text())
+        self.assertIn('칭명',(first.parent/'각주모음.md').read_text())
+        self.assertIn('생각함',(first.parent/'변경표.md').read_text())
+        self.assertIn('각주 재대조',(first.parent/'변경표.md').read_text())
+        self.assertNotIn('<a id=',(first.parent/'읽기본.md').read_text())
+        self.assertEqual(p.read_bytes(),raw)
+        self.assertEqual(flow.preview(self.desk),first)
+        p.write_bytes(raw.replace(b'[^N01]:',b'[^missing]:'))
+        self.assertRaises(ValueError,flow.preview,self.desk)
+        self.assertIn(b'[^missing]:',p.read_bytes())
+        p.write_bytes(raw)
+        flow.submit(self.desk,self.human_form())
+        self.verify()
+        self.assertEqual(flow.open_edit(self.desk).read_bytes(),raw)
+        self.assertIn('전편 대조',(docs/'협의.md').read_text())
+        consult = self.consult()
+        rejected = deepcopy(consult)
+        rejected['decisions']['A-1']['excluded']='독법'
+        self.assertRaises(ValueError,flow.submit,self.desk,rejected)
+        flow.submit(self.desk,consult)
+        p5=flow.open_edit(self.desk)
+        reading=(p5.parent/'D4-C-한국어.md').read_text()
+        self.assertIn('생각한다',reading)
+        self.assertNotIn('念佛',reading)
+        self.assertNotIn('[^',reading)
+        self.assertIn('부분수용',(p5.parent/'근거.md').read_text())
+        self.assertEqual(flow.replay(self.desk)['next'],'D5-A')
+
+    def test_unresolved_portion_requires_followup(self):
+        self.crosscheck()
+        flow.open_edit(self.desk)
+        flow.submit(self.desk,self.human_form())
+        self.verify()
+        form=self.consult()
+        item=form['decisions']['A-1']
+        item.update(unresolved='이본 판독')
+        self.assertRaises(ValueError,flow.submit,self.desk,form)
+        item.update(resolved=False)
+        self.assertRaises(ValueError,flow.submit,self.desk,form)
+        item.update(reopen='이본 확인',owner='담당자',severity='중대')
+        self.assertRaises(ValueError,flow.submit,self.desk,form)
+        item.update(severity='일반')
+        flow.submit(self.desk,form)
+        self.edit('D5')
+        held=[x['origin'] for k,x in flow.form(self.desk)['remaining'].items() if k.startswith('D4/')]
+        self.assertEqual([x['unresolved'] for x in held],['이본 판독'])
+
+    def test_origin_link_and_old_form(self):
+        _,parent,_,_=fixture()
+        parent['rows'][0]['link']='[합본 1](../../../../sources/a.pdf#page=1)'
+        raw=edit.render(parent,'D4')
+        self.assertIn('](../../../../../../sources/a.pdf#page=1)',raw)
+        self.assertRaises(ValueError,edit.read,raw.replace('a.pdf','b.pdf').encode(),parent,'D4')
+        old=edit.legacy(parent,'D4').encode()
+        self.assertEqual(edit.read(old,parent,'D4')['rows'],edit.read(raw.encode(),parent,'D4')['rows'])
 
     def test_reopen(self):
         self.crosscheck()

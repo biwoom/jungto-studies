@@ -110,7 +110,8 @@ const safeText = text => !/(?:\/Users\/|\/home\/|\/Volumes\/|\/private\/|file:\/
 const internal = /(?:translation[\\/](?:execution|runs|independent|human|reviews)[\\/]|(?:독법|착수확인|추가승인|요청|회신|응답)\.json\b|\b(?:request_sha256|runtime_sha256|approval_sha256|approval_id|confirmed_at|question_id|response_id|session_id|conversation_id|raw_prompt|raw_response|execution_log|launch_id|preflight_id|model_approval|additional_model_approval|start_confirmation)\b|\b(?:evidence|grant)\b\s*["\x27\\]*\s*[:=]|\bscope\s*[:=])/iu;
 const allowedText = text => safeText(text) && !internal.test(text) &&
   !/(?:\/(?:tmp|var\/folders)\/|[A-Z]:\\\\|\\(?:Users|AppData)\\|(?:^|\W)\.env\b|[a-z0-9.+_-]+@[a-z0-9.-]+\.[a-z]{2,}|승인 회신|서명 원본|개인 메모|대화 원문)/iu.test(text);
-const validDay = s => !Number.isNaN(Date.parse(s)) && new Date(s).toISOString().slice(0,10) === s;
+const validDay = s => /^(?!0000)\d{4}-\d{2}-\d{2}$/.test(s) &&
+  !Number.isNaN(Date.parse(s)) && new Date(s).toISOString().slice(0,10) === s;
 const points = text => Array.from(text);
 const slice = (str, a, b) => points(str).slice(a,b).join('');
 function assertSpan(text, [a,b], location) {
@@ -248,7 +249,10 @@ function verifyScope(v,files) {
       (!i || proof.steps[i-1].date<=step.date) && !seen.has(step.sha256),'완료 범위·순서·날짜·증빙 '+v.key);
     seen.add(step.sha256);
   }
-  requireValid(m.closed===proof.steps.at(-1).date,'마감일 '+v.key);
+  // D4-C closes D4. R is separately closed after D5-C, possibly on another day.
+  const last=proof.steps.at(-1).date;
+  requireValid(validDay(m.closed) && m.closed<=m.date && (final ? last<=m.closed : last===m.closed),
+    '협의 완료일·마감일·발행일 순서 '+v.key);
   requireValid(proof.content.translation===m.files['translation.jsonl'] &&
     proof.content.notes===m.files['notes.jsonl'] && proof.content.source===files[m.assets.source].sha256,
     proof.basis+' 원문·역문·소제목·각주 불일치');
@@ -263,12 +267,23 @@ function verifyScope(v,files) {
     if (has('heading_index')) requireValid(src.get(k).layer==='본문' &&
       item.heading_index<(tr.get(k).headings?.length??1),'감수이력 소제목 '+item.id);
     requireValid(has('before')===has('after') && has('alternative')===has('reference'),'전후 문안·이설 근거 '+item.id);
+    if (has('alternative')) {
+      requireValid(has('decision'),'이설의 인간 판정 누락 '+item.id);
+      requireValid(has('note'),'이설의 각주 ID 누락 '+item.id);
+      requireValid(['역주','교감주'].includes(notes.get(item.note).kind),'이설은 역주·교감주에 연결 '+item.id);
+    }
     if (has('decision')) {
       requireValid(['D4','D5'].includes(item.stage) && has('reason'),'인간 최종 판정 근거 '+item.id);
       if (item.decision==='제3안 채택') requireValid(has('applied'),'제3안 채택 문안');
       if (item.decision==='판단보류') requireValid(has('reopen'),'보류 재개 조건');
-      if (item.decision==='부분수용') requireValid(has('accepted') && has('excluded'),'부분수용 범위');
-    } else requireValid(!['reason','accepted','excluded','reopen','applied'].some(has),'처분 없는 결정 근거');
+    } else requireValid(!['reason','reopen','applied'].some(has),'처분 없는 결정 근거');
+    const partial=['accepted','excluded','unresolved'];
+    if (item.decision==='부분수용') {
+      requireValid(partial.every(has),'부분수용 수용·기각·미결 범위 누락');
+      const scopes=partial.map(k=>item[k].replace(/\s/gu,''));
+      requireValid(new Set(scopes).size===3 && !scopes.slice(0,2).includes('없음') &&
+        scopes.every(s=>!/^(-|…|\.\.\.|todo|미작성|미검토|입력필요)$/iu.test(s)),'부분수용 범위 구분');
+    } else requireValid(!partial.some(has),'부분수용 외 범위 기재');
   }
   for (const row of v.checks.models??[]) {
     requireValid((final || !row.role.startsWith('D5')) &&
@@ -316,6 +331,7 @@ function verifyTenGroup(group,revisions,stages,byKey) {
     const prior=link && byKey.get(link);
     if (pos) {
       requireValid(link===revisions[pos-1].key && m.stamp===first.manifest.stamp && m.correction.trim() &&
+        m.closed===first.manifest.closed &&
         equal(m.review.steps,first.manifest.review.steps) && equal(m.review.content,first.manifest.review.content) &&
         ['translation','notes','source'].every(f=>equal(v[f],first[f])),'정정판 범위 '+group);
     } else if (parent) {
@@ -508,8 +524,9 @@ export function openBundle(directory,{mode,Ajv,catalogHash,asOf}={}) {
       }
       if (m.cycle==='C01' && ['D1','D2'].includes(m.stage))
         requireValid(m.rule==='0.5' && historic[n]?.[m.stage==='D1'?0:1]===m.stamp,'권두 최초 두 단계의 운영 규칙과 인계 해시를 보존하세요');
-      if (cycle==='C01' && ['D1','D2'].includes(stage) && mode==='candidate' && number==='p001')
-        requireValid(cat.files[dir+'/manifest.json']?.sha256===frozenManifests[n]?.[stage==='D1'?0:1],'권두 최초 명세 해시');
+      const pilot=cycle==='C01' && ['D1','D2'].includes(stage) && mode==='candidate' && number==='p001';
+      if (pilot) requireValid(!!frozenManifests[n] &&
+        cat.files[dir+'/manifest.json']?.sha256===frozenManifests[n][stage==='D1'?0:1],'권두 최초 명세 해시');
       if (!ten(m) && cycle==='C01' && !['D1','D2'].includes(stage) && mode!=='simulation')
         requireValid(['0.6','0.7','0.8','0.9'].includes(m.rule),'권두 후속판 운영 규칙');
       if (!ten(m) && m.cycle!=='C01') requireValid(['0.7','0.8','0.9'].includes(m.rule),'신규 주기 운영 규칙');
@@ -522,7 +539,7 @@ export function openBundle(directory,{mode,Ajv,catalogHash,asOf}={}) {
       requireValid(asset.source===prefix+'source/'+m.source+'/p001/segments.jsonl' &&
         asset.metadata.startsWith(prefix+'metadata/') && /\/M\d{3,}\/metadata\.json$/.test(asset.metadata) &&
         /^glossary\/G\d{3,}\/glossary\.json$/.test(asset.glossary),'공통 자산 '+key);
-      const v={key,manifest:m,source:take(asset.source,'segments',true),metadata:take(asset.metadata,'metadata'),
+      const v={key,pilot,manifest:m,source:take(asset.source,'segments',true),metadata:take(asset.metadata,'metadata'),
         glossary:take(asset.glossary,'glossary')};
       if (asset.crosswalk) v.crosswalk=take(asset.crosswalk,'crosswalk',true);
       for (const [file,sha] of Object.entries(m.files)) {
@@ -542,8 +559,6 @@ export function openBundle(directory,{mode,Ajv,catalogHash,asOf}={}) {
     const latestKey=latestResearch(byKey.keys());
     requireValid(byKey.has(latestKey) && u.default===latestKey,'최신연구본 불일치 '+n);
     for (const [key,v] of byKey) {
-      v.pilot=v.manifest.cycle==='C01' && ['D1','D2'].includes(v.manifest.stage) &&
-        !!historic[n] && mode==='candidate';
       v.researchType=key===latestKey?'최신연구본':'연구본';
       v.stageLabel=v.manifest.stage==='D2'?'동일 계열 AI 재검토본':v.manifest.label;
     }

@@ -13,6 +13,7 @@ def main(argv):
         ('form','다음 단계 전용 내부 확인서를 만든다'),
         ('record','확인서와 실제 실행·원고를 대조해 새 기록으로 고정'),
         ('open','D3-C 이후 인간 감수 원고를 준비하거나 편집 중 파일 경로 확인'),
+        ('preview','현재 저장본 검사 및 최신 목차·읽기본·대역본·각주·변경표 확인'),
         ('copy','사전 승인을 받은 해당 요청 하나만 빈 로컬 폴더에 복사'),
         ('check','기록 전체와 지정한 발행 기준판의 내용·인계 범위 검증')):
         parser = sub.add_parser(name, help=help_text)
@@ -31,7 +32,14 @@ def main(argv):
     args = p.parse_args(argv)
     desk = args.desk
     if args.action == 'open':
-        print(flow.open_edit(desk))
+        path = flow.open_edit(desk)
+        for label in ('00-감수안내.md','D4-C-한국어.md','협의.md'):
+            if (path.parent/label).is_file():
+                print(path.parent/label)
+        print(path)
+        return
+    if args.action == 'preview':
+        print(flow.preview(desk))
         return
     if args.action in ('form','record'):
         raw = args.response.read_bytes() if args.response else None

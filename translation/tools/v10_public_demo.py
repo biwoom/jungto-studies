@@ -25,18 +25,23 @@ def sample(unit='06', stage='D4', cycle='C01', *, middle=True, correction=''):
     note = dict(id=work+'-N1', kind='역주', segment=seg, body='문맥에 따라 명령형으로도 읽을 수 있다.',
                 source='모의 대조문 1.01', author=None, status='모의 검토',
                 points=[dict(segment=seg,start=idx,end=idx+2,anchor='마음',order=0,text_sha256=sha(ko))])
-    record = dict(unit=work,cycle=cycle,source='B-002',stage=stage,rows=rows,notes=[note],rule='0.10')
+    record = dict(unit=work,cycle=cycle,source='B-002',stage=stage,rows=rows,notes=[note],rule='0.10',
+                  closed=day+'T10:00:00+09:00')
     steps = [dict(stage=s,date=day,sha256=sha(work+cycle+s)) for s in STEPS[:9 if complete else 6]]
     history = [
         dict(id='Q1',segment=seg,stage='D3',summary='서술인지 명령인지 의견이 갈렸다.',basis='모의 문맥',proposer='타 계열 AI'),
         dict(id='P1',segment=seg,stage='D4',summary='서술형과 명령형을 대조했다.',basis='모의 전거',
-             decision='부분수용',reason='두 독법을 검토했다.',accepted='뜻',excluded='문체',
+             decision='부분수용',reason='두 독법을 검토했다.',accepted='뜻',excluded='문체',unresolved='없음',
              note=note['id'],proposer='주모델',alternative='다른 독법도 성립할 수 있다.',reference=note['source'])]
-    decisions = [dict(id='P1',stage='D4',target=seg,verdict='부분수용',dissent=True,dissent_id=note['id'])]
+    decisions = [dict(id='P1',stage='D4',target=seg,verdict='부분수용',dissent=True,dissent_id=note['id'],
+                      accepted='뜻',excluded='문체',unresolved='없음')]
     packet = dict(record=record,steps=steps,decisions=decisions,trial=True,
                   evidence={s['stage'][:2]:s['sha256'] for s in steps if s['stage'].endswith('-C')})
     if complete:
         packet['d5']=dict(deepcopy(record),stage='D5')
+        if unit=='07' and cycle=='C01':
+            record['closed']='2027-01-02T09:00:00+09:00'
+            day='2027-01-04'
         history.append(dict(id='P2',segment=seg,stage='D5',summary='표현을 다시 다듬었다.',basis='모의 정합성 재심',
                             decision='제3안 채택',reason='읽기와 뜻을 함께 고려했다.',applied=ko))
         decisions.append(dict(id='P2',stage='D5',target=seg,verdict='제3안 채택',dissent=False,final=ko))

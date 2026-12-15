@@ -8,7 +8,7 @@ from unittest.mock import patch
 
 from v05 import data,digest,load,lines,jl,put
 from v05.public import fileset,FIELDS,SRC
-from v10_public import BASE,_copy_base,_write_catalog,_append,prepare,verify
+from v10_public import BASE,_copy_base,_write_catalog,_append,_approval_day,prepare,verify
 from v10_public_demo import generate,sample
 
 
@@ -32,6 +32,22 @@ class TestPublication(unittest.TestCase):
             pilot=[row for row in info['versions'] if row['pilot']]
             self.assertEqual(len(pilot),10)
             self.assertEqual(sum(row['segments'] for row in pilot if row['stage']=='D2'),203)
+            # An isolated later correction carries the same stage, but is not a pilot.
+            unit=catalog['units']['01']
+            old=folder/unit['versions']['C01/D2/p001']
+            new=old.with_name('p002')
+            shutil.copytree(old,new)
+            m=load(new/'manifest.json')
+            citation=new.relative_to(folder).as_posix()
+            m.update(citation=citation,number='p002',correction='표기 정정')
+            (new/'manifest.json').write_bytes(data(m))
+            unit['default']='C01/D2/p002'
+            unit['versions'][unit['default']]=citation
+            catalog['files']=fileset(folder)
+            (folder/'catalog.json').write_bytes(data(catalog))
+            versions=verify(folder)['versions']
+            self.assertEqual(len(versions),11)
+            self.assertEqual(sum(row['pilot'] for row in versions),10)
 
     def test_five_paths(self):
         info=verify(self.output,True)
@@ -44,13 +60,31 @@ class TestPublication(unittest.TestCase):
                               ('09','C01/R1/p001'),('10','C02/D4/p001')]:
             u=cat['units'][unit]
             path=self.output/u['versions'][u['default']]
-            self.assertEqual(load(path/'manifest.json')['review']['previous'],expected)
+            manifest=load(path/'manifest.json')
+            self.assertEqual(manifest['review']['previous'],expected)
+            if unit=='07':
+                self.assertEqual(manifest['review']['steps'][-1]['date'],'2027-01-01')
+                self.assertEqual(manifest['closed'],'2027-01-02')
+                self.assertEqual(manifest['date'],'2027-01-04')
+                self.assertEqual(load(path/'checks.json')['history'][1]['unresolved'],'없음')
             if unit=='08':
                 changes=lines(path/'changes.jsonl')
                 self.assertTrue(any(row.get('field')=='headings' for row in changes))
                 self.assertTrue(any(isinstance(row['before'],str) for row in changes))
             if not expected:
                 self.assertEqual(lines(path/'changes.jsonl'),[])
+
+    def test_public_approval_date(self):
+        catalog=load(self.output/'catalog.json')
+        folder=self.output/catalog['units']['07']['versions']['C01/R1/p001']
+        m=load(folder/'manifest.json')
+        def approved(date):
+            return _approval_day({'approved_on':date} if date else {},m['date'],[m])
+        for date in ['2027-01-02','2027-01-03','2027-01-04']:
+            self.assertEqual(approved(date),date)
+        for date in [None,'2027-01-01','2027-01-05','20270103','2027-01-03T11:00:00','2026-02-30']:
+            with self.subTest(date=date),self.assertRaises(ValueError):
+                approved(date)
 
     def test_simulation_never_issues(self):
         with self.assertRaises(ValueError):
@@ -91,7 +125,8 @@ class TestPublication(unittest.TestCase):
 
     def test_producer_refusals(self):
         packet,public=sample('07','R1',middle=False)
-        for test in ['stage','trial','handshake','headings','middle','reason','verdict','dissent','applied','private']:
+        for test in ['stage','trial','handshake','headings','middle','reason','verdict','dissent','applied','private',
+                     'accepted','excluded','unresolved','duplicate','missing','early','late','d5-date','empty']:
             with self.subTest(test=test),TemporaryDirectory() as tmp:
                 x,y=deepcopy(packet),deepcopy(public)
                 if test=='stage': x['record']['stage']='D5'
@@ -104,13 +139,21 @@ class TestPublication(unittest.TestCase):
                 if test=='dissent': x['decisions'][0]['dissent']=False
                 if test=='applied': y['history'][2]['applied']='잘못된 문안'
                 if test=='private': y['history'][0]['raw_response']='혼입'
+                if test in ['accepted','excluded','unresolved']: y['history'][1][test]='다른 범위'
+                if test=='duplicate': y['history'][1]['unresolved']=x['decisions'][0]['unresolved']='문 체'
+                if test=='missing': del y['history'][1]['unresolved']
+                if test=='empty': y['history'][1]['accepted']=x['decisions'][0]['accepted']='없음'
+                if test=='early': x['record']['closed']='2026-12-31T12:00:00+09:00'
+                if test=='late': x['record']['closed']='2027-01-05T12:00:00+09:00'
+                if test=='d5-date': x['d5']['closed']='2027-01-02T12:00:00+09:00'
                 with self.assertRaises(ValueError):
                     _append(Path(tmp),dict(units={},rights='모의 시험'),x,y,simulation=True)
 
     def test_receiver_refusals(self):
         # Rehash the modified file, manifest and catalog. Every failure below is semantic.
         for test in ['stage','omission','order','human','critical','parent','heading','latest','delta',
-                     'private','alternative','decision','cycle','orphan','stepdate']:
+                     'private','alternative','decision','cycle','orphan','stepdate','note','verdict','unresolved',
+                     'duplicate','nonpartial','early','late','calendar']:
             with self.subTest(test=test),TemporaryDirectory() as tmp:
                 root=Path(tmp)/'sample'
                 shutil.copytree(self.output,root)
@@ -134,6 +177,16 @@ class TestPublication(unittest.TestCase):
                 if test=='delta': (folder/'changes.jsonl').write_text('')
                 if test=='private': checks['history'][0]['raw_response']='추가 항목'
                 if test=='alternative': del checks['history'][1]['reference']
+                if test=='note': del checks['history'][1]['note']
+                if test=='verdict':
+                    for field in ('decision','reason','accepted','excluded','unresolved'):
+                        del checks['history'][1][field]
+                if test=='unresolved': del checks['history'][1]['unresolved']
+                if test=='duplicate': checks['history'][1]['unresolved']='문 체'
+                if test=='nonpartial': checks['history'][2]['unresolved']='없음'
+                if test=='early': m['closed']='2026-12-31'
+                if test=='late': m['closed']='2027-01-02'
+                if test=='calendar': m['closed']='2027-02-30'; m['date']='2027-03-05'
                 if test=='decision': del checks['history'][2]['applied']
                 if test=='cycle': m['stage']='R2'
                 if test=='orphan': (folder/'orphan.json').write_text('{}')

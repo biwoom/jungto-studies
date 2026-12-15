@@ -2,6 +2,8 @@
 
 [목록](../data/catalog.json)의 units에서 두 자리 편 번호와 default 또는 versions의 판 키를 고른다. 파일 주소는 data 기준이다. 각 판의 manifest.json에서 assets를 따라가면 공통 전사판·서지·용어집이 있다. 구판의 마감 시각을 확인할 수 없는 경우 발행일로 채우지 않았다.
 
+[권두 감수이력 읽는 법과 구절별 검토 메모](front-review-guide.md) · [비움 역경 단계](https://biwoom.github.io/translation/#stage-guide)
+
 ## 판과 절차
 
 **시범본 · 예외 공개 · 인간 전편 감수 전**　2026년 12월 13일 공개한 권두 5편의 C01 D1·D2 열 판은 당시 자료와 인용 주소를 유지한다. D1은 AI 초역, D2는 동일 계열 AI 재검토본이다. p001은 각 판의 최초 발행 번호다.

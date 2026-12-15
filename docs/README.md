@@ -23,6 +23,8 @@
 
 공개할 수 있는 판정 이유와 이설은 해당 구절에서 찾아볼 수 있다. 인간의 채택 여부와 이설 병기를 구분한다. 연구에 사용할 때에는 구절 ID 및 `C01/D2/p001`과 같은 판 키와 발행일을 함께 인용한다. 이전의 README와 발행 자료는 당시 문구로 보존한다.
 
+[시범본의 감수이력과 구절별 검토 안내](https://github.com/biwoom/jungto-studies/blob/main/docs/front-review-guide.md)에서 빈 이력 파일, 실제 변경 내역, 다음 감수에서 확인할 사항을 구분한다.
+
 ## 약어의 뜻을 찾는 법
 
 [권두 약어표 제3판](https://github.com/biwoom/jungto-studies/blob/030f2c369a867a7920cc496aca3799494b821c61/abbreviations/FRONT-C01-p001.md)은 7분류 35항목에 한국어 명칭과 풀이, 실제 용례, 출처와 적용 편을 담았다. 예를 들어 판본 기호 **C**와 역경 주기 **C01**의 쓰임을 구별한다. 약어표에 D3·D4·D5·R 설명이 있어도 실제 발행 여부는 [발행 확인서](https://github.com/biwoom/jungto-studies/blob/680f3a8f2e37daefb58dfdf65ae6c953fdb4a197/releases/FRONT-C01-p001.json)와 편별 목록에서 확인한다.
@@ -36,6 +38,6 @@
 ## 리더기 연동 기준
 
 1. 발행 확인서와 대조한 일반 열람용 공개판만 대상으로 주기, 해당 규칙의 단계, 같은 단계의 공개 번호 순으로 편별 최신연구본을 정한다. 새 규격에서는 같은 주기의 D4보다 R을 우선한다. 단계 완료일이나 연구자료로 새 번역판을 만들지 않는다.
-2. [약어 JSON](https://github.com/biwoom/jungto-studies/blob/030f2c369a867a7920cc496aca3799494b821c61/abbreviations/FRONT-C01-p001.json)과 [스키마](https://github.com/biwoom/jungto-studies/blob/030f2c369a867a7920cc496aca3799494b821c61/abbreviations/schema.v1.json)는 번역판과 별도로 커밋과 SHA-256을 고정한다. `target`이 가리키는 번역판과 실제 등록한 번역판이 일치해야 한다. [제작·검증 규칙과 편별 추출 예제](https://github.com/biwoom/jungto-studies/blob/030f2c369a867a7920cc496aca3799494b821c61/abbreviations/연구본_운영규칙_v0.7.md)를 따른다.
+2. [약어 JSON](https://github.com/biwoom/jungto-studies/blob/030f2c369a867a7920cc496aca3799494b821c61/abbreviations/FRONT-C01-p001.json)과 [스키마](https://github.com/biwoom/jungto-studies/blob/030f2c369a867a7920cc496aca3799494b821c61/abbreviations/schema.v1.json)는 번역판과 별도로 커밋과 SHA-256을 고정한다. `target`이 가리키는 번역판과 실제 등록한 번역판이 일치해야 한다. [제작·검증 규칙과 편별 추출 예제](https://github.com/biwoom/jungto-studies/blob/030f2c369a867a7920cc496aca3799494b821c61/abbreviations/README.md)는 최초 약어표 제작 당시의 예시다. 신규 편은 [현행 약어 제작 규칙](https://github.com/biwoom/jungto-studies/blob/main/abbreviations/README.md)을 따른다.
 3. 약어 JSON의 `groups[].entries[]`에서 `units`에 현재 편 번호가 있는 항목을 직접 읽는다. `metadata.json`의 `sigla`와 판본 기호를 대조하고 중복을 제거한다. 단계 도움말은 D0과 해당 편의 공개 단계만 표시한다. R1·R2는 풀이를 찾을 때만 R로 묶는다.
 4. 새 번역판에는 발행 ID에 맞춘 새 약어표를 연결한다. 약어 설명만 정정하면 약어표 개정 번호와 고정 정보만 갱신한다. 최신연구본은 바뀌지 않는다. 등록된 표가 검증에 실패하면 새 배포를 멈추고 기존 정상본을 보존한다.
