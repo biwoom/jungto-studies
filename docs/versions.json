@@ -1,11 +1,11 @@
 {
-  "plan": "0.9",
-  "rule": "0.9",
+  "plan": "0.10",
+  "rule": "0.10",
   "effective": "2026-12-15",
-  "previous": "0.8",
+  "previous": "0.9",
   "form": "0.5",
   "fields": "0.5",
-  "prompt": "0.5",
+  "prompt": "0.10",
   "release_contract": "1.0.0",
   "candidate_contract": "1.4.0-rc.1",
   "previous_commit": null,
@@ -39,14 +39,41 @@
     "docs/번역_운영규칙_v0.9.md": "a8952e6a920f6ab3b2578712a216f964d4c9d8831a22015c49a706f0812f3ca5",
     "docs/역경시스템_버전관리_v0.9.md": "0e71d00869d17a831d36866e503a12ca38ecd661469241406f1a99975deb497f",
     "schema/v1.4/bundle.schema.json": "ceb31d0b89cfb1b8dec9e4f45b07ebb47353d17c64d58652307f35a5e33a1e7f",
-    "schema/v1.4/reader.mjs": "7290845996ccad80453f1a85e9477041a5755c6ad4d1c35f5a2d47c665de9047"
+    "schema/v1.4/reader.mjs": "7290845996ccad80453f1a85e9477041a5755c6ad4d1c35f5a2d47c665de9047",
+    "docs/versions-v0.9.json": "5837791c2fefa19713f413573f9e95ddb623de7e350a5d9959c899ac5aebe5e7",
+    "docs/정토십요_학술역경과_연구자료공개_기획안_v0.9.md": "b82af9607199f2db6a276ab9521bc1d349a01a631e96f25120fbcd3643749769",
+    "docs/학술역경_기획안_v0.10.md": "f062e22597261e24a5905357f1fcf17ec27b6064f7af5bc250731e6266128ab3",
+    "docs/번역_운영규칙_v0.10.md": "52fabfc64f256ed48865302b3d17ad63e437cd94ec4e1cb7537634f072cf7a52",
+    "docs/역경시스템_버전관리_v0.10.md": "bd36897695692b7931122c127b98b5d22f4fc0860116e2879c4c2240fe78df4b",
+    "schema/v1.5/bundle.schema.json": "e1b1afbc26c2179b24094466d2aa02ba57311ae14523d547d1129429b23675de",
+    "schema/v1.5/reader.mjs": "097604f9fd7205a376b8896300c2952cd8eceeb7c14f48b6fedc180a77337fd9",
+    "schema/v1.5/verify.mjs": "0ebda4d7d50a727709afb21cc08c589dbd9d1aa6e5530e0669292c6cbcdc3c58",
+    "schema/v1.5/README.md": "9e3faaf131353126bff44cb09574a41288509562778cd71712efa0756438fd42"
   },
-  "previous_plan": "0.8",
+  "previous_plan": "0.9",
   "previous_plan_commit": null,
   "text_effective": "2026-12-15",
-  "guide_sha256": "e9fbb9f6e935054009cdb77fcc27b54f0f77cb7f2b4afd45488b8cac25c464db",
-  "rule_sha256": "30602956053143b6b7ee59637a2b0197dd501212ab64f8477bb91058d67afca6",
+  "guide_sha256": "f54e98b062abeb4dc78561d21c770b9c98c40cd3c21447ec630caf9eea4c6155",
+  "rule_sha256": "8a37666a54b6324d45b36f343911c5eb2e96f69748a12714495e7f7ef6328b5e",
   "d2_protocol": "0.8",
   "candidate_max_rule": "0.9",
-  "current_rule_contract": null
+  "current_rule_contract": "1.5.0",
+  "current_rule_release_approved": false,
+  "public_exception": {
+    "release": "FRONT-C01-p001",
+    "units": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05"
+    ],
+    "cycle": "C01",
+    "stages": [
+      "D1",
+      "D2"
+    ],
+    "number": "p001",
+    "label": "시범본 · 예외 공개 · 인간 전편 감수 전"
+  }
 }

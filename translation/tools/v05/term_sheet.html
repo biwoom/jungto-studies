@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'">
+<title>정토십요 · 권두 어휘 조사표</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#faf9f5;color:#263830;font:15px/1.7 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo",sans-serif;overflow-wrap:anywhere}
+header{background:#153f38;color:#faf9f5;padding:19px 3.5vw;display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap}
+header strong{font:600 21px/1.4 Georgia,serif}header small{color:#dde9e6}main{max-width:1610px;margin:auto;display:grid;grid-template-columns:minmax(245px,21%) minmax(0,1fr) minmax(285px,28%);padding:26px 3.5vw;gap:2.4vw}
+section,aside,article{min-width:0}aside{position:sticky;top:10px;align-self:start}
+h1,h2,h3,p{margin:0 0 10px}h1,.han{font:500 40px/1.5 "Songti TC","Noto Serif CJK TC",serif;color:#173e34}.han{font-size:23px;line-height:1.85;letter-spacing:.035em}
+h2{font-size:17px;color:#155549;margin-top:23px}h3{font-size:14px;margin-top:12px;color:#775225}
+small,summary,.small{font-size:13px;color:#54625d}hr{border:0;border-top:1px solid #deddd3;margin:20px 0}
+button,a,summary{cursor:pointer;color:#145e52}button,input,select{font:inherit;padding:6px 10px;background:white;border:1px solid #c5cec7;border-radius:5px;color:#204d42}
+button:hover,a:hover{background:#e1eee8}button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #c87c1d}
+input,select{width:100%;margin:6px 0}input{padding:11px}.bar{display:flex;gap:5px;align-items:center;flex-wrap:wrap;margin:8px 0}
+.bar button{font-size:14px}.list{max-height:calc(100vh - 330px);overflow:auto;padding:3px}
+.list button{display:flex;align-items:center;justify-content:space-between;width:100%;text-align:left;border:0;border-radius:0;border-bottom:1px solid #e1e6df;gap:6px;padding:9px;background:transparent}
+.list button span{font-size:18px}.list button[aria-current=true],.list button:hover{background:#d6e8df;color:#104634}
+.list small{font-size:12px;flex-shrink:0}.list button b{color:#864a1d;font-size:12px}
+.blk{margin:12px 0;padding:14px 17px;border:1px solid #e1e3d9;background:white;border-radius:7px}
+.blk>:last-child{margin-bottom:0}mark{background:#ffdf98;color:#36250c;border-radius:3px;padding:1px 0}
+.tag{font-size:13px;color:#86410d;background:#f9ead6;padding:3px 8px;border-radius:3px;display:inline-block;margin:2px}
+.focus{padding:14px 18px;background:#f3efe3;border-left:3px solid #b78239;margin:12px 0}
+details{padding:10px 0;border-bottom:1px solid #deddd3}summary{font-size:15px;color:#175549}
+aside h2,section>h2:first-child{margin-top:2px}footer{border-top:1px solid #dcded6;padding:20px 3.5vw 40px}
+@media(max-width:1100px){main{grid-template-columns:240px minmax(0,1fr)}aside{grid-row:span 2}section{grid-column:2}}
+@media(max-width:720px){main{display:block;padding:16px}aside{position:static}.list{max-height:165px;margin-bottom:22px}h1{font-size:32px}header{gap:4px}.han{font-size:20px}}
+</style></head><body>
+<header><strong>淨土十要　권두 어휘 조사표</strong><small>내부 연구용　·　권두 02–05　·　C01 / p001　·　인간 판정 전</small></header>
+<main><aside>
+<label for="q">출현 탐색</label><input type="search" id="q" placeholder="한문, 출현 ID, 면열, 주석 번호" autocomplete="off">
+<select aria-label="조사 경로" id="mode"><option value="all">전체 출현과 결합 후보</option><option value="none">기존 직접 연결 없음</option><option value="marker">정복보 풀이의 이명·번역 표지</option><option value="moe">교육부 표제</option><option value="joined">인접 분절 결합 후보</option><option value="issue">보류·재심 질문이 있는 구절</option></select>
+<div class="bar" id="examples"></div>
+<small role="status" id="count"></small><nav class="list" id="list" aria-label="검색 결과"></nav>
+</aside>
+<article id="read" tabindex="-1"></article><section id="evidence" aria-label="근거와 조사 질문"></section></main>
+<footer><small>독법 고정 뒤의 내부 조사용입니다. 원문 전용 환경으로 보내지 마세요. 위치는 유니코드 문자 기준으로 0에서 시작하고 끝값은 제외합니다. 정복보 번호와 교육부 자료행은 소장 원자료의 위치입니다. 웹 사전 ID와 구별하세요.</small>
+<details><summary>조사 범위 · 자료판 · 출처</summary><div id="sources"></div></details></footer>
+<script type="application/json" id="dataset">@@SURVEY@@</script>
+<script>
+'use strict';
+const D=JSON.parse(document.getElementById('dataset').textContent), by=id=>document.getElementById(id);
+const all=new Map(D.items.map(x=>[x.id,x])), keys=Object.keys(D.rows), first=new Map();
+for(const x of D.items)if(!first.has(x.segment))first.set(x.segment,x.id);
+let chosen, matches, page;
+function el(node,tag,label,cls){let t=document.createElement(tag);if(label!=null)t.textContent=label;if(cls)t.className=cls;node.append(t);return t}
+function btn(node,label,fn){let b=el(node,'button',label);b.onclick=fn;return b}
+function panel(node,name,opened=false){let z=el(node,'details');el(z,'summary',name);z.open=opened;return z}
+function go(node,label,key){let id=first.get(key);if(id)btn(node,label,()=>openId(id,true))}
+function paint(node,text,spans,cls){let p=el(node,'p',null,cls),cs=Array.from(text);
+ let active=new Set();for(let [a,b] of spans)for(let j=a;j<b;j++)active.add(j);
+ let i=0;while(i<cs.length){let m=active.has(i),j=i+1;while(j<cs.length&&active.has(j)===m)j++;
+ el(p,m?'mark':'span',cs.slice(i,j).join(''));i=j}return p}
+const f=by('q'),mode=by('mode'),nav=by('list');
+function search(){
+ const q=f.value.trim().toUpperCase();
+ matches=D.items.filter(x=>{
+ let s=D.rows[x.segment],p=D.forms[x.word];
+ if(q&&![x.word,x.text,x.id,s.address,...s.marks,...x.physical.map(z=>z[0])].some(y=>y.toUpperCase().includes(q)))return false;
+ return {all:true,none:x.direct?.length===0,marker:p.ding_def.some(h=>h.marker),moe:p.moe_head.length,joined:!x.direct,issue:s.issues.length||s.cases.length}[mode.value]});
+ by('count').textContent=matches.length+'곳 · '+new Set(matches.map(m=>m.segment)).size+'구절';
+ page=0;nav.replaceChildren();more();nav.scrollTop=0
+}
+function more(){let start=page;page+=100;
+ for(let x of matches.slice(start,page)){
+ let b=btn(nav,null,()=>openId(x.id));b.dataset.id=x.id;b.setAttribute('aria-current',x.id===chosen);
+ el(b,'span',x.text);if(!x.direct)el(b,'b','결합');el(b,'small',x.segment.slice(6)+' · '+x.span[0])}
+ if(page<matches.length){let m=btn(nav,'다음 100곳',()=>{m.remove();more()})}
+}
+function openId(id,reset=false){
+ if(!all.has(id))return;
+ if(reset){f.value=all.get(id).word;mode.value='all';search()}
+ if(location.hash.slice(1)!==id)location.hash=id;else show(id);
+}
+function show(id){
+ const x=all.get(id);if(!x)return;chosen=id;
+ nav.querySelectorAll('button').forEach(b=>b.setAttribute('aria-current',b.dataset.id===id));
+ const s=D.rows[x.segment],k=x.segment,parts=id.split('+'),a=by('read'),z=by('evidence'),p=D.forms[x.word];
+ a.replaceChildren();z.replaceChildren();
+ el(a,'small','B-001　/　'+s.address+'　/　'+s.layer+'　/　'+k.slice(6));
+ let title=el(a,'h1',x.text);title.lang='zh-Hant';
+ el(a,'small',parts.join(' + ')+'　·　구절 ['+x.span.join(', ')+')');
+ el(a,'p',x.physical.map(t=>'B '+t[0]+' ['+t[1]+', '+t[2]+')').join('　'),'small');
+ if(x.word!==x.text)el(a,'span','부호를 제외한 검색형 '+x.word,'tag');
+ if(!x.direct)el(a,'span','결합 가설 · 기존 분절 유지','tag');
+ let source=el(a,'div',null,'blk');paint(source,s.original,[x.span],'han').lang='zh-Hant';
+ let i=keys.indexOf(k),bar=el(source,'div',null,'bar');
+ for(let j of [i-1,i+1])if(keys[j]?.slice(0,8)===k.slice(0,8))go(bar,(j<i?'이전 ':'다음 ')+keys[j].slice(6),keys[j]);
+ if(s.parent)go(bar,'모구절 '+s.parent.slice(6),s.parent);
+ let nearby=panel(a,'앞뒤 문맥과 소자');
+ for(let key of keys.slice(Math.max(i-3,0),i+4))if(key!==k&&key.slice(0,8)===k.slice(0,8)){
+ let r=D.rows[key];go(nearby,key.slice(6)+' '+r.layer,key);el(nearby,'p',r.original)}
+ for(let stage of ['D1','D2']){
+ let ranges=(D.uses[id]||[]).filter(y=>y[0]===stage);
+ el(a,'h2',stage==='D1'?'D1　AI 초역':'D2　동일 계열 AI 재검토본');
+ paint(a,s[stage],ranges.map(y=>y.slice(1,3)));
+ el(a,'small',ranges.length?'이 판의 대응 후보 · '+ranges.map(y=>y[3]).join(' / '):'이 판에서 이 출현만을 가리키는 대응 미확인 · 구절 전체 표시')}
+ if(s.additional){let c=el(a,'div',null,'focus');el(c,'b','P30 · 설명 범위 재심안');paint(c,s.D2,s.additional);el(c,'small','공개 부착점은 ‘오로지’ 한 곳입니다.')}
+ if(s.marks.length){
+ let b=panel(a,'D2 주석 '+s.marks.length+'건 · 표시 위치와 설명 대상',true);
+ for(let n of s.marks){let h=D.notes[n];el(b,'h3',n.slice(6)+'　'+h.kind+' · '+(h.lemma||''));el(b,'p',h.body);
+ el(b,'small',h.source);let row=el(b,'div',null,'bar');go(row,'대상 '+h.segment.slice(6),h.segment);
+ for(let t of h.points)go(row,'표시 '+t.segment.slice(6)+' · '+(t.anchor||'지점'),t.segment)}}
+ if(D.tours[k]){let b=panel(a,'성시와 고곤 · 겹치는 부분만 대조',true);
+ for(let [key,text] of Object.entries(D.tours)){go(b,key.slice(6),key);el(b,'p',text)}
+ el(b,'small','弘 / 洪과 권점 차이 보존 · 芬利는 03-008의 인용 범위 밖입니다.')}
+ for(let [kind,msg] of s.issues)el(a,'p',kind+' · '+msg,'focus');
+ if(s.cases.length){let b=panel(a,'구절 재심안 · 미반영 '+s.cases.length+'건');
+ for(let row of s.cases){el(b,'p',row['판단']);el(b,'small',row['근거']);el(b,'p',row['교체문'],'focus')}}
+ el(z,'h2','근거를 따라 읽기');
+ el(z,'p','같은 표기 '+D.items.filter(y=>y.word===x.word).length+'곳 · 02–05 범위','small');
+ btn(z,'다른 출현 찾기',()=>{f.value=x.word;mode.value='all';search();f.focus()});
+ if(x.word==='芬利'){
+ let c=el(z,'div',null,'focus');el(c,'strong','현응 『일체경음의』 권21');
+ el(c,'p','舊言芬利 … 此云白蓮花也');el(c,'p','「대보살장경」 제2권. 정복보의 재인용과 한 계통으로 셉니다. 맹약의 상대는 별도 논점입니다.');
+ let l=el(c,'a','영인 제4책 32면 ↗');l.href='https://upload.wikimedia.org/wikipedia/commons/e/e0/NLC892-411999021070-42349_%E4%B8%80%E5%88%87%E7%B6%93%E9%9F%B3%E7%BE%A9_%E7%AC%AC4%E5%86%8A.pdf#page=32';l.target='_blank';l.rel='noreferrer'}
+ el(z,'p',D.baseline[x.word]||(!x.direct?'결합 후보 · 단일 출현 ID 없음':('S001 직접 참조　'+(x.direct.join(' · ')||'없음'))),'small');
+ for(let [r,label] of Object.entries({ding_def:'정복보 풀이',ding_head:'정복보 표제',moe_head:'교육부 표제',moe_def:'교육부 풀이',cc_head:'CC-CEDICT 표제',derived:'이체 등 파생 표제'})){
+ let n=p.counts[r];let b=panel(z,label+'　'+(n===null?'검사 제외':n+'건'),!!n&&['ding_def','moe_head','ding_head'].includes(r));
+ if(!n)el(b,'small',n===null?'한 글자는 풀이 검색에서 제외합니다.':'이 검색형의 일치 없음');
+ for(let h of p[r]){let c=el(b,'div',null,'blk');if(h.marker)el(c,'span',h.marker,'tag');
+ el(c,'b',' '+h.headword);el(c,'p',h.ref+'　'+(h.domain||h.domains?.join(' · ')||h.kind||''),'small');
+ if(h.sense)el(c,'small','어의 '+h.sense+'　');if(h.span)el(c,'small','풀이 ['+h.span.join(', ')+')');
+ if(h.related?.length)el(c,'p','관련 '+h.related.join(' · '),'small')}
+ if(p.omitted[r])el(b,'small','외 '+p.omitted[r]+'건 · project.py lexicon 에서 표시 수 조정')}
+ for(let t of parts)for(let v of D.senses[t]||[])el(z,'p',v.join(' · '),'focus');
+ let signals=['items','cues'].flatMap(g=>(s[g]||[]).filter(v=>v.span[0]<x.span[1]&&x.span[0]<v.span[1]).map(v=>[g,v]));
+ if(signals.length){el(z,'h2','겹치는 조사 후보');for(let [g,v] of signals)el(z,'p',(g==='items'?'개별':'통독')+' · '+v.text+'　'+v.signals.join(' / '),'small')}
+ el(z,'h2','검토 질문');
+ const questions={'芬利':'於蓮華와 於芬利가 맺는 대구를 어떻게 읽는가? ‘누리다’와 조건형은 어디에 근거하는가?', '梨棗':'책판과 나무 중 어떤 풀이가 045–046의 간행 동사와 맞는가?', '勝觀':'習의 목적어와 대구가 불명 해석을 지지하는가?', '寧可':'앞뒤 두 술어의 범위는 어디까지인가? 반문과 권고 중 어느 쪽인가?', '現身說法':'화현과 자기 경험 중 어느 문맥인가? 소자의 실제 설명 대상은 어디인가?'};
+ el(z,'p',questions[x.word]||'분절을 바꾸거나 이름으로 읽으면 어순·발언층·수행의 범위가 어떻게 달라지는가?');
+ el(z,'p','근거와 반례를 대조하고 미결은 재개 조건과 함께 인계합니다. 이 화면은 입력이나 승인을 저장하지 않습니다.','small');
+ if(window.innerWidth<=720)a.scrollIntoView();else window.scrollTo(0,0)
+}
+for(const w of ['芬利','梨棗','勝觀','寧可','現身說法','12.05'])btn(by('examples'),w,()=>{f.value=w;mode.value='all';search();if(matches.length)openId(matches[0].id)});
+el(by('sources'),'p','中華民國教育部（Ministry of Education, R.O.C.）《重編國語辭典修訂本》（版本編號 2015_20260929） https://dict.revised.moe.edu.tw/');
+for(let v of Object.values(D.catalog.sources))el(by('sources'),'p',[v.name,v.edition,v.license,v.reference,v.sha256].join('　'));
+el(by('sources'),'p','C01 / p001 확인서 '+D.receipt+' · 내부 재심안 '+D.review);
+f.oninput=search;mode.onchange=search;f.onkeydown=e=>{if(e.key==='Enter'&&matches.length)openId(matches[0].id)};
+function follow(){show(all.has(location.hash.slice(1))?location.hash.slice(1):'FRONT-02-052-S001-020')}
+window.onhashchange=follow;f.value=all.get(location.hash.slice(1))?.word||'芬利';search();follow()
+</script></body></html>
