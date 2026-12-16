@@ -1,0 +1,2223 @@
+{
+  "schema": "biwoom.edition/1",
+  "repository": "biwoom/jungto-studies",
+  "work": "FRONT",
+  "unit": "02",
+  "key": "C01/D1/p001",
+  "source_sha256": "ba8ef6c789f48e17b47c8649be9b687587706c688314aea463f604cf1cf05bae",
+  "title": "영봉 우익대사 선정 정토십요 중각서",
+  "author": "성시(成時) · 표제 아래 서촉 반존(潘存) 평점 명기",
+  "source": {
+    "title": "原本淨土十要 전5책 합본",
+    "catalog": "https://commons.wikimedia.org/wiki/File:NLC416-07jh007012-96333_%E5%8E%9F%E6%9C%AC%E6%B7%A8%E5%9C%9F%E5%8D%81%E8%A6%81.pdf"
+  },
+  "rights": "비움 자체 제작분 CC0 1.0 · 제3자 자료와 그 권리는 적용 대상에서 제외 · 저장소 RIGHTS.md 참조",
+  "rows": [
+    {
+      "id": "FRONT-02-001",
+      "locator": "5.01",
+      "role": "표제",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-02-001",
+          "ko": "영봉 우익 대사께서 선정하신 『정토십요』를 다시 새기는 서문",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P01",
+      "locator": "5.01",
+      "role": "소자",
+      "layout": "inline",
+      "parent": "FRONT-02-001",
+      "translations": [
+        {
+          "id": "FRONT-02-P01",
+          "ko": "이 서문은 서촉의 반존이 평점하였다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-002",
+      "locator": "5.02–5.03",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-02-002",
+          "ko": "정토 법문이란 법계연기이다. 무엇을 법계라고 하는가. 우리들 눈앞의 한 생각의 마음은 덩어리같이 굳어 있지도, 또한 홀연히 스러지지도 않는다. 능히 일으키는 것이 있기만 하면 곧 소연에 속하고 능연인 것이 아니다. 부득이 억지로 이름하여 무상이라 한다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-003",
+      "locator": "5.03–5.04",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-02-003",
+          "ko": "그러나 허공과 토끼 뿔도 무상이라는 이름을 받는다. 허공에는 드러내 보이는 상이 있고 토끼 뿔에는 아주 없다는 상이 있으므로 참다운 무상이 아니다. 다시 부득이 이 무상을 억지로 참이라 이름한다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-004",
+      "locator": "5.04–5.06",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-02-004",
+          "ko": "오직 형상이 없으면서 참되므로 시방삼세의 의보와 정보, 물질과 마음, 나와 남, 범부와 성인 등의 법이 모두 나의 현전하는 일념의 무상진심 가운데 밝게 일제히 나타나며 모두 자기 마음을 체로 삼으니 달리 물건이 있지 않다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-005",
+      "locator": "5.06–5.07",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-02-005",
+          "ko": "마음이 형상 없고 참되니 마음으로부터 나타난 일체제법도 형상 없고 참되지 않은 것이 없다. 그러므로 그 가운데서 한 터럭 끝을 집어도 낱낱이 시방삼세의 의정·색심·자타·범성 등 법을 갖추어 남거나 모자람이 없다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-006",
+      "locator": "5.07–5.09",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-02-006",
+          "ko": "내지 기침 한 번 몸짓 한 번, 한 이름 한 글자도 자심의 전체대용 아닌 것이 없고, 기침과 몸짓과 이름과 글자 밖에 다시 한 법도 얻을 수 없다. 이것이 이른바 법계이다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-007",
+      "locator": "5.09–5.10",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-02-007",
+          "ko": "무엇을 법계연기라 하는가. 성인과 범부가 모두 이 법계이니 거칠고 미묘한 것이 아니며 줄고 늚이 없고 생사와 관계되지 않으며 미오와 상관없다. 그러나 깨달아 법계에 수순하므로 두 가지 열반을 내고, 미혹하여 법계에 거스르므로 두 가지 생사를 허망히 나타낸다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-008",
+      "locator": "5.10–5.12",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-02-008",
+          "ko": "미혹하여 거스르고 생사하는 중에도 법계는 완연하다. 다만 중생이 여태 깨닫지 못한 까닭에 마침내 알지 못한다. 제불보살이 이를 가엾이 여겨 일진법계에서 갖가지 인연을 일으키시니 세간과 출세간의 일과 종류가 헤아릴 수 없다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-009",
+      "locator": "5.12–6.02",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-02-009",
+          "ko": "한 마리 땅강아지나 개미도 모든 성인이 서로 구제하신다. 신력이 이미 같고 자비심도 평등하나 중생이 미혹하고 거스르며 허망하므로 교화를 받음이 같지 않다. 모든 불보살의 평등한 빛 가운데 인연의 유무와 인연 가운데 얕고 깊고 오래되고 가까운 차이가 있다. 인연의 몫이 다르므로 교화에 따르고 어긋남이 나뉜다. 혹 인연이 없으면 목을 빼어 기다려도 수고로울 뿐이다. 이를 법계연기라고 한다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-010",
+      "locator": "6.02–6.03",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-02-010",
+          "ko": "그러므로 교화를 베푸는 문에서는 오직 구슬을 매어 주는 한 뜻만을 논한다. 『법화경』과 같은 묘한 경전은 숙인을 널리 담론하였고 옛 성인이 네 가지 해석으로 밝혔는데 반드시 인연을 으뜸으로 삼았다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P02",
+      "locator": "6.02",
+      "role": "소자",
+      "layout": "note",
+      "parent": "FRONT-02-010",
+      "translations": [
+        {
+          "id": "FRONT-02-P02",
+          "ko": "아래 세 단락은 인용 증명이 깊고 미묘하니 정밀히 연구해야 한다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P03",
+      "locator": "6.03",
+      "role": "소자",
+      "layout": "note",
+      "parent": "FRONT-02-010",
+      "translations": [
+        {
+          "id": "FRONT-02-P03",
+          "ko": "인연석·약교석·본적석·관심석이다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-011",
+      "locator": "6.03–6.05",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-02-011",
+          "ko": "인연이 하나가 아니므로 가르침의 그물을 늦추고 펴며, 가르침에 일정한 방소가 없으므로 은덕이 관철되며, 은혜를 다할 수 없으므로 자기에게로 돌려 집안의 보배를 받아들인다. 그러므로 인연이 곧 제일의인 줄 안다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P04",
+      "locator": "6.04",
+      "role": "소자",
+      "layout": "note",
+      "parent": "FRONT-02-011",
+      "translations": [
+        {
+          "id": "FRONT-02-P04",
+          "ko": "본적을 가리킨다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P05",
+      "locator": "6.04",
+      "role": "소자",
+      "layout": "note",
+      "parent": "FRONT-02-011",
+      "translations": [
+        {
+          "id": "FRONT-02-P05",
+          "ko": "관심을 가리킨다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-012",
+      "locator": "6.05–6.06",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-02-012",
+          "ko": "예로부터 조사는 시절인연을 지극히 중시했다. 진실로 남에게 줄 법도 없고 말도 없으므로 정의 종자가 익은 곳에서 임시로 마음을 전한다고 말한다. 만일 그렇지 않으면 이치에 맞고 근기에 맞지 않아 말은 모조리 비량이 된다. 허공 꽃의 세계 안에는 스스로 세울 종지가 없다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P06",
+      "locator": "6.06",
+      "role": "소자",
+      "layout": "note",
+      "parent": "FRONT-02-012",
+      "translations": [
+        {
+          "id": "FRONT-02-P06",
+          "ko": "인연을 좇아 가르침을 일으키지 않으면 도리어 희론이 됨을 더욱 믿는다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-013",
+      "locator": "6.06–6.07",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-02-013",
+          "ko": "대경인 『화엄경』은 삼장의 왕인데 마지막 한 수는 원왕을 중시함으로 돌아간다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P07",
+      "locator": "6.07",
+      "role": "소자",
+      "layout": "note",
+      "parent": "FRONT-02-013",
+      "translations": [
+        {
+          "id": "FRONT-02-P07",
+          "ko": "대의가 빛나 감히 헤아려 의논하지 못한다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-014",
+      "locator": "6.07–6.08",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-02-014",
+          "ko": "무릇 중생이 정애에 끌려 환으로 세계를 이루고 반연한 그림자에 망령되이 집착하여 드디어 앞의 경계를 세운다. 그것을 접하면 생사가 호연하여 마침내 모두 업해로 돌아간다. 그런데도 업에 묶인 안에 오히려 하늘의 떳떳함과 땅의 의가 있고 만방이 미더움으로 여긴다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P08",
+      "locator": "6.08",
+      "role": "소자",
+      "layout": "note",
+      "parent": "FRONT-02-014",
+      "translations": [
+        {
+          "id": "FRONT-02-P08",
+          "ko": "이는 삼계 육도의 인연을 끌어 비유한 것이다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-015",
+      "locator": "6.08–6.09",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-02-015",
+          "ko": "하물며 제불보살은 자비와 지혜가 끝이 없고 색심이 모두 고요하며 진여를 근본으로 작용을 일으키고 법성에 칭합하여 기연을 드리우니, 접하면 생사가 사라져 마침내 모두 비장에 돌아감이겠는가.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-016",
+      "locator": "6.09–6.11",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-02-016",
+          "ko": "큰일이 구계에 미치고 깊은 은혜가 먼지 수 같은 해에 뻗친다. 이 법계에서 흘러나오지 않는 것이 없고 이 법계로 돌아오지 않는 것이 없다. 이것과 여섯 고리의 업박을 비교하면 어떠한가. 도리어 어긋나게 내버려두고 표준을 좇지 않을 수 있는가.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P09",
+      "locator": "6.10",
+      "role": "소자",
+      "layout": "note",
+      "parent": "FRONT-02-016",
+      "translations": [
+        {
+          "id": "FRONT-02-P09",
+          "ko": "음은 이(異)이며 늘인다는 뜻이다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-017",
+      "locator": "6.11–6.12",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-02-017",
+          "ko": "이 취지로 대장경의 가르침을 정밀히 연구하고 여러 종을 두루 상고하여 인토로부터 멀리 시방을 굽어보고 말류에서 삼제를 널리 본다면, 정토에 나기를 구하는 한 법이 참으로 법계 제일의 연기이다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P10",
+      "locator": "6.12–7.01",
+      "role": "소자",
+      "layout": "note",
+      "parent": "FRONT-02-017",
+      "translations": [
+        {
+          "id": "FRONT-02-P10",
+          "ko": "아래 세 단락은 오로지 정토를 들어 인연이 제일임을 밝힌다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-018",
+      "locator": "6.12–7.01",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-02-018",
+          "ko": "말하는 이는 아미타불의 서원이 수승하여 다른 곳을 능가한다고 한다. 그러나 모든 부처님의 원도 평등하고 자식도 평등하고 마음도 평등하니 법성의 바다 가운데 어찌 우열이 있겠는가.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-019",
+      "locator": "7.01–7.02",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-02-019",
+          "ko": "그런데도 천경만론이 극구 안락국에 돌아가게 가리키고 시방의 광장설이 한목소리로 광명을 지니고 장수하시는 부처님을 권찬함은 어째서인가. 인연이 있기 때문이다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-020",
+      "locator": "7.02–7.03",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-02-020",
+          "ko": "인연이 있다는 것은 무엇인가. 믿음이다. 없다는 것은 무엇인가. 믿지 않음이다. 믿음이 없는 곳은 악업이 가린다. 밤길 가는 이가 불을 끄고 험로로 가거나 파도를 헤치는 이가 돛을 말고 노를 가로저음과 같다. 일이 거꾸로 가니 어찌 굽은 길일 뿐이겠는가.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P11",
+      "locator": "7.02–7.03",
+      "role": "소자",
+      "layout": "note",
+      "parent": "FRONT-02-020",
+      "translations": [
+        {
+          "id": "FRONT-02-P11",
+          "ko": "분명하게 미혹을 가리킨다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-021",
+      "locator": "7.03–7.04",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-02-021",
+          "ko": "또 모든 부처님의 사토 가운데 위 세 국토는 횡의 뜻을 용납한다. 동거토에 이르러서는 대개 수직은 있어도 수평은 없다. 오직 극락 동거토만이 사토를 가로로 갖춘다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P12",
+      "locator": "7.04",
+      "role": "소자",
+      "layout": "note",
+      "parent": "FRONT-02-021",
+      "translations": [
+        {
+          "id": "FRONT-02-P12",
+          "ko": "비밀이다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P13",
+      "locator": "7.04",
+      "role": "소자",
+      "layout": "note",
+      "parent": "FRONT-02-021",
+      "translations": [
+        {
+          "id": "FRONT-02-P13",
+          "ko": "비밀이기 때문이다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P14",
+      "locator": "7.04",
+      "role": "소자",
+      "layout": "note",
+      "parent": "FRONT-02-021",
+      "translations": [
+        {
+          "id": "FRONT-02-P14",
+          "ko": "드러나 있기 때문이다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-022",
+      "locator": "7.04–7.06",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-02-022",
+          "ko": "그러므로 유정은 범부로서 일생보처와 동례가 되고 국토는 인연으로 생겨 곧 성품에 맞는 오진을 드러낸다. 불신은 응화로 말미암아 법신의 진상을 보이고 설법은 뭇 새로부터 범음의 깊고 멂을 듣는다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-023",
+      "locator": "7.06–7.07",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-02-023",
+          "ko": "요컨대 법법이 원융하고 티끌마다 구경이며 교해에 이를 잡을 통발과 올무가 될 하나의 명상도 없고 법문에 비할 만한 하나의 인과도 없다. 그런데 이런 희유한 일이 시방에는 드물고 오직 극락에만 있음은 어째서인가. 인연이 깊기 때문이다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P15",
+      "locator": "7.07",
+      "role": "소자",
+      "layout": "note",
+      "parent": "FRONT-02-023",
+      "translations": [
+        {
+          "id": "FRONT-02-P15",
+          "ko": "일찍이 말해 깨뜨린 적이 없다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-024",
+      "locator": "7.07–7.09",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-02-024",
+          "ko": "인연이 깊다는 것은 무엇인가. 믿음이 깊음이다. 얕다는 것은 무엇인가. 믿음이 얕음이다. 신근이 얕은 곳에서는 범정이 한계 짓는다. 조정에 자격이 있어 뛰어난 인재가 이가 희도록 승진하지 못하는 것과 같고 기린과 봉황이 달리고 나는 데서 깃과 털 가진 무리와 한 부류인 것과 같다. 어떻게 큰 걸음으로 무명을 활짝 깨뜨리겠는가.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P16",
+      "locator": "7.08",
+      "role": "소자",
+      "layout": "note",
+      "parent": "FRONT-02-024",
+      "translations": [
+        {
+          "id": "FRONT-02-P16",
+          "ko": "분명하게 미혹을 가리킨다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-025",
+      "locator": "7.09–7.11",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-02-025",
+          "ko": "또 제불이 중생을 제도하는 데는 여러 겁을 다하여 범부로부터 성인에 오르되 불퇴가 어렵다. 지금 극락에 나기를 구하면 다만 칠 일 동안 정성을 다하고 십념을 기울여 비록 악역에 빠졌어도 모두 왕생을 수기한다. 겨우 왕생하기만 하면 곧 삼불퇴의 지위에 원만히 앉는다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-026",
+      "locator": "7.11–8.01",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-02-026",
+          "ko": "또 아미타불을 뵈면 시방제불을 뵙는 것이요 극락에 나면 일체 찰해에 나는 것이다. 내지 미타의 한 빛, 극락의 한 티끌에서도 모두 시방삼세 의정·색심·자타·범성 등 법을 단번에 증득하되 찰나제삼매를 벗어나지 않는다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P17",
+      "locator": "7.12",
+      "role": "소자",
+      "layout": "note",
+      "parent": "FRONT-02-026",
+      "translations": [
+        {
+          "id": "FRONT-02-P17",
+          "ko": "마음의 본체가 온전히 나타난다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-027",
+      "locator": "8.01–8.02",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-02-027",
+          "ko": "무릇 모든 부처님이 중생을 제도하기는 저같이 어렵고 미타가 중생을 제도하기는 이같이 쉬운 것은 어째서인가. 인연이 오래되었기 때문이다. 인연이 오래되었다는 것은 무엇인가. 믿음이 오래됨이다. 가깝다는 것은 무엇인가. 믿음이 가까움이다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-028",
+      "locator": "8.02–8.03",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-02-028",
+          "ko": "믿은 인연이 가까운 곳은 시간이 한정한다. 조절한 활을 버리고 뒤틀린 줌통을 당기거나 길든 말을 놓아주고 야생마를 부리는 것과 같으니 싸워 이기는 공은 다른 날에 있으리라.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P18",
+      "locator": "8.02",
+      "role": "소자",
+      "layout": "note",
+      "parent": "FRONT-02-028",
+      "translations": [
+        {
+          "id": "FRONT-02-P18",
+          "ko": "분명하게 미혹을 가리킨다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-029",
+      "locator": "8.03–8.04",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-02-029",
+          "ko": "위에서 논한 바와 같이 오로지 인연 있음을 중히 여긴다. 인연이 깊으면 경계를 헤아리기 어려워 등각과 십지도 측량할 수 없고 인연이 오래되면 신력이 신속하여 삼기백겁으로 견줄 수 없다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P19",
+      "locator": "8.04",
+      "role": "소자",
+      "layout": "note",
+      "parent": "FRONT-02-029",
+      "translations": [
+        {
+          "id": "FRONT-02-P19",
+          "ko": "아래는 인연에 나아가 심요를 밝힌다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-030",
+      "locator": "8.04–8.05",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-02-030",
+          "ko": "요컨대 아미타불이 나의 마음에 더하는 바는 없다. 내 마음의 한 생각이 끊어져 있으므로 성범이 있는 곳이 없고, 내 마음의 만법이 단박에 융합하므로 사토가 있는 곳이 없다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P20",
+      "locator": "8.04–8.05",
+      "role": "소자",
+      "layout": "note",
+      "parent": "FRONT-02-030",
+      "translations": [
+        {
+          "id": "FRONT-02-P20",
+          "ko": "범부가 보처와 동례임을 가리킨다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P21",
+      "locator": "8.05",
+      "role": "소자",
+      "layout": "note",
+      "parent": "FRONT-02-030",
+      "translations": [
+        {
+          "id": "FRONT-02-P21",
+          "ko": "네 국토를 가로로 갖춤을 가리킨다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-031",
+      "locator": "8.05–8.06",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-02-031",
+          "ko": "내 마음이 시겁에 속하지 않으므로 십세와 찰나가 있는 곳이 없고 내 마음이 방우에 속하지 않으므로 미진과 찰해가 있는 곳이 없다. 내게 무엇이 부족한가. 다만 증상인연을 의지하여 한 번 드러낼 뿐이다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P22",
+      "locator": "8.05",
+      "role": "소자",
+      "layout": "note",
+      "parent": "FRONT-02-031",
+      "translations": [
+        {
+          "id": "FRONT-02-P22",
+          "ko": "삼불퇴를 원만히 함을 가리킨다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P23",
+      "locator": "8.06",
+      "role": "소자",
+      "layout": "note",
+      "parent": "FRONT-02-031",
+      "translations": [
+        {
+          "id": "FRONT-02-P23",
+          "ko": "시방 부처님을 뵙고 일체 세계에 남을 가리킨다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-032",
+      "locator": "8.06–8.08",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-02-032",
+          "ko": "일찍이 신주를 오래 익힌 이가 있었다. 하룻밤 무겁게 가위에 눌려 사나운 것이 그를 잡아 큰 돌 아래 두는 것을 보았다. 두려움이 급하여 평소 익힌 주문을 생각해 외우자 사나운 것이 거꾸러져 흩어지고 돌이 깨지면서 깨어났다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-033",
+      "locator": "8.08",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-02-033",
+          "ko": "만일 평소 주문을 익히지 않았거나 익혀도 능숙하지 않고 인연의 종자가 깊지 않다면 이때 잠들어 죽지 않으려 한들 되겠는가.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P24",
+      "locator": "8.08",
+      "role": "소자",
+      "layout": "note",
+      "parent": "FRONT-02-033",
+      "translations": [
+        {
+          "id": "FRONT-02-P24",
+          "ko": "이때에도 희론을 끼워 넣을 수 있겠는가.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-034",
+      "locator": "8.08–8.09",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-02-034",
+          "ko": "그런데 꿈속의 진언은 다시 무엇인가. 사나운 것을 넘어뜨리고 돌을 깨뜨린 이는 실로 누구인가. 다만 나의 현전 일념심이다. 자심의 신주가 자심의 가위눌린 사람을 불러 깨운 것이다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P25",
+      "locator": "8.09",
+      "role": "소자",
+      "layout": "note",
+      "parent": "FRONT-02-034",
+      "translations": [
+        {
+          "id": "FRONT-02-P25",
+          "ko": "주문이 없는 것은 아니다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-035",
+      "locator": "8.09–8.10",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-02-035",
+          "ko": "정토 법문도 이와 같다. 자심의 아미타불이 도리어 자심의 생사를 제도하신다. 그러므로 인연의 뜻이 매우 깊고 매우 깊음을 안다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P26",
+      "locator": "8.10",
+      "role": "소자",
+      "layout": "note",
+      "parent": "FRONT-02-035",
+      "translations": [
+        {
+          "id": "FRONT-02-P26",
+          "ko": "부처님이 없는 것은 아니다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-036",
+      "locator": "8.10–8.12",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-02-036",
+          "ko": "또 듣건대 가위가 심한 이는 빛으로 비추면 안 된다. 비추면 바로 죽는다. 끌어안아 일으켜서도 안 된다. 안으면 흔히 정신을 잃는다. 오직 어둠 속에서 친숙한 이로 하여금 그 이름을 크게 불러 연거푸 부르게 하면 풀리지 않는 이가 없다고 한다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-037",
+      "locator": "8.12–9.02",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-02-037",
+          "ko": "정토 법문도 이와 같다. 겁탁이 성할 때 중생은 가위에 심하게 눌려 있다. 지명에 화두 참구를 섞지 말며 거친 마음으로 뛰어난 관을 익히지 말라. 화두 참구를 섞으면 탁한 지혜에 파도가 일어 반드시 사견을 일으키니 이른바 비추면 곧 죽는 경우이다. 뛰어난 관을 익히면 자기 경계가 아니므로 반드시 마사가 일어나니 이른바 안으면 흔히 정신을 잃는 경우이다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P27",
+      "locator": "9.01",
+      "role": "소자",
+      "layout": "note",
+      "parent": "FRONT-02-037",
+      "translations": [
+        {
+          "id": "FRONT-02-P27",
+          "ko": "결정적인 논의이다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P28",
+      "locator": "9.01",
+      "role": "소자",
+      "layout": "note",
+      "parent": "FRONT-02-037",
+      "translations": [
+        {
+          "id": "FRONT-02-P28",
+          "ko": "결정적인 논의이다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-038",
+      "locator": "9.02–9.03",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-02-038",
+          "ko": "오직 현전 일념의 무명 업식의 마음으로 하여금 아미타불의 명호를 전칭하여 간단없이 한마음이면 몸소 증득하고 몸소 이르지 않는 이가 없다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P29",
+      "locator": "9.02",
+      "role": "소자",
+      "layout": "note",
+      "parent": "FRONT-02-038",
+      "translations": [
+        {
+          "id": "FRONT-02-P29",
+          "ko": "어둠 속이다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P30",
+      "locator": "9.02",
+      "role": "소자",
+      "layout": "note",
+      "parent": "FRONT-02-038",
+      "translations": [
+        {
+          "id": "FRONT-02-P30",
+          "ko": "크게 부름이다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P31",
+      "locator": "9.02",
+      "role": "소자",
+      "layout": "note",
+      "parent": "FRONT-02-038",
+      "translations": [
+        {
+          "id": "FRONT-02-P31",
+          "ko": "친숙한 이이다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P32",
+      "locator": "9.02",
+      "role": "소자",
+      "layout": "note",
+      "parent": "FRONT-02-038",
+      "translations": [
+        {
+          "id": "FRONT-02-P32",
+          "ko": "그 이름이다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P33",
+      "locator": "9.03",
+      "role": "소자",
+      "layout": "note",
+      "parent": "FRONT-02-038",
+      "translations": [
+        {
+          "id": "FRONT-02-P33",
+          "ko": "연이어 부르는 소리이다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P34",
+      "locator": "9.03",
+      "role": "소자",
+      "layout": "note",
+      "parent": "FRONT-02-038",
+      "translations": [
+        {
+          "id": "FRONT-02-P34",
+          "ko": "풀림이다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-039",
+      "locator": "9.03–9.04",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-02-039",
+          "ko": "법문이 여기에 이르면 낮을수록 우러러 마지않고 얕을수록 굽어볼 수 없다. 스스로 부르고 스스로 응하며 스스로 가위눌리고 스스로 깨니 일심의 본원이 단박에 밝아져 법계의 체용이 온전히 드러나니 파고들고 우러러볼 필요가 없다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P35",
+      "locator": "9.04–9.05",
+      "role": "소자",
+      "layout": "note",
+      "parent": "FRONT-02-039",
+      "translations": [
+        {
+          "id": "FRONT-02-P35",
+          "ko": "이상은 사와 이의 두 지명을 쌍으로 밝히고 이하는 오로지 사지를 밝힌다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-040",
+      "locator": "9.04–9.06",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-02-040",
+          "ko": "이렇게 수행하라. 만일 근원을 깨쳐 투철하지 못했다면 차라리 어리석은 채로 묘에 합하는 것이 좋다. 무릇 어리석게 염불함은 지극하고 극진하여 더할 것이 없다. 다만 법문의 희론을 잊기 어렵고 생사에 대한 천연의 마음이 절실하지 못할까 두렵다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P36",
+      "locator": "9.06",
+      "role": "소자",
+      "layout": "note",
+      "parent": "FRONT-02-040",
+      "translations": [
+        {
+          "id": "FRONT-02-P36",
+          "ko": "두 구절이 병의 뿌리이다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-041",
+      "locator": "9.06–9.07",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-02-041",
+          "ko": "혹 마니주를 쥐고 기왓조각과 같이 보고, 혹 손톱으로 허공을 움켜 만지며, 혹 눈의 가리개를 도려내 눈에 밝음을 주고, 혹 경을 전하면서 혀가 새소리 같음을 괴로워한다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P37",
+      "locator": "9.06",
+      "role": "소자",
+      "layout": "note",
+      "parent": "FRONT-02-041",
+      "translations": [
+        {
+          "id": "FRONT-02-P37",
+          "ko": "이는 염불을 가볍게 여기는 자이다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P38",
+      "locator": "9.06",
+      "role": "소자",
+      "layout": "note",
+      "parent": "FRONT-02-041",
+      "translations": [
+        {
+          "id": "FRONT-02-P38",
+          "ko": "이는 염불을 높이 치켜드는 자이다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P39",
+      "locator": "9.06",
+      "role": "소자",
+      "layout": "note",
+      "parent": "FRONT-02-041",
+      "translations": [
+        {
+          "id": "FRONT-02-P39",
+          "ko": "이는 의정으로 염불하는 자이다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P40",
+      "locator": "9.07",
+      "role": "소자",
+      "layout": "note",
+      "parent": "FRONT-02-041",
+      "translations": [
+        {
+          "id": "FRONT-02-P40",
+          "ko": "이는 말이 들어맞지 않는 자이다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-042",
+      "locator": "9.07",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-02-042",
+          "ko": "이러하면 높이든 낮추든 모두 본래의 뜻을 펴지 못하고 믿든 의심하든 모두 삼매를 이루지 못한다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-043",
+      "locator": "9.07–9.09",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-02-043",
+          "ko": "간혹 큰 지혜가 있어 나아가고 물러날 줄, 존망을 알되 아직 지인을 만나지 못하고 원만히 깨닫지 못하며 극치를 다하지 못하고 요긴한 가르침을 배우지 못했으면서 영명의 당에 오르고 초석의 실에 들어 오탁의 세상에 살며 믿기 어려운 종지를 열고자 하니 결코 수월하지 않다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P41",
+      "locator": "9.09",
+      "role": "소자",
+      "layout": "note",
+      "parent": "FRONT-02-043",
+      "translations": [
+        {
+          "id": "FRONT-02-P41",
+          "ko": "다른 이를 교화함에 의거해서 말한다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-044",
+      "locator": "9.09–9.10",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-02-044",
+          "ko": "아아, 지인은 아득하고 원만한 깨달음은 크도다. 만일 요긴한 가르침이 없으면 누구와 함께 끝까지 궁구하랴.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-045",
+      "locator": "9.10–9.11",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-02-045",
+          "ko": "옛날 영봉 노인이 정법안으로 『정토십요』 한 책을 선정하셨다. 판각을 다 마치지 못하고 을미 이후 배와 대추나무 판목이 사방으로 흩어져 정미년에 이르러 몇 종이 불타 없어졌다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-046",
+      "locator": "9.11–9.12",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-02-046",
+          "ko": "성시가 가만히 생각건대 상법 말기가 오래 굴러오니 오직 이 한 문이 이치와 근기에 맞고 정토 여러 책 중 오직 이 요들이 지극히 아름답고 좋다. 이에 평점을 가하고 조금 줄였다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-047",
+      "locator": "9.12–10.01",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-02-047",
+          "ko": "또 자운의 참의와 이문을 합쳐 행한 예를 본받아 유계의 두 요를 한 요로 모으고 스스로 『관경초문』과 『미타행의』 두 종을 외람되이 붙였다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-048",
+      "locator": "10.01–10.02",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-02-048",
+          "ko": "그 차례에서 『요해』가 첫째인 것은 경을 존중함이고 요 중의 요이기 때문이다. 다음이 자운인 것은 행을 중시해서다. 다음 새로 붙인 두 종 또한 경을 행하는 것이다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-049",
+      "locator": "10.02–10.03",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-02-049",
+          "ko": "세 요 뒤로 천태·자각·사자림·은강·서재·유계에서 원씨에 이르기까지는 다 시대에 따랐다. 또 천태는 논주로서 본종의 앞에 세우고 원씨는 백의로서 끝에 두었으니 전적으로 시대에 따르지도 않았다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-050",
+      "locator": "10.03–10.04",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-02-050",
+          "ko": "교정을 마치고 유통을 위해 모연을 제창하니 대심을 낸 승속이 함께 이루었다. 수사사문 성시가 합장하고 머리 숙여 거듭 고한다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P42",
+      "locator": "10.04",
+      "role": "소자",
+      "layout": "note",
+      "parent": "FRONT-02-050",
+      "translations": [
+        {
+          "id": "FRONT-02-P42",
+          "ko": "붉은 마음을 밀어 남의 뱃속에 넣는다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-051",
+      "locator": "10.04–10.06",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-02-051",
+          "ko": "정토에서 명호를 지니는 법에는 세 큰 요점이 있다. 첫째, 여섯 자의 큰 명호에 생각생각 흔염이 구족하다. 깊은 감옥을 나와 왕가에 달려가 의탁하듯 걸음걸음에 흔염이 구족하다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-052",
+      "locator": "10.06–10.07",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-02-052",
+          "ko": "그러므로 만연의 침을 먹지 않고 뭇 괴로움을 참는 일을 돌이키지 말라. 몸을 연꽃에 높이 두고 곧 향기와 이로움에 맹약하니 구더기와 파리, 똥과 흙이 몹시 놀랍고 부끄럽다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P43",
+      "locator": "10.06",
+      "role": "소자",
+      "layout": "note",
+      "parent": "FRONT-02-052",
+      "translations": [
+        {
+          "id": "FRONT-02-P43",
+          "ko": "사람을 기쁘고 무성하게 한다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-053",
+      "locator": "10.07–10.08",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-02-053",
+          "ko": "둘째, 참선에는 반드시 정토가 없어서는 안 된다. 물러나 떨어짐을 막기 위함이니 어찌 마음이 서늘하지 않으랴. 정토에는 결코 선기를 들여서는 안 된다. 의견이 조금만 타도 두 문은 모두 깨진다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P44",
+      "locator": "10.07",
+      "role": "소자",
+      "layout": "note",
+      "parent": "FRONT-02-053",
+      "translations": [
+        {
+          "id": "FRONT-02-P44",
+          "ko": "진어·실어로 지당하고 바꿀 수 없는 논의이다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-054",
+      "locator": "10.08–10.09",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-02-054",
+          "ko": "다른 종은 옛날에는 줄을 바꾸지 않고 다만 선교로 회향을 더했으나 오늘 세상에는 조행으로만 삼고 반드시 정업을 전수해야 한다. 차고 따뜻함은 스스로 아는데 어찌 억지로 다투랴.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-055",
+      "locator": "10.09–10.10",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-02-055",
+          "ko": "셋째, 한 구절 미타는 크게 통철하지 않으면 온전히 제기하지 못하나 가장 어리석은 이도 조금 모자람이 없다. 약간의 분별이 있으면 대법의 마장이 되니 다만 일심으로 받아 지닐 것을 중히 여길지언정 희미한 해오를 부러워하랴.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P45",
+      "locator": "10.10",
+      "role": "소자",
+      "layout": "note",
+      "parent": "FRONT-02-055",
+      "translations": [
+        {
+          "id": "FRONT-02-P45",
+          "ko": "큰 포효라 할 수 있다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-056",
+      "locator": "10.10–10.11",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-02-056",
+          "ko": "거지가 작은 이익을 보면 급히 뱉어 남김없이 버려라. 몽둥이로 돌사람 머리를 두드리며 딱딱 실제 일을 논한다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-057",
+      "locator": "10.11–10.12",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-02-057",
+          "ko": "이 세 요점이 지금에 자못 절실하다. 진실로 미혹한 이를 가리켜 줄 수 있다면 나는 몸을 버려 공양하기를 원한다. 시방삼세가 이 말을 함께 듣는다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-058",
+      "locator": "10.12–11.01",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-02-058",
+          "ko": "무신년 단오일 상사보살 근주남 성시가 머리 숙여 화양 도운정사의 운기루에서 쓰다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P46",
+      "locator": "11.01",
+      "role": "소자",
+      "layout": "inline",
+      "parent": "FRONT-02-058",
+      "translations": [
+        {
+          "id": "FRONT-02-P46",
+          "ko": "청 강희 7년이다.",
+          "headings": []
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "id": "FRONT-02-P02",
+      "kind": "원서주",
+      "segment": "FRONT-02-P02",
+      "body": "아래 세 단락은 인용 증명이 깊고 미묘하니 정밀히 연구해야 한다.",
+      "source": "민국기 합본 6.02",
+      "points": [
+        {
+          "segment": "FRONT-02-010",
+          "anchor": "구슬을 매어 주는 한 뜻",
+          "start": 21,
+          "end": 34,
+          "order": 0,
+          "text_sha256": "a48b87a2d30a8b8dd7d58a89db6e0890c63591729011b589623bd241e0b11d75"
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P03",
+      "kind": "원서주",
+      "segment": "FRONT-02-P03",
+      "body": "인연석·약교석·본적석·관심석이다.",
+      "source": "민국기 합본 6.03",
+      "points": [
+        {
+          "segment": "FRONT-02-010",
+          "anchor": "네 가지 해석",
+          "start": 78,
+          "end": 85,
+          "order": 0,
+          "text_sha256": "a48b87a2d30a8b8dd7d58a89db6e0890c63591729011b589623bd241e0b11d75"
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P04",
+      "kind": "원서주",
+      "segment": "FRONT-02-P04",
+      "body": "본적을 가리킨다.",
+      "source": "민국기 합본 6.04",
+      "points": [
+        {
+          "segment": "FRONT-02-011",
+          "anchor": "은덕이 관철되며",
+          "start": 48,
+          "end": 56,
+          "order": 0,
+          "text_sha256": "1391fd3e81993f0e024341c84f1423dda866007af078c2edf70ec12e4876c18d"
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P05",
+      "kind": "원서주",
+      "segment": "FRONT-02-P05",
+      "body": "관심을 가리킨다.",
+      "source": "민국기 합본 6.04",
+      "points": [
+        {
+          "segment": "FRONT-02-011",
+          "anchor": "집안의 보배를 받아들인다",
+          "start": 81,
+          "end": 94,
+          "order": 0,
+          "text_sha256": "1391fd3e81993f0e024341c84f1423dda866007af078c2edf70ec12e4876c18d"
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P06",
+      "kind": "원서주",
+      "segment": "FRONT-02-P06",
+      "body": "인연을 좇아 가르침을 일으키지 않으면 도리어 희론이 됨을 더욱 믿는다.",
+      "source": "민국기 합본 6.06",
+      "points": [
+        {
+          "segment": "FRONT-02-012",
+          "anchor": "스스로 세울 종지가 없다",
+          "start": 137,
+          "end": 150,
+          "order": 0,
+          "text_sha256": "71cc5ff4e897b442bfb8c074756a5ee2f8dbc495d868335995d5e6b8da5f43ed"
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P07",
+      "kind": "원서주",
+      "segment": "FRONT-02-P07",
+      "body": "대의가 빛나 감히 헤아려 의논하지 못한다.",
+      "source": "민국기 합본 6.07",
+      "points": [
+        {
+          "segment": "FRONT-02-013",
+          "anchor": "원왕",
+          "start": 28,
+          "end": 30,
+          "order": 0,
+          "text_sha256": "11b01cd435ac5d3c2f57d5f881093690146396c55f759e907f0ad8be8e9af7bf"
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P08",
+      "kind": "원서주",
+      "segment": "FRONT-02-P08",
+      "body": "이는 삼계 육도의 인연을 끌어 비유한 것이다.",
+      "source": "민국기 합본 6.08",
+      "points": [
+        {
+          "segment": "FRONT-02-014",
+          "anchor": "만방이 미더움으로 여긴다",
+          "start": 131,
+          "end": 144,
+          "order": 0,
+          "text_sha256": "5f736e936bdb8875017f4e07ef5a10d069ffa0f5d60553e401892bdeca429db2"
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P09",
+      "kind": "원서주",
+      "segment": "FRONT-02-P09",
+      "body": "음은 이(異)이며 늘인다는 뜻이다.",
+      "source": "민국기 합본 6.10",
+      "points": [
+        {
+          "segment": "FRONT-02-016",
+          "anchor": "뻗친다",
+          "start": 30,
+          "end": 33,
+          "order": 0,
+          "text_sha256": "ca4235106e3fc3463673e12497b7ce6129c82fb666713d07fb4951399b2b391c"
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P10",
+      "kind": "원서주",
+      "segment": "FRONT-02-P10",
+      "body": "아래 세 단락은 오로지 정토를 들어 인연이 제일임을 밝힌다.",
+      "source": "민국기 합본 6.12–7.01",
+      "points": [
+        {
+          "segment": "FRONT-02-017",
+          "anchor": "법계 제일의 연기이다",
+          "start": 95,
+          "end": 106,
+          "order": 0,
+          "text_sha256": "19d2d2ce2978ced972f9464b3236abfa32af917f5db049821d03685ae28163a8"
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P11",
+      "kind": "원서주",
+      "segment": "FRONT-02-P11",
+      "body": "분명하게 미혹을 가리킨다.",
+      "source": "민국기 합본 7.02–7.03",
+      "points": [
+        {
+          "segment": "FRONT-02-020",
+          "anchor": "악업이 가린다",
+          "start": 55,
+          "end": 62,
+          "order": 0,
+          "text_sha256": "4001b0c1257852b8ac6dd9687d23203808c9799bcb70da511dbc2298e5fb757f"
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P12",
+      "kind": "원서주",
+      "segment": "FRONT-02-P12",
+      "body": "비밀이다.",
+      "source": "민국기 합본 7.04",
+      "points": [
+        {
+          "segment": "FRONT-02-021",
+          "anchor": "횡의 뜻을 용납한다",
+          "start": 25,
+          "end": 35,
+          "order": 0,
+          "text_sha256": "03811c58e194a24e9cdab8e3b5297b7fb7406e7e8ffbd091893f9d51bb7ef71b"
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P13",
+      "kind": "원서주",
+      "segment": "FRONT-02-P13",
+      "body": "비밀이기 때문이다.",
+      "source": "민국기 합본 7.04",
+      "points": [
+        {
+          "segment": "FRONT-02-021",
+          "anchor": "수평은 없다",
+          "start": 59,
+          "end": 65,
+          "order": 0,
+          "text_sha256": "03811c58e194a24e9cdab8e3b5297b7fb7406e7e8ffbd091893f9d51bb7ef71b"
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P14",
+      "kind": "원서주",
+      "segment": "FRONT-02-P14",
+      "body": "드러나 있기 때문이다.",
+      "source": "민국기 합본 7.04",
+      "points": [
+        {
+          "segment": "FRONT-02-021",
+          "anchor": "사토를 가로로 갖춘다",
+          "start": 79,
+          "end": 90,
+          "order": 0,
+          "text_sha256": "03811c58e194a24e9cdab8e3b5297b7fb7406e7e8ffbd091893f9d51bb7ef71b"
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P15",
+      "kind": "원서주",
+      "segment": "FRONT-02-P15",
+      "body": "일찍이 말해 깨뜨린 적이 없다.",
+      "source": "민국기 합본 7.07",
+      "points": [
+        {
+          "segment": "FRONT-02-023",
+          "anchor": "비할 만한 하나의 인과도 없다",
+          "start": 58,
+          "end": 74,
+          "order": 0,
+          "text_sha256": "51b34c1425ac745ca6475fc446a90222d2520043192bffff3e8081e4ce730548"
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P16",
+      "kind": "원서주",
+      "segment": "FRONT-02-P16",
+      "body": "분명하게 미혹을 가리킨다.",
+      "source": "민국기 합본 7.08",
+      "points": [
+        {
+          "segment": "FRONT-02-024",
+          "anchor": "범정이 한계 짓는다",
+          "start": 62,
+          "end": 72,
+          "order": 0,
+          "text_sha256": "baa15f32ee6f24606c905ba61bb4be1615145c816cc1f8911a3c59e47548c00c"
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P17",
+      "kind": "원서주",
+      "segment": "FRONT-02-P17",
+      "body": "마음의 본체가 온전히 나타난다.",
+      "source": "민국기 합본 7.12",
+      "points": [
+        {
+          "segment": "FRONT-02-026",
+          "anchor": "극락의 한 티끌",
+          "start": 58,
+          "end": 66,
+          "order": 0,
+          "text_sha256": "01ce26e4f366bc9cfa2784e1e4c723f9258704fe9e1391c3f931cde84c7c9b2a"
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P18",
+      "kind": "원서주",
+      "segment": "FRONT-02-P18",
+      "body": "분명하게 미혹을 가리킨다.",
+      "source": "민국기 합본 8.02",
+      "points": [
+        {
+          "segment": "FRONT-02-028",
+          "anchor": "시간이 한정한다",
+          "start": 14,
+          "end": 22,
+          "order": 0,
+          "text_sha256": "c066ff4cee802917b21a9b18cca542239d67167ec5a786f6c758bce82dc6c111"
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P19",
+      "kind": "원서주",
+      "segment": "FRONT-02-P19",
+      "body": "아래는 인연에 나아가 심요를 밝힌다.",
+      "source": "민국기 합본 8.04",
+      "points": [
+        {
+          "segment": "FRONT-02-029",
+          "anchor": "삼기백겁",
+          "start": 88,
+          "end": 92,
+          "order": 0,
+          "text_sha256": "78cd972fbe7c84659eb22c0a2424c460ad2b9879d388fcb46a7d1b27f301a171"
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P20",
+      "kind": "원서주",
+      "segment": "FRONT-02-P20",
+      "body": "범부가 보처와 동례임을 가리킨다.",
+      "source": "민국기 합본 8.04–8.05",
+      "points": [
+        {
+          "segment": "FRONT-02-030",
+          "anchor": "한 생각이 끊어져 있으므로",
+          "start": 34,
+          "end": 48,
+          "order": 0,
+          "text_sha256": "831b3224eb8f2226a32d2fe7ac153d34b820ddd95192111fd89104f18574fed3"
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P21",
+      "kind": "원서주",
+      "segment": "FRONT-02-P21",
+      "body": "네 국토를 가로로 갖춤을 가리킨다.",
+      "source": "민국기 합본 8.05",
+      "points": [
+        {
+          "segment": "FRONT-02-030",
+          "anchor": "만법이 단박에 융합하므로",
+          "start": 69,
+          "end": 82,
+          "order": 0,
+          "text_sha256": "831b3224eb8f2226a32d2fe7ac153d34b820ddd95192111fd89104f18574fed3"
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P22",
+      "kind": "원서주",
+      "segment": "FRONT-02-P22",
+      "body": "삼불퇴를 원만히 함을 가리킨다.",
+      "source": "민국기 합본 8.05",
+      "points": [
+        {
+          "segment": "FRONT-02-031",
+          "anchor": "시겁에 속하지 않으므로",
+          "start": 6,
+          "end": 18,
+          "order": 0,
+          "text_sha256": "999cfccf55bf0aad7d6acf87fed8bd41f7e435cfe7e12323dc0ed3819108e5f0"
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P23",
+      "kind": "원서주",
+      "segment": "FRONT-02-P23",
+      "body": "시방 부처님을 뵙고 일체 세계에 남을 가리킨다.",
+      "source": "민국기 합본 8.06",
+      "points": [
+        {
+          "segment": "FRONT-02-031",
+          "anchor": "방우에 속하지 않으므로",
+          "start": 42,
+          "end": 54,
+          "order": 0,
+          "text_sha256": "999cfccf55bf0aad7d6acf87fed8bd41f7e435cfe7e12323dc0ed3819108e5f0"
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P24",
+      "kind": "원서주",
+      "segment": "FRONT-02-P24",
+      "body": "이때에도 희론을 끼워 넣을 수 있겠는가.",
+      "source": "민국기 합본 8.08",
+      "points": [
+        {
+          "segment": "FRONT-02-033",
+          "anchor": "죽지 않으려 한들 되겠는가",
+          "start": 53,
+          "end": 67,
+          "order": 0,
+          "text_sha256": "010362644b71d9601159cec942677e0e28140a2492c380e1584953680de28e3e"
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P25",
+      "kind": "원서주",
+      "segment": "FRONT-02-P25",
+      "body": "주문이 없는 것은 아니다.",
+      "source": "민국기 합본 8.09",
+      "points": [
+        {
+          "segment": "FRONT-02-034",
+          "anchor": "자심의 신주",
+          "start": 69,
+          "end": 75,
+          "order": 0,
+          "text_sha256": "8b4faeb189193d03e367f2944d7c22bd6c84acc901731576841e09a591582258"
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P26",
+      "kind": "원서주",
+      "segment": "FRONT-02-P26",
+      "body": "부처님이 없는 것은 아니다.",
+      "source": "민국기 합본 8.10",
+      "points": [
+        {
+          "segment": "FRONT-02-035",
+          "anchor": "자심의 아미타불",
+          "start": 14,
+          "end": 22,
+          "order": 0,
+          "text_sha256": "49d678aea76e6bc116315ea35972f2136a7f8c863f56a9410e3165b63879d932"
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P27",
+      "kind": "원서주",
+      "segment": "FRONT-02-P27",
+      "body": "결정적인 논의이다.",
+      "source": "민국기 합본 9.01",
+      "points": [
+        {
+          "segment": "FRONT-02-037",
+          "anchor": "사견을 일으키니",
+          "start": 111,
+          "end": 119,
+          "order": 0,
+          "text_sha256": "4c5a1324a7d1988bc0cb79742624e1b3a8fdbcc36a5aeb47782a7900cfcc561a"
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P28",
+      "kind": "원서주",
+      "segment": "FRONT-02-P28",
+      "body": "결정적인 논의이다.",
+      "source": "민국기 합본 9.01",
+      "points": [
+        {
+          "segment": "FRONT-02-037",
+          "anchor": "마사가 일어나니",
+          "start": 166,
+          "end": 174,
+          "order": 0,
+          "text_sha256": "4c5a1324a7d1988bc0cb79742624e1b3a8fdbcc36a5aeb47782a7900cfcc561a"
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P29",
+      "kind": "원서주",
+      "segment": "FRONT-02-P29",
+      "body": "어둠 속이다.",
+      "source": "민국기 합본 9.02",
+      "points": [
+        {
+          "segment": "FRONT-02-038",
+          "anchor": "무명",
+          "start": 10,
+          "end": 12,
+          "order": 0,
+          "text_sha256": "a3c4cb762cb0d2e0f232bece8659f1324fa0376bc8d470b2e1a6e26a8588cf51"
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P31",
+      "kind": "원서주",
+      "segment": "FRONT-02-P31",
+      "body": "친숙한 이이다.",
+      "source": "민국기 합본 9.02",
+      "points": [
+        {
+          "segment": "FRONT-02-038",
+          "anchor": "아미타불의",
+          "start": 26,
+          "end": 31,
+          "order": 0,
+          "text_sha256": "a3c4cb762cb0d2e0f232bece8659f1324fa0376bc8d470b2e1a6e26a8588cf51"
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P32",
+      "kind": "원서주",
+      "segment": "FRONT-02-P32",
+      "body": "그 이름이다.",
+      "source": "민국기 합본 9.02",
+      "points": [
+        {
+          "segment": "FRONT-02-038",
+          "anchor": "명호를",
+          "start": 32,
+          "end": 35,
+          "order": 0,
+          "text_sha256": "a3c4cb762cb0d2e0f232bece8659f1324fa0376bc8d470b2e1a6e26a8588cf51"
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P30",
+      "kind": "원서주",
+      "segment": "FRONT-02-P30",
+      "body": "크게 부름이다.",
+      "source": "민국기 합본 9.02",
+      "points": [
+        {
+          "segment": "FRONT-02-038",
+          "anchor": "전칭하여",
+          "start": 36,
+          "end": 40,
+          "order": 0,
+          "text_sha256": "a3c4cb762cb0d2e0f232bece8659f1324fa0376bc8d470b2e1a6e26a8588cf51"
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P33",
+      "kind": "원서주",
+      "segment": "FRONT-02-P33",
+      "body": "연이어 부르는 소리이다.",
+      "source": "민국기 합본 9.03",
+      "points": [
+        {
+          "segment": "FRONT-02-038",
+          "anchor": "간단없이 한마음이면",
+          "start": 41,
+          "end": 51,
+          "order": 0,
+          "text_sha256": "a3c4cb762cb0d2e0f232bece8659f1324fa0376bc8d470b2e1a6e26a8588cf51"
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P34",
+      "kind": "원서주",
+      "segment": "FRONT-02-P34",
+      "body": "풀림이다.",
+      "source": "민국기 합본 9.03",
+      "points": [
+        {
+          "segment": "FRONT-02-038",
+          "anchor": "몸소 증득하고",
+          "start": 52,
+          "end": 59,
+          "order": 0,
+          "text_sha256": "a3c4cb762cb0d2e0f232bece8659f1324fa0376bc8d470b2e1a6e26a8588cf51"
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P35",
+      "kind": "원서주",
+      "segment": "FRONT-02-P35",
+      "body": "이상은 사와 이의 두 지명을 쌍으로 밝히고 이하는 오로지 사지를 밝힌다.",
+      "source": "민국기 합본 9.04–9.05",
+      "points": [
+        {
+          "segment": "FRONT-02-039",
+          "anchor": "우러러볼 필요가 없다",
+          "start": 112,
+          "end": 123,
+          "order": 0,
+          "text_sha256": "8813311055959c966c04d6f16eb5cd903ae2792ad00b35b757ccb545b346abd4"
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P36",
+      "kind": "원서주",
+      "segment": "FRONT-02-P36",
+      "body": "두 구절이 병의 뿌리이다.",
+      "source": "민국기 합본 9.06",
+      "points": [
+        {
+          "segment": "FRONT-02-040",
+          "anchor": "천연의 마음이 절실하지 못할까",
+          "start": 114,
+          "end": 130,
+          "order": 0,
+          "text_sha256": "90d4cbc370d002c5236a421889d35a0968f55f2d7a93ce30197cdd4ca1d0b0a6"
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P37",
+      "kind": "원서주",
+      "segment": "FRONT-02-P37",
+      "body": "이는 염불을 가볍게 여기는 자이다.",
+      "source": "민국기 합본 9.06",
+      "points": [
+        {
+          "segment": "FRONT-02-041",
+          "anchor": "기왓조각과 같이 보고",
+          "start": 10,
+          "end": 21,
+          "order": 0,
+          "text_sha256": "8045ed46c67fbeab61b7175a6e211423c583ba9ede3bb575d8494555d28d891a"
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P38",
+      "kind": "원서주",
+      "segment": "FRONT-02-P38",
+      "body": "이는 염불을 높이 치켜드는 자이다.",
+      "source": "민국기 합본 9.06",
+      "points": [
+        {
+          "segment": "FRONT-02-041",
+          "anchor": "허공을 움켜 만지며",
+          "start": 30,
+          "end": 40,
+          "order": 0,
+          "text_sha256": "8045ed46c67fbeab61b7175a6e211423c583ba9ede3bb575d8494555d28d891a"
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P39",
+      "kind": "원서주",
+      "segment": "FRONT-02-P39",
+      "body": "이는 의정으로 염불하는 자이다.",
+      "source": "민국기 합본 9.06",
+      "points": [
+        {
+          "segment": "FRONT-02-041",
+          "anchor": "밝음을 주고",
+          "start": 59,
+          "end": 65,
+          "order": 0,
+          "text_sha256": "8045ed46c67fbeab61b7175a6e211423c583ba9ede3bb575d8494555d28d891a"
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P40",
+      "kind": "원서주",
+      "segment": "FRONT-02-P40",
+      "body": "이는 말이 들어맞지 않는 자이다.",
+      "source": "민국기 합본 9.07",
+      "points": [
+        {
+          "segment": "FRONT-02-041",
+          "anchor": "괴로워한다",
+          "start": 88,
+          "end": 93,
+          "order": 0,
+          "text_sha256": "8045ed46c67fbeab61b7175a6e211423c583ba9ede3bb575d8494555d28d891a"
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P41",
+      "kind": "원서주",
+      "segment": "FRONT-02-P41",
+      "body": "다른 이를 교화함에 의거해서 말한다.",
+      "source": "민국기 합본 9.09",
+      "points": [
+        {
+          "segment": "FRONT-02-043",
+          "anchor": "믿기 어려운 종지를 열고자 하니",
+          "start": 121,
+          "end": 138,
+          "order": 0,
+          "text_sha256": "79a90ddfb9877002bc96dc9e97200928648e1209e2b597e2ee4fd4d5060f122d"
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P42",
+      "kind": "원서주",
+      "segment": "FRONT-02-P42",
+      "body": "붉은 마음을 밀어 남의 뱃속에 넣는다.",
+      "source": "민국기 합본 10.04",
+      "points": [
+        {
+          "segment": "FRONT-02-050",
+          "anchor": "수사사문 성시",
+          "start": 43,
+          "end": 50,
+          "order": 0,
+          "text_sha256": "bea2242702623f4f7d22bbd3816626a7d69ff0b9093062714d4c4be5376714b0"
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P43",
+      "kind": "원서주",
+      "segment": "FRONT-02-P43",
+      "body": "사람을 기쁘고 무성하게 한다.",
+      "source": "민국기 합본 10.06",
+      "points": [
+        {
+          "segment": "FRONT-02-052",
+          "anchor": "만연",
+          "start": 5,
+          "end": 7,
+          "order": 0,
+          "text_sha256": "e74eed6a116fa42e814815b8b63b1c89b93ba8f54a2ed62f26f9c8a16e977bed"
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P44",
+      "kind": "원서주",
+      "segment": "FRONT-02-P44",
+      "body": "진어·실어로 지당하고 바꿀 수 없는 논의이다.",
+      "source": "민국기 합본 10.07",
+      "points": [
+        {
+          "segment": "FRONT-02-053",
+          "anchor": "두 문은 모두 깨진다",
+          "start": 96,
+          "end": 107,
+          "order": 0,
+          "text_sha256": "59974948f11b07efac6a9782affec04f578d06bc655fb109cedd68ac35971e5e"
+        }
+      ]
+    },
+    {
+      "id": "FRONT-02-P45",
+      "kind": "원서주",
+      "segment": "FRONT-02-P45",
+      "body": "큰 포효라 할 수 있다.",
+      "source": "민국기 합본 10.10",
+      "points": [
+        {
+          "segment": "FRONT-02-055",
+          "anchor": "일심으로 받아 지닐 것",
+          "start": 87,
+          "end": 99,
+          "order": 0,
+          "text_sha256": "eed251e1e783294304c1c433f1793bef4abe853a607e9a7580241ede76a04445"
+        }
+      ]
+    }
+  ]
+}

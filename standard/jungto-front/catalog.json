@@ -1,0 +1,78 @@
+{
+  "schema": "biwoom.catalog/1",
+  "id": "jungto-front",
+  "workId": "text-6f14593ddc5b97",
+  "repository": "biwoom/jungto-studies",
+  "editions": [
+    {
+      "unit": "01",
+      "key": "C01/D1/p001",
+      "manifest": "01/C01/D1/p001/manifest.json",
+      "bytes": 977,
+      "sha256": "1646fc126f184c61148958d5220fa3c3b55f7a994ac3f51db5a7703ee66f278e"
+    },
+    {
+      "unit": "01",
+      "key": "C01/D2/p001",
+      "manifest": "01/C01/D2/p001/manifest.json",
+      "bytes": 978,
+      "sha256": "5c923ea15c532823e048d763cb192e24a45b8c877c94df04f93a9fd4b1978eb0"
+    },
+    {
+      "unit": "02",
+      "key": "C01/D1/p001",
+      "manifest": "02/C01/D1/p001/manifest.json",
+      "bytes": 980,
+      "sha256": "0ef1d9a4543cb2b27e6a44807b9be7f0eade6ac3d3804b4356b9499d3d9e8fbc"
+    },
+    {
+      "unit": "02",
+      "key": "C01/D2/p001",
+      "manifest": "02/C01/D2/p001/manifest.json",
+      "bytes": 980,
+      "sha256": "9b7e193fda5583be9f5a236596a4a4e01044baebad8a2a4e8873a39eeadf6805"
+    },
+    {
+      "unit": "03",
+      "key": "C01/D1/p001",
+      "manifest": "03/C01/D1/p001/manifest.json",
+      "bytes": 978,
+      "sha256": "632e22245825417369c29ae477bf540a44b3470c9011c7e5e31c10f5dd42f571"
+    },
+    {
+      "unit": "03",
+      "key": "C01/D2/p001",
+      "manifest": "03/C01/D2/p001/manifest.json",
+      "bytes": 978,
+      "sha256": "07485527402ad1a9ed204af8b02b5462d6b574649d98cbc0e3ed0d2d7b0858f1"
+    },
+    {
+      "unit": "04",
+      "key": "C01/D1/p001",
+      "manifest": "04/C01/D1/p001/manifest.json",
+      "bytes": 977,
+      "sha256": "63361f73a71e6fde63a5cc8974427988fa359978f309995853dd04e6e1a5b6f9"
+    },
+    {
+      "unit": "04",
+      "key": "C01/D2/p001",
+      "manifest": "04/C01/D2/p001/manifest.json",
+      "bytes": 978,
+      "sha256": "bc77a16c4d3c739cb58aafdd5123a081da9e08cad4ff1414e264964d6cd4c3d4"
+    },
+    {
+      "unit": "05",
+      "key": "C01/D1/p001",
+      "manifest": "05/C01/D1/p001/manifest.json",
+      "bytes": 978,
+      "sha256": "c671ce231fdc0535e5b2fdd7c0f36eb84f48787dbfb2de3552291161a50617a2"
+    },
+    {
+      "unit": "05",
+      "key": "C01/D2/p001",
+      "manifest": "05/C01/D2/p001/manifest.json",
+      "bytes": 978,
+      "sha256": "21a85f0dc477ce56ac6c82f2cf69fbf20dd24fdbba7249946b2f88de1f265447"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "schema": "biwoom.manifest/1",
+  "repository": "biwoom/jungto-studies",
+  "work": "FRONT",
+  "unit": "04",
+  "key": "C01/D1/p001",
+  "source_sha256": "7c161176ed4b228a8204c65e59617eb46705e5647b763a59b491b3f19f57a943",
+  "rule": "0.5",
+  "stage": "D1",
+  "published": "2026-12-13",
+  "closed": null,
+  "warning": "문헌별 감수 단계와 판을 확인하여 인용하세요. D1·D2는 전문가 전편 감수 이전의 자료입니다.",
+  "rights": "비움 자체 제작분 CC0 1.0 · 제3자 자료와 그 권리는 적용 대상에서 제외 · 저장소 RIGHTS.md 참조",
+  "citation": "FRONT/04/cycles/C01/D1/p001",
+  "counts": {
+    "rows": 17,
+    "notes": 1,
+    "models": 1
+  },
+  "files": {
+    "checks.json": {
+      "bytes": 409,
+      "sha256": "0bb06c367226ac8da9dd1e1bb723b1661734028c025a0423c2512c41516b50cb"
+    },
+    "edition.json": {
+      "bytes": 7902,
+      "sha256": "cbe329aa17cf4ff7c9e63cb7528ff6bf9828db9477d5d53f5a2667a778e81c58"
+    }
+  }
+}

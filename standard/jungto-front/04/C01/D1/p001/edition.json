@@ -1,0 +1,274 @@
+{
+  "schema": "biwoom.edition/1",
+  "repository": "biwoom/jungto-studies",
+  "work": "FRONT",
+  "unit": "04",
+  "key": "C01/D1/p001",
+  "source_sha256": "7c161176ed4b228a8204c65e59617eb46705e5647b763a59b491b3f19f57a943",
+  "title": "정토십요 양주 중각서",
+  "author": "석관여(釋觀如)",
+  "source": {
+    "title": "原本淨土十要 전5책 합본",
+    "catalog": "https://commons.wikimedia.org/wiki/File:NLC416-07jh007012-96333_%E5%8E%9F%E6%9C%AC%E6%B7%A8%E5%9C%9F%E5%8D%81%E8%A6%81.pdf"
+  },
+  "rights": "비움 자체 제작분 CC0 1.0 · 제3자 자료와 그 권리는 적용 대상에서 제외 · 저장소 RIGHTS.md 참조",
+  "rows": [
+    {
+      "id": "FRONT-04-001",
+      "locator": "12.10",
+      "role": "표제",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-04-001",
+          "ko": "『정토십요』를 양주에서 다시 새기는 서문",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-04-002",
+      "locator": "12.11",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-04-002",
+          "ko": "갑오년 봄 왕월 보름날, 나의 아우 아무개가 노고를 마다하지 않고 고본 『십요』를 갖고 왔다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-04-003",
+      "locator": "12.11",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-04-003",
+          "ko": "말이 이 책에 미쳐 선종을 비방함이 많다고 하였다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-04-P01",
+      "locator": "12.11",
+      "role": "소자",
+      "layout": "note",
+      "parent": "FRONT-04-003",
+      "translations": [
+        {
+          "id": "FRONT-04-P01",
+          "ko": "몸을 나타내 설법함이다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-04-004",
+      "locator": "12.11–12.12",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-04-004",
+          "ko": "아, 비방이라고 이해한다면 이것이야말로 진짜 비방이다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-04-005",
+      "locator": "12.12",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-04-005",
+          "ko": "무릇 여러 종에서 찬양하는 것은 모두 법이요 꾸짖는 것은 모두 폐단이다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-04-006",
+      "locator": "12.12–13.01",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-04-006",
+          "ko": "우리 선종이 교와 율과 정토를 꾸짖고 배척함이 더욱 심하다. 어찌 끝내 문정의 남과 나가 다투는 법회로 삼을 수 있겠는가.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-04-007",
+      "locator": "13.01–13.02",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-04-007",
+          "ko": "실로 법법은 평등하고 낱낱이 한 근원에서 나왔으니 우리 부처님께 어찌 스스로 모순되는 이치가 있겠는가.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-04-008",
+      "locator": "13.02–13.03",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-04-008",
+          "ko": "그러므로 『능엄』의 이십오 대사는 분분이 제일이요, 유독 대세지 한 장은 그와 동등한 오십이 보살과 더불어 증입했다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-04-009",
+      "locator": "13.03",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-04-009",
+          "ko": "법문이 근기를 거두는 것이 두루하고 이익이 광대하며 성취가 쉬운 것을 충분히 징험하니 말하지 않아도 알 수 있다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-04-010",
+      "locator": "13.03–13.04",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-04-010",
+          "ko": "우리 시조 석가께서 일대에 선양하여 곳곳에서 돌아갈 곳을 가리킴을 생각하면 이 법은 당기의 당기요 또 제일 중의 제일이니 배척하고 억누를 필요가 없다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-04-011",
+      "locator": "13.04–13.05",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-04-011",
+          "ko": "그러므로 역대 조사께서 널리 유통하고 닦아 지니신 경우가 하나로 그치지 않는다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-04-012",
+      "locator": "13.05–13.06",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-04-012",
+          "ko": "다만 우리들은 유속의 지견과 입에서 나고 귀에 드는 학문을 많이 좇아 고금을 널리 보고 깊이 생각하여 그 뜻을 말없이 깨달으려 하지 않고 어리석은 남녀의 공부라 할 뿐이다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-04-013",
+      "locator": "13.06–13.07",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-04-013",
+          "ko": "만약 이 문에 들어갈 수 있다면 법마다 서로 등지지 않는데 무슨 거슬림이 있겠는가. 청컨대 깊이 생각함이 좋겠다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-04-014",
+      "locator": "13.07",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-04-014",
+          "ko": "그렇지 않으면 눈에 가득한 것이 모두 가시와 진흙길일 터이니 어찌 여러 종을 널리 보고 법계를 두루 노닐며 백성 연수 지식의 이익을 받겠는가.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-04-015",
+      "locator": "13.08",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-04-015",
+          "ko": "청 광서 20년 갑오 7월 불환희일에 책을 이루었다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-04-016",
+      "locator": "13.08–13.09",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-04-016",
+          "ko": "사문 관여가 광릉 장경선원의 청태실 안에서 인연의 일어남을 간략히 서술하다.",
+          "headings": []
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "id": "FRONT-04-P01",
+      "kind": "원서주",
+      "segment": "FRONT-04-P01",
+      "body": "몸을 나타내 설법함이다.",
+      "source": "민국기 합본 12.11",
+      "points": [
+        {
+          "segment": "FRONT-04-003",
+          "anchor": "이 책",
+          "start": 3,
+          "end": 6,
+          "order": 0,
+          "text_sha256": "3ec4707d159c2f2d9fe957baa50e0f55d12b0fdb750618dd01e0ed39f37ce956"
+        }
+      ]
+    }
+  ]
+}

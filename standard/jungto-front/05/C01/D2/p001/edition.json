@@ -1,0 +1,734 @@
+{
+  "schema": "biwoom.edition/1",
+  "repository": "biwoom/jungto-studies",
+  "work": "FRONT",
+  "unit": "05",
+  "key": "C01/D2/p001",
+  "source_sha256": "a96e6d7b46f3155aea0fc341ac83332c3e21478035d786a524bd67f7d296da46",
+  "title": "정토십요 총목",
+  "author": "민국기 합본 권두 · 총목에 서명 없음",
+  "source": {
+    "title": "原本淨土十要 전5책 합본",
+    "catalog": "https://commons.wikimedia.org/wiki/File:NLC416-07jh007012-96333_%E5%8E%9F%E6%9C%AC%E6%B7%A8%E5%9C%9F%E5%8D%81%E8%A6%81.pdf"
+  },
+  "rights": "비움 자체 제작분 CC0 1.0 · 제3자 자료와 그 권리는 적용 대상에서 제외 · 저장소 RIGHTS.md 참조",
+  "rows": [
+    {
+      "id": "FRONT-05-001",
+      "locator": "14.01",
+      "role": "표제",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-05-001",
+          "ko": "『정토십요』 총목",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-05-002",
+      "locator": "14.02",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-05-002",
+          "ko": "제1책　총 81장",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-05-003",
+      "locator": "14.03",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-05-003",
+          "ko": "서문 네 편　6장",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-05-004",
+      "locator": "14.04",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-05-004",
+          "ko": "『정토십요』 제1요　32장",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-05-005",
+      "locator": "14.05",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-05-005",
+          "ko": "『아미타경요해』",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-05-006",
+      "locator": "14.06",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-05-006",
+          "ko": "부록　『무량수경』의 마흔여덟 가지 서원",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-05-007",
+      "locator": "14.07",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-05-007",
+          "ko": "『정토십요』 제2요　17장",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-05-008",
+      "locator": "14.08",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-05-008",
+          "ko": "『왕생정토참원의』",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-05-009",
+      "locator": "14.09",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-05-009",
+          "ko": "『왕생정토결의행원이문』",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-05-010",
+      "locator": "14.10",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-05-010",
+          "ko": "『정토십요』 제3요　11장",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-05-011",
+      "locator": "14.11",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-05-011",
+          "ko": "『관무량수불경초심삼매문』",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-05-012",
+      "locator": "14.12",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-05-012",
+          "ko": "『아미타경행원의』",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-05-013",
+      "locator": "14.13",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-05-013",
+          "ko": "『정토십요』 제4요　15장",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-05-014",
+      "locator": "14.14",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-05-014",
+          "ko": "『정토십의론』",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-05-015",
+      "locator": "14.15",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-05-015",
+          "ko": "부록　〈법조전〉",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-05-016",
+      "locator": "14.16",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-05-016",
+          "ko": "부록　〈혜일전〉",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-05-017",
+      "locator": "14.17",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-05-017",
+          "ko": "부록　〈연화승회록문〉",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-05-018",
+      "locator": "14.18",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-05-018",
+          "ko": "부록　『정업예참의』 서문",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-05-019",
+      "locator": "14.19",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-05-019",
+          "ko": "제2책　총 71장",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-05-020",
+      "locator": "14.20",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-05-020",
+          "ko": "『정토십요』 제5요　22장",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-05-021",
+      "locator": "14.21",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-05-021",
+          "ko": "『염불삼매보왕론』",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-05-022",
+      "locator": "14.22",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-05-022",
+          "ko": "『정토십요』 제6요　22장",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-05-023",
+      "locator": "14.23",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-05-023",
+          "ko": "『정토혹문』",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-05-024",
+      "locator": "14.24",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-05-024",
+          "ko": "『정토십요』 제7요　27장",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-05-025",
+      "locator": "14.25",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-05-025",
+          "ko": "『서재정토시』",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-05-026",
+      "locator": "14.26",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-05-026",
+          "ko": "부록　〈연지가 조로천에게 답한 편지〉",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-05-027",
+      "locator": "14.27",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-05-027",
+          "ko": "부록　우익의 가르침을 담은 법어 두 편",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-05-028",
+      "locator": "14.28",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-05-028",
+          "ko": "제3책　총 81장",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-05-029",
+      "locator": "14.29",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-05-029",
+          "ko": "『정토십요』 제8요　52장",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-05-030",
+      "locator": "14.30",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-05-030",
+          "ko": "『보왕삼매염불직지』",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-05-031",
+      "locator": "14.31",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-05-031",
+          "ko": "『정토십요』 제9요　29장",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-05-032",
+      "locator": "14.32",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-05-032",
+          "ko": "『정토생무생론』",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-05-033",
+      "locator": "14.33",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-05-033",
+          "ko": "부록　『속정토생무생론』",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-05-034",
+      "locator": "14.34",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-05-034",
+          "ko": "『정토법어』",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-05-035",
+      "locator": "14.35",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-05-035",
+          "ko": "부록　성암의 〈권발보리심문〉",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-05-036",
+      "locator": "14.36",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-05-036",
+          "ko": "부록　원관 등 아홉 사람의 전기",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-05-037",
+      "locator": "14.37",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-05-037",
+          "ko": "제4책　총 105장",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-05-038",
+      "locator": "14.38",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-05-038",
+          "ko": "『정토십요』 제10요",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-05-039",
+      "locator": "14.39",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-05-039",
+          "ko": "『서방합론』　67장",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-05-040",
+      "locator": "14.40",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-05-040",
+          "ko": "부록　『철오어록』　38장",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-05-041",
+      "locator": "14.41",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-05-041",
+          "ko": "제5책　총 105장",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-05-042",
+      "locator": "14.42",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-05-042",
+          "ko": "『정토십요』 별책",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-05-043",
+      "locator": "14.43",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-05-043",
+          "ko": "『왕생론주』　52장",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-05-044",
+      "locator": "14.44",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-05-044",
+          "ko": "『연화세계시』　53장",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-05-045",
+      "locator": "14.45",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-05-045",
+          "ko": "부록　〈권수정토시〉와 공덕을 지은 이들의 명단",
+          "headings": []
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "id": "FRONT-05-N001",
+      "kind": "역주",
+      "segment": "FRONT-05-002",
+      "body": "이 표의 수치는 두 면을 한 장으로 계산하면 합본의 구간과 맞는다. 제1책 81장은 합본 3–164면의 162면이다. 표지와 백송 등은 별도로 찾는다.",
+      "source": "민국기 합본 14.02",
+      "points": [
+        {
+          "segment": "FRONT-05-002",
+          "anchor": "장",
+          "start": 8,
+          "end": 9,
+          "order": 0,
+          "text_sha256": "6ddb87e3a64000b1bfeab0940d115aefa43a84c4d6c0da08a3c3e8852742adf8"
+        }
+      ]
+    },
+    {
+      "id": "FRONT-05-N002",
+      "kind": "역주",
+      "segment": "FRONT-05-005",
+      "body": "성시본 총목 0643a06과 독립본 T1762에는 佛說이 있다. 여기서는 합본 총목의 짧은 이름을 옮겼다.",
+      "source": "민국기 합본 14.05",
+      "points": [
+        {
+          "segment": "FRONT-05-005",
+          "anchor": "아미타경요해",
+          "start": 1,
+          "end": 7,
+          "order": 0,
+          "text_sha256": "a08c9ab868e90c8947bf11509135f38d7d57be8d8fe293d889a2bab8d742639d"
+        }
+      ]
+    },
+    {
+      "id": "FRONT-05-N003",
+      "kind": "교감주",
+      "segment": "FRONT-05-024",
+      "body": "합본에서 『서재정토시』는 제7요다. 성시본에서는 제8권이다. 제8요 『보왕삼매염불직지』와의 순서를 바꾼 사정은 인광의 발간서 014에 나온다.",
+      "source": "민국기 합본 14.24",
+      "points": [
+        {
+          "segment": "FRONT-05-024",
+          "anchor": "제7요",
+          "start": 7,
+          "end": 10,
+          "order": 0,
+          "text_sha256": "a43af218b68fe284dcd7d4c8417fc864f7c6f1f77dddd69668a04c12947a41cf"
+        }
+      ]
+    },
+    {
+      "id": "FRONT-05-N004",
+      "kind": "역주",
+      "segment": "FRONT-05-027",
+      "body": "이 표의 하나의 항목에 우익이 탁좌거에게 답한 문답과 염불법문을 보인 글이 포함된다. 합본 306–310면에 걸친다.",
+      "source": "민국기 합본 14.27",
+      "points": [
+        {
+          "segment": "FRONT-05-027",
+          "anchor": "두 편",
+          "start": 18,
+          "end": 21,
+          "order": 0,
+          "text_sha256": "11a825bab33acaa5e20e3da6226c2250aab016d27f60296b32d094f25fe8377d"
+        }
+      ]
+    },
+    {
+      "id": "FRONT-05-N005",
+      "kind": "역주",
+      "segment": "FRONT-05-042",
+      "body": "인광이 발간서에서 『왕생론주』와 『연화세계시』를 따로 한 책에 묶는다고 했다. 합본에서는 다섯째 책이다.",
+      "source": "민국기 합본 14.42",
+      "points": [
+        {
+          "segment": "FRONT-05-042",
+          "anchor": "별책",
+          "start": 7,
+          "end": 9,
+          "order": 0,
+          "text_sha256": "4f4fc5095b10bac2f238af847c40fe05e8c4d61481eaaafc2fd5da3a13171991"
+        }
+      ]
+    }
+  ]
+}

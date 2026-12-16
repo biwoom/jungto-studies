@@ -1,0 +1,26 @@
+{
+  "schema": "biwoom.review/1",
+  "repository": "biwoom/jungto-studies",
+  "work": "FRONT",
+  "unit": "04",
+  "key": "C01/D2/p001",
+  "source_sha256": "7ac11e808fceadeba8d17e72141f508318ca52b834cb75beb7f30e53ba9d7e2d",
+  "models": [
+    {
+      "role": "D1",
+      "model": "GPT-6.3 Astra Extra High",
+      "version": null,
+      "day": "2026-12-12",
+      "origin": "plan",
+      "scope": "D1"
+    },
+    {
+      "role": "D2",
+      "model": "GPT-6.3 Astra Extra High",
+      "version": null,
+      "day": "2026-12-12",
+      "origin": "plan",
+      "scope": "D2"
+    }
+  ]
+}

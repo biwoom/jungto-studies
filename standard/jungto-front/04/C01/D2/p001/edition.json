@@ -1,0 +1,359 @@
+{
+  "schema": "biwoom.edition/1",
+  "repository": "biwoom/jungto-studies",
+  "work": "FRONT",
+  "unit": "04",
+  "key": "C01/D2/p001",
+  "source_sha256": "7ac11e808fceadeba8d17e72141f508318ca52b834cb75beb7f30e53ba9d7e2d",
+  "title": "정토십요 양주 중각서",
+  "author": "석관여(釋觀如)",
+  "source": {
+    "title": "原本淨土十要 전5책 합본",
+    "catalog": "https://commons.wikimedia.org/wiki/File:NLC416-07jh007012-96333_%E5%8E%9F%E6%9C%AC%E6%B7%A8%E5%9C%9F%E5%8D%81%E8%A6%81.pdf"
+  },
+  "rights": "비움 자체 제작분 CC0 1.0 · 제3자 자료와 그 권리는 적용 대상에서 제외 · 저장소 RIGHTS.md 참조",
+  "rows": [
+    {
+      "id": "FRONT-04-001",
+      "locator": "12.10",
+      "role": "표제",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-04-001",
+          "ko": "『정토십요』를 양주에서 다시 새기는 서문",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-04-002",
+      "locator": "12.11",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-04-002",
+          "ko": "갑오년 봄 정월 보름날, 내 아우 아무개가 수고를 마다하지 않고 옛 판본의 『십요』를 가져왔다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-04-003",
+      "locator": "12.11",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-04-003",
+          "ko": "이 책 이야기가 나오자, 그 안에 선종을 비방한 대목이 많다고 하였다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-04-P01",
+      "locator": "12.11",
+      "role": "소자",
+      "layout": "note",
+      "parent": "FRONT-04-003",
+      "translations": [
+        {
+          "id": "FRONT-04-P01",
+          "ko": "몸을 드러내어 법을 설한다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-04-004",
+      "locator": "12.11–12.12",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-04-004",
+          "ko": "아, 이를 비방으로 알아듣는 것이야말로 참으로 비방하는 일이다!",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-04-005",
+      "locator": "12.12",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-04-005",
+          "ko": "어느 종파든 찬탄하는 것은 다 법이요, 꾸짖는 것은 다 폐단이다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-04-006",
+      "locator": "12.12–13.01",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-04-006",
+          "ko": "가령 우리 선종은 교와 율과 정토를 한층 더 심하게 꾸짖고 물리친다. 그렇다고 이를 두고 종파마다 너와 나를 갈라 다투는 법이라고 여겨서야 되겠는가?",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-04-007",
+      "locator": "13.01–13.02",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-04-007",
+          "ko": "실로 모든 법은 평등하여 하나하나가 다 같은 근원에서 나왔다. 우리 부처님의 가르침에 어찌 앞뒤가 모순되는 이치가 있겠는가?",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-04-008",
+      "locator": "13.02–13.03",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-04-008",
+          "ko": "그래서 『능엄경』의 스물다섯 대사는 저마다 자신의 수행법을 으뜸으로 꼽았다. 그런데 유독 대세지보살의 장에서는 그분이 같은 수행을 하는 쉰두 보살과 함께 깨달음에 들었다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-04-009",
+      "locator": "13.03",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-04-009",
+          "ko": "이것만 보아도 이 법문이 갖가지 근기의 중생을 두루 거두고 널리 이롭게 한다는 것과, 이 법으로 쉽게 성취를 이룰 수 있다는 것은 더 말할 나위가 없다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-04-010",
+      "locator": "13.03–13.04",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-04-010",
+          "ko": "우리의 첫 스승 석가모니께서 한평생 이 법을 널리 펴시고 곳곳에서 돌아갈 길을 가리키신 일을 생각해 보라. 이 법은 근기에 맞는 법 가운데서도 가장 잘 맞고, 으뜸 가운데서도 으뜸이다. 굳이 배척하고 억누를 까닭이 없다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-04-011",
+      "locator": "13.04–13.05",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-04-011",
+          "ko": "그러기에 역대 조사 가운데 이 법을 널리 전하고 닦아 지닌 분이 한둘이 아니다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-04-012",
+      "locator": "13.05–13.06",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-04-012",
+          "ko": "그런데 우리는 흔히 세간의 통념을 따라 입에서 귀로만 전해지는 배움에 머문다. 고금을 널리 살피고 깊이 생각하여 그 뜻을 말없이 깨달으려 하지 않고, 그저 어리석은 남녀나 하는 공부라고 한다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-04-013",
+      "locator": "13.06–13.07",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-04-013",
+          "ko": "이 문으로 들어설 수만 있다면 어떤 법도 서로 어긋나지 않는데, 무엇이 걸리겠는가? 부디 깊이 생각해 보시라.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-04-014",
+      "locator": "13.07",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-04-014",
+          "ko": "그렇지 않으면 눈앞에 온통 가시덤불과 진창길뿐일 터이다. 그러고서 어찌 여러 종파의 가르침을 널리 살피고 법계를 두루 다니며, 물안개 자욱한 백 고을의 선지식들에게서 가르침을 얻겠는가?",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-04-015",
+      "locator": "13.08",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-04-015",
+          "ko": "청 광서 20년 갑오(甲午) 칠월, 부처님께서 기뻐하시는 날에 글을 마쳤다.",
+          "headings": []
+        }
+      ]
+    },
+    {
+      "id": "FRONT-04-016",
+      "locator": "13.08–13.09",
+      "role": "본문",
+      "layout": "main",
+      "parent": null,
+      "translations": [
+        {
+          "id": "FRONT-04-016",
+          "ko": "사문 관여가 광릉 장경선원 청태실에서 이 일의 인연을 간략히 적는다.",
+          "headings": []
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "id": "FRONT-04-P01",
+      "kind": "원서주",
+      "segment": "FRONT-04-P01",
+      "body": "몸을 드러내어 법을 설한다.",
+      "source": "민국기 합본 12.11",
+      "points": [
+        {
+          "segment": "FRONT-04-003",
+          "anchor": "이 책",
+          "start": 0,
+          "end": 3,
+          "order": 0,
+          "text_sha256": "1cc84422ff55ea3d5b381d2975a6cdb74e7b08fb45dda559aaffcd66f019de7b"
+        }
+      ]
+    },
+    {
+      "id": "FRONT-04-N001",
+      "kind": "역주",
+      "segment": "FRONT-04-P01",
+      "body": "글씨가 작고 此書 옆에 놓여 있다. 서술자가 아우의 말을 옮긴 본문과 구분해 읽는다. 누가 몸을 나타냈다는 것인지는 명시하지 않았다.",
+      "source": "민국기 합본 12.11",
+      "points": [
+        {
+          "segment": "FRONT-04-003",
+          "anchor": "이 책",
+          "start": 0,
+          "end": 3,
+          "order": 1,
+          "text_sha256": "1cc84422ff55ea3d5b381d2975a6cdb74e7b08fb45dda559aaffcd66f019de7b"
+        }
+      ]
+    },
+    {
+      "id": "FRONT-04-N002",
+      "kind": "역주",
+      "segment": "FRONT-04-006",
+      "body": "앞의 作謗會처럼 作과 會 사이에 판단한 내용을 넣은 것으로 읽었다. 法會를 불교 의식의 이름으로 읽으면 ‘서로 다투는 법회로 만들다’가 된다.",
+      "source": "민국기 합본 12.12–13.01",
+      "points": [
+        {
+          "segment": "FRONT-04-006",
+          "anchor": "너와 나를 갈라 다투는 법",
+          "start": 55,
+          "end": 69,
+          "order": 0,
+          "text_sha256": "36f272ded8d440f032da30e5f5b2bb6214b35b6c3362e90c78c485064f69bed1"
+        }
+      ]
+    },
+    {
+      "id": "FRONT-04-N003",
+      "kind": "역주",
+      "segment": "FRONT-04-008",
+      "body": "『능엄경』 T19n0945 0128a21–22에서 같은 무리의 쉰두 보살과 일어나고, 0128b03–06에서 염불과 원통의 수행을 설한다. 이 서문은 그 내용을 추려 논거로 삼았다.",
+      "source": "민국기 합본 13.02–13.03",
+      "points": [
+        {
+          "segment": "FRONT-04-008",
+          "anchor": "대세지보살",
+          "start": 50,
+          "end": 55,
+          "order": 0,
+          "text_sha256": "376fb588bffbd5164c25f6d41b0d0a068b7c3066664256ecf6d9f63567f30d5e"
+        }
+      ]
+    },
+    {
+      "id": "FRONT-04-N004",
+      "kind": "역주",
+      "segment": "FRONT-04-010",
+      "body": "여기서는 어떤 가르침이 듣는 이의 수행 능력과 성향에 알맞다는 뜻이다. 當機之當機는 그 적합성을 거듭 강조한다.",
+      "source": "민국기 합본 13.03–13.04",
+      "points": [
+        {
+          "segment": "FRONT-04-010",
+          "anchor": "근기에 맞는 법",
+          "start": 65,
+          "end": 73,
+          "order": 0,
+          "text_sha256": "feed9bf3827d7efc028997c198ad02c8829533bd9637f41d851d92dcbc559126"
+        }
+      ]
+    },
+    {
+      "id": "FRONT-04-N005",
+      "kind": "교감주",
+      "segment": "FRONT-04-014",
+      "body": "이 합본에는 偏이 새겨져 있다. 바로 앞의 博覽과 타이중연사 전자본의 徧遊를 참고해 범위를 넓게 읽었다. 인광 서문의 偏界를 판정하는 직접 증거는 아니다.",
+      "source": "민국기 합본 13.07",
+      "points": [
+        {
+          "segment": "FRONT-04-014",
+          "anchor": "두루 다니며",
+          "start": 63,
+          "end": 69,
+          "order": 0,
+          "text_sha256": "526a87ddaa69928b0c5e6c3c59507811346fa4d128ec49cbd0f4f0a2c3f6de2c"
+        }
+      ]
+    }
+  ]
+}
